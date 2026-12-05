@@ -297,9 +297,10 @@ def breadth_day(codes: list, stocks: dict, cal: list, t_idx: int, n: int = WINDO
             "value": T / K if N and K and K / N >= MIN_COV else None}
 
 
-def compute_rows(etf_dates: list, baskets: dict, issues: dict, lm_bj: dict, stocks: dict, cal: list, n: int = WINDOW) -> tuple[list, dict]:
+def compute_rows(etf_dates: list, baskets: dict, issues: dict, lm_bj: dict, stocks: dict, cal: list, n: int = WINDOW, gate: bool = True) -> tuple[list, dict]:
     """周期 n 的逐日行 [date, value, above, valid, total, reason, detail]。t 日只取 baskets[t]，缺篮子当日为空，不前填、不用其他日的篮子。
-    原因优先级：pcf（当日无清单）> warmup（日历在 t 之前不足 n 个交易日，取数起点之前的历史没拉）> lm_late / lm_missing > coverage。"""
+    原因优先级：pcf（当日无清单）> warmup（日历在 t 之前不足 n 个交易日，取数起点之前的历史没拉）> lm_late / lm_missing > coverage。
+    gate=False 只给没有可核验 Last-Modified 的清单来源（如上交所 / 基金公司下载）用：不套可得性门槛，页面须标“观察版”。"""
     ci = {d: k for k, d in enumerate(cal)}
     rows = []; counts = {"days": len(etf_dates), "basket": 0, "value": 0, "coverage": 0, "lm_late": 0, "lm_missing": 0, "pcf": 0, "warmup": 0}
     for d in etf_dates:
@@ -310,7 +311,7 @@ def compute_rows(etf_dates: list, baskets: dict, issues: dict, lm_bj: dict, stoc
         if ci[d] < n:
             rows.append([d, None, None, None, len(codes), "warmup", f"需此前 {n} 个交易日，日历自 {cal[0]} 起只有 {ci[d]} 日"]); counts["warmup"] += 1; continue
         x = breadth_day(codes, stocks, cal, ci[d], n)
-        reason = lm_gate(lm_bj.get(d), d) or ("coverage" if x["value"] is None else None)
+        reason = (lm_gate(lm_bj.get(d), d) if gate else None) or ("coverage" if x["value"] is None else None)
         counts[reason or "value"] += 1
         detail = f"未知 {x['N'] - x['K']}（缺K线 {x['unk']['kline']}，复权未核实 {x['unk']['adj']}）" if x["N"] != x["K"] else None
         rows.append([d, None if reason else round(x["value"], 6), x["T"], x["K"], x["N"], reason, detail])

@@ -33,6 +33,8 @@
     "grid-b20:update": "python3 scripts/grid_b20.py update",
     "grid-b20:build": "python3 scripts/grid_b20.py build",
     "grid-b20:test": "python3 -m unittest scripts/grid_b20_test.py",
+    "grid-breadth-pilot:update": "python3 scripts/grid_breadth_pilot.py update --code 159845 && python3 scripts/grid_breadth_pilot.py update --code 588000",
+    "grid-breadth-pilot:test": "python3 -m unittest scripts/grid_breadth_pilot_test.py",
     "index:fpe": "node scripts/index-snapshot.mjs fpe",
     "index:fpe-import": "node scripts/index-snapshot.mjs fpe-import",
     "index:ref-import": "node scripts/index-snapshot.mjs ref-import",

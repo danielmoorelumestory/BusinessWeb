@@ -1174,7 +1174,7 @@ function hardenTouch(svg: SVGSVGElement) {
 // r2：创业板择时（研究中的 R2：创业板 ÷ 红利，与其 20 日均线比较）；h1：沪深300择时（研究中的 H1：沪深300 指数 ÷ 红利）。
 // 各自在 MACD 上方单独一张副图，熊市（偏防守）日期同时在 K 线图铺底色（创业板灰、沪深300蓝）；数据由调用方经 ratioPoints 传入。
 // h1Trades：沪深300择时买卖点（择时牛市金叉次日开盘买、熊市不开新仓、死叉当日收盘卖），见 plan-trades.ts。
-export type ChartIndicators = { macd?: boolean; band?: boolean; ma10?: boolean; ma20?: boolean; macdTrades?: boolean; kd10Trades?: boolean; volume?: boolean; turnoverTrend?: boolean; b20?: boolean; b55?: boolean; b120?: boolean; r2?: boolean; h1?: boolean; h1Trades?: boolean };
+export type ChartIndicators = { macd?: boolean; band?: boolean; ma10?: boolean; ma20?: boolean; macdTrades?: boolean; kd10Trades?: boolean; volume?: boolean; turnoverTrend?: boolean; b20?: boolean; b55?: boolean; b120?: boolean; bPilot55?: boolean; r2?: boolean; h1?: boolean; h1Trades?: boolean };
 export type RatioPanels = { r2?: RatioPoint[]; h1?: RatioPoint[] };
 const RATIO_PANELS = [
   { key: 'r2', name: '创业板择时', label: '创业板 ÷ 红利', shadeColor: '#94a3b8', shadeName: '灰底' },
@@ -1209,7 +1209,7 @@ export function renderEquityChart(svg: SVGSVGElement, series: EquityPoint[], nex
   const turnoverValues = turnoverPoints.flatMap(point => point ? [point.weighted] : []);
   const showTurnover = turnoverValues.length > 0;
   const turnoverTop = (showVolume ? volumeTop + volumeHeight : priceTop + priceHeight) + panelGap;
-  // 申赎篮子宽度 B20 / B55 / B120：只有调用方传入已核验快照（目前仅 159593）时才画，排在成交额加权趋势之后；
+  // 申赎篮子宽度 B20 / B55 / B120：只有调用方传入已核验快照（159593 三周期；试点 159845 / 588000 只有 B55）时才画，排在成交额加权趋势之后；
   // 三个周期同一副图、同一 0–100% 刻度，各自开关；按日期对齐 K 线，缺失断线。
   const bShown = b20 ? B_WINDOWS.filter(n => indicators[`b${n}`] && b20.periods.has(n)) : [];
   const bPoints = new Map(bShown.map(n => [n, bars.map(bar => b20!.periods.get(n)!.points.get(bar.date))]));
@@ -1530,7 +1530,8 @@ export function renderEquityChart(svg: SVGSVGElement, series: EquityPoint[], nex
       legendX -= sample + spacing;
     }
     const spans = bWindows.join("/");
-    b20Svg = title(b20Top, compact ? '篮子宽度' : `申赎篮子宽度（收盘，前 ${spans} 日）· 0–100% · 截至 ${b20!.through}`, '#0f766e', 'b20')
+    const tag = b20!.pilot ? (b20!.pilot.availability === 'observation' ? ' · 试点观察版' : ' · 试点') : '';
+    b20Svg = title(b20Top, compact ? `篮子宽度${b20!.pilot ? ' B55' : ''}` : `申赎篮子宽度（收盘，前 ${spans} 日）· 0–100% · 截至 ${b20!.through}${tag}`, '#0f766e', 'b20')
       + `<g class="b-legend">${legend}</g>` + frame(b20Top, panelHeight) + grid + lines;
   }
   const tipLines = [...(noGrid ? ['date', 'open', 'low', 'change'] : ['date', 'trade', 'open', 'low', 'change']), ...(showTurnover ? ['turnover', 'turnover-ema'] : []), ...(showB20 ? [...bWindows.map(n => `b${n}`), 'b-note'] : []), ...(macdTrades ? ['mtrade'] : []), ...plans.map(plan => `plan-${plan.key}`)];

@@ -1,0 +1,1550 @@
+{
+ "code": "588000",
+ "name": "科创50ETF华夏",
+ "index": "000688",
+ "through": "2026-12-04",
+ "generatedAt": "2026-12-05T18:19:51+08:00",
+ "script": "scripts/grid_breadth_pilot.py",
+ "windows": [
+  55
+ ],
+ "pcf_days": 20,
+ "availability": "observation",
+ "calendar": {
+  "codes": [
+   "000001",
+   "600000",
+   "601318"
+  ],
+  "from": "2026-08-13",
+  "to": "2026-12-04",
+  "meta": [
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=2000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE&sortColumns=TRADE_DATE&sortTypes=1&filter=%28SECURITY_CODE+in+%28%22000001%22%2C%22600000%22%2C%22601318%22%29%29%28TRADE_DATE%3E%3D%272026-05-19%27%29",
+    "status": 200,
+    "bytes": 25609,
+    "sha256": "11d49db98aca971f96dbc812f85d15d6cc63663bf6e0c051168d574f8014c7c3",
+    "fetched_at": "2026-12-05T18:17:56+08:00"
+   }
+  ]
+ },
+ "daily": {
+  "2026-08-13": {
+   "rows": 5543,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-13%27%29",
+     "status": 200,
+     "bytes": 614765,
+     "sha256": "5ab88611a16c09c420ccb7937c2ab67ad13625f4b42237ab995f63781cfac65d",
+     "fetched_at": "2026-12-05T18:01:49+08:00"
+    }
+   ]
+  },
+  "2026-08-14": {
+   "rows": 5543,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-14%27%29",
+     "status": 200,
+     "bytes": 611971,
+     "sha256": "606fc101ab77b5c3ec11d4a2c042cb40948516ff50eafa852a697c15182da207",
+     "fetched_at": "2026-12-05T18:01:53+08:00"
+    }
+   ]
+  },
+  "2026-08-17": {
+   "rows": 5544,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-17%27%29",
+     "status": 200,
+     "bytes": 610755,
+     "sha256": "bf9ca673c9ab62ac7c357aa54d97092e0755c63818a21fb5bf2675085456392c",
+     "fetched_at": "2026-12-05T18:01:56+08:00"
+    }
+   ]
+  },
+  "2026-08-18": {
+   "rows": 5545,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-18%27%29",
+     "status": 200,
+     "bytes": 613426,
+     "sha256": "7f1f23a7e323f324e4c77846736643320bcf27595d189c5423c94ef16dba44db",
+     "fetched_at": "2026-12-05T18:02:01+08:00"
+    }
+   ]
+  },
+  "2026-08-19": {
+   "rows": 5547,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-19%27%29",
+     "status": 200,
+     "bytes": 616251,
+     "sha256": "013671b2e7939f4288c878ff1eba928c2c37282de0a50c9dd65bc52edd9c04e8",
+     "fetched_at": "2026-12-05T18:02:04+08:00"
+    }
+   ]
+  },
+  "2026-08-20": {
+   "rows": 5548,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-20%27%29",
+     "status": 200,
+     "bytes": 611815,
+     "sha256": "72a5a2bc634cae8a5459e0218f4e40d87ae9bd41981b68a3ed252cbf52be6b2d",
+     "fetched_at": "2026-12-05T18:02:07+08:00"
+    }
+   ]
+  },
+  "2026-08-21": {
+   "rows": 5549,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-21%27%29",
+     "status": 200,
+     "bytes": 612583,
+     "sha256": "0657e86beb1f84afa4961fc4801de5f25aa9e74c891607892e71f37a2fdf6131",
+     "fetched_at": "2026-12-05T18:02:13+08:00"
+    }
+   ]
+  },
+  "2026-08-24": {
+   "rows": 5549,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-24%27%29",
+     "status": 200,
+     "bytes": 614255,
+     "sha256": "227ce448468ddf96349157da454bb4b2c3134c9f17b9d35d4d7089353b82ddd1",
+     "fetched_at": "2026-12-05T18:02:15+08:00"
+    }
+   ]
+  },
+  "2026-08-25": {
+   "rows": 5550,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-25%27%29",
+     "status": 200,
+     "bytes": 612359,
+     "sha256": "92dc129c1012560fd0cf713b93a408200390128d9e25f79c96b761a8ec64699c",
+     "fetched_at": "2026-12-05T18:02:19+08:00"
+    }
+   ]
+  },
+  "2026-08-26": {
+   "rows": 5550,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-26%27%29",
+     "status": 200,
+     "bytes": 612426,
+     "sha256": "b47f9e9acb95a8143d951db82b72ad2f220b2b381bb6b011b18479f1297fd5de",
+     "fetched_at": "2026-12-05T18:02:21+08:00"
+    }
+   ]
+  },
+  "2026-08-27": {
+   "rows": 5550,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-27%27%29",
+     "status": 200,
+     "bytes": 611321,
+     "sha256": "1627b0960247849037b229b41e26678ee1e84dc7e067f25e3b85b029ea308077",
+     "fetched_at": "2026-12-05T18:02:25+08:00"
+    }
+   ]
+  },
+  "2026-08-28": {
+   "rows": 5551,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-28%27%29",
+     "status": 200,
+     "bytes": 612869,
+     "sha256": "7f0e34d64d82ce095f3501377890738923a0253f7622bd2577928010c88e8950",
+     "fetched_at": "2026-12-05T18:02:29+08:00"
+    }
+   ]
+  },
+  "2026-08-31": {
+   "rows": 5551,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-31%27%29",
+     "status": 200,
+     "bytes": 612485,
+     "sha256": "99ed9a92e6c935d6889ab35445f2fc1a84108e51f9e10433b802b9ae8880fcb3",
+     "fetched_at": "2026-12-05T18:02:32+08:00"
+    }
+   ]
+  },
+  "2026-09-01": {
+   "rows": 5553,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-01%27%29",
+     "status": 200,
+     "bytes": 612970,
+     "sha256": "f5c712dca7bdf5c1a285766957c39d7b6efad21d2b6edcf1a333d8b65f2b7275",
+     "fetched_at": "2026-12-05T18:02:36+08:00"
+    }
+   ]
+  },
+  "2026-09-02": {
+   "rows": 5554,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-02%27%29",
+     "status": 200,
+     "bytes": 615254,
+     "sha256": "4b83b083c205f80769aa1bea526d999d525f61e8015807e0c085a5fcfb093e53",
+     "fetched_at": "2026-12-05T18:02:38+08:00"
+    }
+   ]
+  },
+  "2026-09-03": {
+   "rows": 5555,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-03%27%29",
+     "status": 200,
+     "bytes": 614501,
+     "sha256": "4d575649e08f03b719bdc9d5372d748d03d7ce30062b18829f2b445d84784486",
+     "fetched_at": "2026-12-05T18:02:43+08:00"
+    }
+   ]
+  },
+  "2026-09-04": {
+   "rows": 5556,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-04%27%29",
+     "status": 200,
+     "bytes": 613186,
+     "sha256": "41f60e2feedb4d79119a8930bbb92a6c3986a68bd7b0cd06174e990861def05e",
+     "fetched_at": "2026-12-05T18:02:47+08:00"
+    }
+   ]
+  },
+  "2026-09-07": {
+   "rows": 5558,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-07%27%29",
+     "status": 200,
+     "bytes": 612807,
+     "sha256": "d0a66cd2c36b1b1b85cdbb3d904bb0f29ebbe26de1a6cf9b2ac2604dfda3eb4e",
+     "fetched_at": "2026-12-05T18:02:49+08:00"
+    }
+   ]
+  },
+  "2026-09-08": {
+   "rows": 5558,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-08%27%29",
+     "status": 200,
+     "bytes": 613762,
+     "sha256": "86c8e9c9546e9873ab52743967335cd3f84496deea8cfcc53b3718f07fbc5111",
+     "fetched_at": "2026-12-05T18:02:52+08:00"
+    }
+   ]
+  },
+  "2026-09-09": {
+   "rows": 5560,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-09%27%29",
+     "status": 200,
+     "bytes": 615460,
+     "sha256": "95b805522a30cb55ca3c129457b977f30fbcc90dfadd538b7c9cdef9fdac9a5e",
+     "fetched_at": "2026-12-05T18:02:55+08:00"
+    }
+   ]
+  },
+  "2026-09-10": {
+   "rows": 5561,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-10%27%29",
+     "status": 200,
+     "bytes": 616764,
+     "sha256": "5105c5b2f2f8d64326e3657d04dee27ffbf5dfff8adf71eba2b8eccf3cd682f4",
+     "fetched_at": "2026-12-05T18:02:59+08:00"
+    }
+   ]
+  },
+  "2026-09-11": {
+   "rows": 5562,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-11%27%29",
+     "status": 200,
+     "bytes": 617546,
+     "sha256": "92154b4bd59bf00adfa69ebb77b655ba0851a0441dcfc43cd42634ba5aff184b",
+     "fetched_at": "2026-12-05T18:03:03+08:00"
+    }
+   ]
+  },
+  "2026-09-14": {
+   "rows": 5562,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-14%27%29",
+     "status": 200,
+     "bytes": 612952,
+     "sha256": "2763631b2bc0f357367c24ff767c68547a0b9907acdb5c298f2ea86b2b3f7ea0",
+     "fetched_at": "2026-12-05T18:03:05+08:00"
+    }
+   ]
+  },
+  "2026-09-15": {
+   "rows": 5562,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-15%27%29",
+     "status": 200,
+     "bytes": 617123,
+     "sha256": "b4e09d65b096d705e78ebd2fd076e2b3b278eaa1dc32afeebf925d30a9d54e1e",
+     "fetched_at": "2026-12-05T18:03:10+08:00"
+    }
+   ]
+  },
+  "2026-09-16": {
+   "rows": 5564,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-16%27%29",
+     "status": 200,
+     "bytes": 612320,
+     "sha256": "c305e2b32bcaba7ae9e895c00399c4d22f52241e0726351f9aed5b7f3074f935",
+     "fetched_at": "2026-12-05T18:03:15+08:00"
+    }
+   ]
+  },
+  "2026-09-17": {
+   "rows": 5565,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-17%27%29",
+     "status": 200,
+     "bytes": 614501,
+     "sha256": "31a80371b137ffbe88f8fcecd70b51d64c07a3efcc1f71fe59bff627765a9418",
+     "fetched_at": "2026-12-05T18:04:45+08:00"
+    }
+   ]
+  },
+  "2026-09-18": {
+   "rows": 5565,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-18%27%29",
+     "status": 200,
+     "bytes": 612549,
+     "sha256": "47fce1fb5e26f966a98cfe1a7e16053c960fd82bf9693889f94094b393e03797",
+     "fetched_at": "2026-12-05T18:04:47+08:00"
+    }
+   ]
+  },
+  "2026-09-21": {
+   "rows": 5565,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-21%27%29",
+     "status": 200,
+     "bytes": 613498,
+     "sha256": "5489b1cefeade19b792d978002e01252469117a349ff81dc2c1d459d22ef4494",
+     "fetched_at": "2026-12-05T18:04:51+08:00"
+    }
+   ]
+  },
+  "2026-09-22": {
+   "rows": 5567,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-22%27%29",
+     "status": 200,
+     "bytes": 615244,
+     "sha256": "d40812ce7da3be2aa7750a0511f0d4583d25e5a9c12c13a014d9b04af9edf8eb",
+     "fetched_at": "2026-12-05T18:04:55+08:00"
+    }
+   ]
+  },
+  "2026-09-23": {
+   "rows": 5568,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-23%27%29",
+     "status": 200,
+     "bytes": 616422,
+     "sha256": "dd8bf10a91ebd2ba296a6654570d92b42ae5c1198d6cfc0ad9fa44b159e2a5b5",
+     "fetched_at": "2026-12-05T18:04:59+08:00"
+    }
+   ]
+  },
+  "2026-09-24": {
+   "rows": 5569,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-24%27%29",
+     "status": 200,
+     "bytes": 616847,
+     "sha256": "42e0c703bfd199dfd036242ef8a061dcc694013993787bbd20282f06a90a6fae",
+     "fetched_at": "2026-12-05T18:05:03+08:00"
+    }
+   ]
+  },
+  "2026-09-28": {
+   "rows": 5569,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-28%27%29",
+     "status": 200,
+     "bytes": 617077,
+     "sha256": "da34b45a79e9d33927dd36f1ed01d81608a4af87aa8426815555c176d0288101",
+     "fetched_at": "2026-12-05T18:05:07+08:00"
+    }
+   ]
+  },
+  "2026-09-29": {
+   "rows": 5571,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-29%27%29",
+     "status": 200,
+     "bytes": 614208,
+     "sha256": "7a25a2cbf5c0fd07698105ac832686b56b189e231407bce3e59d945649aa0a73",
+     "fetched_at": "2026-12-05T18:05:10+08:00"
+    }
+   ]
+  },
+  "2026-09-30": {
+   "rows": 5572,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-30%27%29",
+     "status": 200,
+     "bytes": 615133,
+     "sha256": "c1a46bb74967c872f5087811c8f9e89f6c904b39d6628e0494092f91a46e8a77",
+     "fetched_at": "2026-12-05T18:05:12+08:00"
+    }
+   ]
+  },
+  "2026-10-08": {
+   "rows": 5572,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-08%27%29",
+     "status": 200,
+     "bytes": 616693,
+     "sha256": "db5978f45bdcabea2e2af068011f2357b1e96c0ebe3ad5cfd97032a3a81f6296",
+     "fetched_at": "2026-12-05T18:05:17+08:00"
+    }
+   ]
+  },
+  "2026-10-09": {
+   "rows": 5573,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-09%27%29",
+     "status": 200,
+     "bytes": 615078,
+     "sha256": "8a7b883027b2bedb5e5b6bbe8d92fa3c4ac8ff2f326d8244b04189cd03e96196",
+     "fetched_at": "2026-12-05T18:05:21+08:00"
+    }
+   ]
+  },
+  "2026-10-12": {
+   "rows": 5573,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-12%27%29",
+     "status": 200,
+     "bytes": 617969,
+     "sha256": "8419cc6c56890e9e4bb6ef43a92d5bec0837d1012ddb2f61e2217a7fb85fdb04",
+     "fetched_at": "2026-12-05T18:05:24+08:00"
+    }
+   ]
+  },
+  "2026-10-13": {
+   "rows": 5574,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-13%27%29",
+     "status": 200,
+     "bytes": 614875,
+     "sha256": "9a11368e7e6a80db7567415663a4402ea89698106d334fa01edbc66874e0380e",
+     "fetched_at": "2026-12-05T18:05:28+08:00"
+    }
+   ]
+  },
+  "2026-10-14": {
+   "rows": 5574,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-14%27%29",
+     "status": 200,
+     "bytes": 618030,
+     "sha256": "fcf804fd4b89505fba96919ab1f5a454ba571bcface1a6ac07fe6c6c8b928f1b",
+     "fetched_at": "2026-12-05T18:05:33+08:00"
+    }
+   ]
+  },
+  "2026-10-15": {
+   "rows": 5576,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-15%27%29",
+     "status": 200,
+     "bytes": 619283,
+     "sha256": "81a90e85529e3fcf41a772445401d3a9fd5fb11a89ee4e4d5a3815a0ad5fa5c1",
+     "fetched_at": "2026-12-05T18:05:37+08:00"
+    }
+   ]
+  },
+  "2026-10-16": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-16%27%29",
+     "status": 200,
+     "bytes": 615204,
+     "sha256": "3a385d7225d949dac030590a13cf41d8352343cb6c0de6d3ff20a13d7c215feb",
+     "fetched_at": "2026-12-05T18:05:43+08:00"
+    }
+   ]
+  },
+  "2026-10-19": {
+   "rows": 5575,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-19%27%29",
+     "status": 200,
+     "bytes": 615515,
+     "sha256": "97b270bfab46e7465fdf14505d7199cf46d4922fbe038443b720170d0e0e58db",
+     "fetched_at": "2026-12-05T18:05:46+08:00"
+    }
+   ]
+  },
+  "2026-10-20": {
+   "rows": 5575,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-20%27%29",
+     "status": 200,
+     "bytes": 614862,
+     "sha256": "3ac25c25bdd71b2866b77c36bf2a0bf1dfcaeeca77ea6d53c021a7a0d2566a51",
+     "fetched_at": "2026-12-05T18:05:48+08:00"
+    }
+   ]
+  },
+  "2026-10-21": {
+   "rows": 5576,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-21%27%29",
+     "status": 200,
+     "bytes": 615237,
+     "sha256": "f66b9ef6d61da0bd5627818c236e87274121f64f4fc3e2da633752e36eacf770",
+     "fetched_at": "2026-12-05T18:05:52+08:00"
+    }
+   ]
+  },
+  "2026-10-22": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-22%27%29",
+     "status": 200,
+     "bytes": 618699,
+     "sha256": "cc2f84e9f4a8405439f5a793467b9fe257b169bf1c3f024fb389d4dabf1427aa",
+     "fetched_at": "2026-12-05T18:05:54+08:00"
+    }
+   ]
+  },
+  "2026-10-23": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-23%27%29",
+     "status": 200,
+     "bytes": 613807,
+     "sha256": "84c9d8cfb3b870fc9fdfbac846a5a3b7dd609b0216ed19d3e0387859c43890a6",
+     "fetched_at": "2026-12-05T18:05:59+08:00"
+    }
+   ]
+  },
+  "2026-10-26": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-26%27%29",
+     "status": 200,
+     "bytes": 616085,
+     "sha256": "67c5f7bd0b207dfc80a46407212955136c524e4dcef7da92745e8df7e7cbd1ee",
+     "fetched_at": "2026-12-05T18:06:01+08:00"
+    }
+   ]
+  },
+  "2026-10-27": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-27%27%29",
+     "status": 200,
+     "bytes": 618931,
+     "sha256": "dc69e298a639b43f6e324c5b593b1e10a0a39899513be0ebad829cd0c1734167",
+     "fetched_at": "2026-12-05T18:06:04+08:00"
+    }
+   ]
+  },
+  "2026-10-28": {
+   "rows": 5576,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-28%27%29",
+     "status": 200,
+     "bytes": 613526,
+     "sha256": "afdbceba361a536723a351a81c88fe1931da504707d6fbaff53f52cab726c1d5",
+     "fetched_at": "2026-12-05T18:06:09+08:00"
+    }
+   ]
+  },
+  "2026-10-29": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-29%27%29",
+     "status": 200,
+     "bytes": 618543,
+     "sha256": "c140dba68212dfccde3debf8c49b4cb044c3e6c0351e9ab523287af4d90ab566",
+     "fetched_at": "2026-12-05T18:06:11+08:00"
+    }
+   ]
+  },
+  "2026-10-30": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-30%27%29",
+     "status": 200,
+     "bytes": 618034,
+     "sha256": "73a85da9ab5af340043bbdc2fb16ec47b3af3b10d87c379b34846252e388110e",
+     "fetched_at": "2026-12-05T18:06:15+08:00"
+    }
+   ]
+  },
+  "2026-11-02": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-02%27%29",
+     "status": 200,
+     "bytes": 614243,
+     "sha256": "0d2245bb2082657e66fafcecfb7ef63cf12099d41d1e4514f2957f6bb4c9a059",
+     "fetched_at": "2026-12-05T18:06:18+08:00"
+    }
+   ]
+  },
+  "2026-11-03": {
+   "rows": 5578,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-03%27%29",
+     "status": 200,
+     "bytes": 616006,
+     "sha256": "f00a6095c7f1670180bf536d34f926f12a45c4435e140c767f6e2cc47525bf41",
+     "fetched_at": "2026-12-05T18:06:20+08:00"
+    }
+   ]
+  },
+  "2026-11-04": {
+   "rows": 5578,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-04%27%29",
+     "status": 200,
+     "bytes": 614015,
+     "sha256": "148a114b5a1e9a41fcebabf600b3385af410fb3250bc6f913ec7cecd6e3f71f5",
+     "fetched_at": "2026-12-05T18:06:23+08:00"
+    }
+   ]
+  },
+  "2026-11-05": {
+   "rows": 5578,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-05%27%29",
+     "status": 200,
+     "bytes": 614470,
+     "sha256": "a2ca9ef3793837f5c06fe36cb0337886f6e13baa3a67c05dc9a6931c8e98d0d6",
+     "fetched_at": "2026-12-05T18:06:28+08:00"
+    }
+   ]
+  },
+  "2026-11-06": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-06%27%29",
+     "status": 200,
+     "bytes": 618605,
+     "sha256": "c2b907dfb97ef345b7b29c1d82449e260deabfc3ec0183a190cc322d04df621c",
+     "fetched_at": "2026-12-05T18:06:34+08:00"
+    }
+   ]
+  },
+  "2026-11-09": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-09%27%29",
+     "status": 200,
+     "bytes": 615899,
+     "sha256": "db5b8128338c7406444df2301316c0729d86f6406a6a575ba431381f3a6106d9",
+     "fetched_at": "2026-12-05T18:06:36+08:00"
+    }
+   ]
+  },
+  "2026-11-10": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-10%27%29",
+     "status": 200,
+     "bytes": 614287,
+     "sha256": "e8044963855f927cb9bcb93c67ec0823c560d8a658a19fd83dda4a6d84932bae",
+     "fetched_at": "2026-12-05T18:06:40+08:00"
+    }
+   ]
+  },
+  "2026-11-11": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-11%27%29",
+     "status": 200,
+     "bytes": 614383,
+     "sha256": "5a8f8d4f8b84b7cae7fbd1c4375821efea4480efc377dce2c5ac2dd3e41610ff",
+     "fetched_at": "2026-12-05T18:06:44+08:00"
+    }
+   ]
+  },
+  "2026-11-12": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-12%27%29",
+     "status": 200,
+     "bytes": 619114,
+     "sha256": "5b660c25a77de161e097dd8ae19b39a5d7b1f194488a7d1006661dc113b6831b",
+     "fetched_at": "2026-12-05T18:06:49+08:00"
+    }
+   ]
+  },
+  "2026-11-13": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-13%27%29",
+     "status": 200,
+     "bytes": 618905,
+     "sha256": "a2899d3080b52cbb4864870d0607651299b7780a123fba5b8e28c62b73b85ce1",
+     "fetched_at": "2026-12-05T18:06:51+08:00"
+    }
+   ]
+  },
+  "2026-11-16": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-16%27%29",
+     "status": 200,
+     "bytes": 617884,
+     "sha256": "f1a2889d0fae9a4c0e36d983496aee6b2909aee2109f27a1b78ec1adf69ac518",
+     "fetched_at": "2026-12-05T18:06:55+08:00"
+    }
+   ]
+  },
+  "2026-11-17": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-17%27%29",
+     "status": 200,
+     "bytes": 617202,
+     "sha256": "2cb701a44b06a5facfb37b28580d64a86bc38acdc02f4001df48a868e33f9a97",
+     "fetched_at": "2026-12-05T18:06:59+08:00"
+    }
+   ]
+  },
+  "2026-11-18": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-18%27%29",
+     "status": 200,
+     "bytes": 617424,
+     "sha256": "815392504304e70f21e18dd6bce0e55f3d31ddfe25f9ba8ae0ac487537ef8377",
+     "fetched_at": "2026-12-05T18:07:02+08:00"
+    }
+   ]
+  },
+  "2026-11-19": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-19%27%29",
+     "status": 200,
+     "bytes": 618825,
+     "sha256": "fe157360a1f8e80066f83a4c9c77b6ec1f1efe021040368d425627326ab8b776",
+     "fetched_at": "2026-12-05T18:07:04+08:00"
+    }
+   ]
+  },
+  "2026-11-20": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-20%27%29",
+     "status": 200,
+     "bytes": 619365,
+     "sha256": "301d6e1663c20a0b6029e800b6d7030e15ad58a1ee44070a00e61177dbf5e3a2",
+     "fetched_at": "2026-12-05T18:09:43+08:00"
+    }
+   ]
+  },
+  "2026-11-23": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-23%27%29",
+     "status": 200,
+     "bytes": 613457,
+     "sha256": "5d0f2a93be608bd55a1c711b8b456f294cec74a512bf9c6fc89fbfce4f574041",
+     "fetched_at": "2026-12-05T18:09:46+08:00"
+    }
+   ]
+  },
+  "2026-11-24": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-24%27%29",
+     "status": 200,
+     "bytes": 616753,
+     "sha256": "4c89f37f31bb9ddbe4aaec81c8b2248ae569b3f2d126bc45bc18b3bd555397d1",
+     "fetched_at": "2026-12-05T18:09:48+08:00"
+    }
+   ]
+  },
+  "2026-11-25": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-25%27%29",
+     "status": 200,
+     "bytes": 618538,
+     "sha256": "8a53bb172f06c6f43a79fb03ec05991279848ac955f3f57372a809a5e27d8187",
+     "fetched_at": "2026-12-05T18:09:52+08:00"
+    }
+   ]
+  },
+  "2026-11-26": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-26%27%29",
+     "status": 200,
+     "bytes": 616089,
+     "sha256": "cbacd840f097cf0802d806060935e4c138024e5ecb0e10fc92d1392b9dd32654",
+     "fetched_at": "2026-12-05T18:09:57+08:00"
+    }
+   ]
+  },
+  "2026-11-27": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-27%27%29",
+     "status": 200,
+     "bytes": 614974,
+     "sha256": "6dbc51c518ae5a09583173ce6533acd63ff0046e9ccc1eff20760f3e61e31b69",
+     "fetched_at": "2026-12-05T18:10:01+08:00"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-30%27%29",
+     "status": 200,
+     "bytes": 614252,
+     "sha256": "0379e4cd72d57da87afed5567e2a27e751fa86da117160589cd52f1a58a5b007",
+     "fetched_at": "2026-12-05T18:10:04+08:00"
+    }
+   ]
+  },
+  "2026-12-01": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-01%27%29",
+     "status": 200,
+     "bytes": 617153,
+     "sha256": "6df50b2d11755191055a580bb956c8dedc2cf8180a23d6453040c5f4cf4331b2",
+     "fetched_at": "2026-12-05T18:10:09+08:00"
+    }
+   ]
+  },
+  "2026-12-02": {
+   "rows": 5582,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-02%27%29",
+     "status": 200,
+     "bytes": 614482,
+     "sha256": "301c9cdce8b0de3dedd917213daeb99c1853899ea4faa0eea38ed6ffb81d494d",
+     "fetched_at": "2026-12-05T18:10:13+08:00"
+    }
+   ]
+  },
+  "2026-12-03": {
+   "rows": 5583,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-03%27%29",
+     "status": 200,
+     "bytes": 614786,
+     "sha256": "bbcdc5ca6546e140c824248ade8dc9b0da518b6682f30cee5d131b878f19e64a",
+     "fetched_at": "2026-12-05T18:10:16+08:00"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "rows": 5582,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-04%27%29",
+     "status": 200,
+     "bytes": 619649,
+     "sha256": "05f9e4d145b9235e3f8e6d9fd37c8f16246b3315681dc7eaf9edb0568d3076b1",
+     "fetched_at": "2026-12-05T18:10:17+08:00"
+    }
+   ]
+  }
+ },
+ "events": {
+  "pages": [
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=500&reportName=RPT_SHAREBONUS_DET&columns=SECURITY_CODE%2CEX_DIVIDEND_DATE%2CASSIGN_PROGRESS%2CIMPL_PLAN_PROFILE&sortColumns=EX_DIVIDEND_DATE&sortTypes=1&filter=%28EX_DIVIDEND_DATE%3E%3D%272026-08-13%27%29%28EX_DIVIDEND_DATE%3C%3D%272026-12-04%27%29",
+    "status": 200,
+    "bytes": 80725,
+    "sha256": "14f594cef7870a4f49c98749fe4d4687d81172f65692fe5873844bd2db63e762",
+    "fetched_at": "2026-12-05T18:19:26+08:00"
+   },
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=2&pageSize=500&reportName=RPT_SHAREBONUS_DET&columns=SECURITY_CODE%2CEX_DIVIDEND_DATE%2CASSIGN_PROGRESS%2CIMPL_PLAN_PROFILE&sortColumns=EX_DIVIDEND_DATE&sortTypes=1&filter=%28EX_DIVIDEND_DATE%3E%3D%272026-08-13%27%29%28EX_DIVIDEND_DATE%3C%3D%272026-12-04%27%29",
+    "status": 200,
+    "bytes": 80748,
+    "sha256": "b1b886ab5aa8d60059f9417b0d6c05df442bbc3e7c21cf11f9f3c8ba6d532421",
+    "fetched_at": "2026-12-05T18:19:28+08:00"
+   },
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=3&pageSize=500&reportName=RPT_SHAREBONUS_DET&columns=SECURITY_CODE%2CEX_DIVIDEND_DATE%2CASSIGN_PROGRESS%2CIMPL_PLAN_PROFILE&sortColumns=EX_DIVIDEND_DATE&sortTypes=1&filter=%28EX_DIVIDEND_DATE%3E%3D%272026-08-13%27%29%28EX_DIVIDEND_DATE%3C%3D%272026-12-04%27%29",
+    "status": 200,
+    "bytes": 12404,
+    "sha256": "a295c533b2583eb7b51cfac788099f76c9cb1e047225cd08a6e47716c1121320",
+    "fetched_at": "2026-12-05T18:19:29+08:00"
+   }
+  ],
+  "records": 1076
+ },
+ "tencent_check": {},
+ "baskets": {
+  "v1": [
+   "688002",
+   "688008",
+   "688009",
+   "688012",
+   "688027",
+   "688036",
+   "688041",
+   "688047",
+   "688072",
+   "688082",
+   "688099",
+   "688111",
+   "688120",
+   "688122",
+   "688126",
+   "688169",
+   "688183",
+   "688187",
+   "688188",
+   "688213",
+   "688220",
+   "688223",
+   "688249",
+   "688256",
+   "688271",
+   "688303",
+   "688347",
+   "688361",
+   "688375",
+   "688396",
+   "688469",
+   "688472",
+   "688498",
+   "688506",
+   "688521",
+   "688525",
+   "688568",
+   "688578",
+   "688599",
+   "688629",
+   "688702",
+   "688728",
+   "688729",
+   "688775",
+   "688777",
+   "688795",
+   "688802",
+   "688820",
+   "688981",
+   "689009"
+  ]
+ },
+ "names": {
+  "688002": "睿创微纳",
+  "688008": "澜起科技",
+  "688009": "中国通号",
+  "688012": "中微公司",
+  "688027": "国盾量子",
+  "688036": "传音控股",
+  "688041": "海光信息",
+  "688047": "龙芯中科",
+  "688072": "拓荆科技",
+  "688082": "盛美上海",
+  "688099": "晶晨股份",
+  "688111": "金山办公",
+  "688120": "华海清科",
+  "688122": "西部超导",
+  "688126": "沪硅产业",
+  "688169": "石头科技",
+  "688183": "生益电子",
+  "688187": "时代电气",
+  "688188": "柏楚电子",
+  "688213": "思特威",
+  "688220": "翱捷科技",
+  "688223": "晶科能源",
+  "688249": "晶合集成",
+  "688256": "寒武纪",
+  "688271": "联影医疗",
+  "688303": "大全能源",
+  "688347": "华虹宏力",
+  "688361": "中科飞测",
+  "688375": "国博电子",
+  "688396": "华润微",
+  "688469": "芯联集成",
+  "688472": "阿特斯",
+  "688498": "源杰科技",
+  "688506": "百利天恒",
+  "688521": "芯原股份",
+  "688525": "佰维存储",
+  "688568": "中科星图",
+  "688578": "艾力斯",
+  "688599": "天合光能",
+  "688629": "华丰科技",
+  "688702": "盛科通信",
+  "688728": "格科微",
+  "688729": "屹唐股份",
+  "688775": "影石创新",
+  "688777": "中控技术",
+  "688795": "摩尔线程",
+  "688802": "沐曦股份",
+  "688820": "盛合晶微",
+  "688981": "中芯国际",
+  "689009": "九号公司"
+ },
+ "pcf": {
+  "2026-11-09": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-09"
+   },
+   "list_sha256": "df11445bcb60e8fc7576d54478762846e3a1c07dc0d1f5a909e77d6353eb5d5d",
+   "fetched_at": "2026-12-05T18:17:58+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261109.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19158,
+   "sha256": "dee3811a7996448c8f053ff122bb502970c65f741e15dd0fde13a7930d2e4911",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-10": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-10"
+   },
+   "list_sha256": "582542cb44847fe4890d5cc6104191c2606b75e2d628828c2e9b1ebce69722ee",
+   "fetched_at": "2026-12-05T18:18:01+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261110.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19157,
+   "sha256": "cce7813bb3a90730de4ab362f9aa0715524b2c1be309dee427b57d867e1709f0",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-11": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-11"
+   },
+   "list_sha256": "cd8b77ddb89d682fe572e2c961707f851be858462578c0c8facce3ffa123cea3",
+   "fetched_at": "2026-12-05T18:18:06+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261111.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19154,
+   "sha256": "41e8947ca04f0793f791945cf4cb62f191511ed701a2c6ee2ad49015cd0bb397",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-12": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-12"
+   },
+   "list_sha256": "417251c397e05a8dde08b42df51081b2789b7ed2f7dd5c180942a829a97ef613",
+   "fetched_at": "2026-12-05T18:18:09+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261112.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19150,
+   "sha256": "7a9a6fbeb986c5c5a62c4b2e0f0181d67da15e8579847a4c9735f5d3d63b8735",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-13": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-13"
+   },
+   "list_sha256": "306be5c628b1d7fef4d6e330d46954af41c218b9877faa8a126f173e1ccd69e5",
+   "fetched_at": "2026-12-05T18:18:15+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261113.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19155,
+   "sha256": "02b56214116ccb79a032519b016eaae5f79c996dc46a43ed455cf5265e3f1fb4",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-16": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-16"
+   },
+   "list_sha256": "74af6295d29251b60b1651c24c7a52639990f904a63719a7bfe616947b335e10",
+   "fetched_at": "2026-12-05T18:18:18+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261116.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19153,
+   "sha256": "f9d099b2a45fd9e616b943aa68174dc7cd8e23993bbb1553712a1ac79164a7f4",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-17": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-17"
+   },
+   "list_sha256": "2a606d5e287671809835dd1efe0787f31354f593f63d7107a27d7b620a5ed770",
+   "fetched_at": "2026-12-05T18:18:22+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261117.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19154,
+   "sha256": "0b199fccd09069fd7c16b6f6a9a1853360c07a251b45a6416a9ba69f37fbe25d",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-18": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-18"
+   },
+   "list_sha256": "961197ad46c18df77fceae7c6da32f4b68f9154211f1d3246ebeef5e4288b4cd",
+   "fetched_at": "2026-12-05T18:18:26+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261118.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19156,
+   "sha256": "0dbf267cde5f612542ae4d1aa69cb837c10d46378cfce9a7a4d98d13d875532d",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-19": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-19"
+   },
+   "list_sha256": "cc619db2c3f6c28c77e01273c8ae827955b024bf2749e806702801888b3eb508",
+   "fetched_at": "2026-12-05T18:18:30+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261119.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19158,
+   "sha256": "9bcd358ecde7f895240161b2d3cd23cd39964d3b1d43cb7a2a2c58f5a974761f",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-20": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-20"
+   },
+   "list_sha256": "d90795f7e7a2007ac2eeb3589b7c64813db4773f7865a06e39ba850945e44e7d",
+   "fetched_at": "2026-12-05T18:18:34+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261120.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19162,
+   "sha256": "989d400d0e7e32f03febddaf457fa6c1d475376bc37697ed60e2f2e8377ef402",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-23": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-23"
+   },
+   "list_sha256": "aca4729ef28ac68dfbd51d3d94ff2e61d4a594169864011d03eb11cbad40b32c",
+   "fetched_at": "2026-12-05T18:18:39+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261123.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19158,
+   "sha256": "66523fd5075b7dcf269073e764430df47e0cdcdc379d2f8e9c5e907f591dd005",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-24": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-24"
+   },
+   "list_sha256": "478e3860a446d70f2a68684dd1777b74bb9df6d2427c0543d444b3ce79719603",
+   "fetched_at": "2026-12-05T18:18:43+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261124.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19154,
+   "sha256": "24a41443cda9fd756f98b78e263b70b4c873a6f221d2f49a5e7b07d4df93a9f6",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-25": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-25"
+   },
+   "list_sha256": "d5dc8c6cf35cac84173bc8be7f069988b70b7e9f6e11eceff565e3ad277c245b",
+   "fetched_at": "2026-12-05T18:18:48+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261125.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19149,
+   "sha256": "6b1913450ac6ac2bdac4fbf7e252c68f796104c20cfc426598a46cb0b8abe942",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-26": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-26"
+   },
+   "list_sha256": "6c282275c33c0b79449be96702c03f5055857f861d78c5992ab463989b9d003b",
+   "fetched_at": "2026-12-05T18:18:51+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261126.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19151,
+   "sha256": "ea2fdb4c54d80d200c73d39c5742580a0e91e61a16f962c4f67db12f44b98ddb",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-27": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-27"
+   },
+   "list_sha256": "b15c019fc5a9f98b2b820cea48f79d5005bf6084522945aa99cb9b3830b66564",
+   "fetched_at": "2026-12-05T18:18:55+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261127.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19151,
+   "sha256": "23f9fdbe536f21c1430d085f8be61d6598e1904225c8ceffbdbfcc386bab7aa8",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-11-30": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-11-30"
+   },
+   "list_sha256": "e204249f9f32c40161382eda13a1ac97fc721fa0c627a9e2592653f29553873a",
+   "fetched_at": "2026-12-05T18:19:01+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261130.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19153,
+   "sha256": "537bb4d681181f7ed1d5437707e886ef71a772be439b5831bc7759613eb09348",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-12-01": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-12-01"
+   },
+   "list_sha256": "a267dd3af98410558421bc011c187116042e7439d1e5bb0790e7042b85e6ab06",
+   "fetched_at": "2026-12-05T18:19:04+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261201.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19156,
+   "sha256": "b54aa1f66a527e8ffdf08708296526ed82f74e1088b10fab7814354530c1138c",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-12-02": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-12-02"
+   },
+   "list_sha256": "4ac4aaea5af77f92df101e42958ca2ab4e1278a8b7e89a3e528ab6af503d7cb1",
+   "fetched_at": "2026-12-05T18:19:11+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261202.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19156,
+   "sha256": "100dc768621b5569bcc322b53d1dcbe54cd74c072d5e15e6e3db41b5083dc5a0",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 7,
+   "members": "v1"
+  },
+  "2026-12-03": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-12-03"
+   },
+   "list_sha256": "58d165caccebfcddbdc1c901939f29544625a6e5a4249e72d0d7bd38627beb8e",
+   "fetched_at": "2026-12-05T18:19:14+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261203.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19208,
+   "sha256": "efbfdfb320282cac60d55383435c08b786ff872e94e8fae3e9846db7caf2420f",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 6,
+   "members": "v1"
+  },
+  "2026-12-04": {
+   "url": "https://www.chinaamc.com/front/front/out/etf/tradeList",
+   "query": {
+    "fundCode": "588000",
+    "queryDate": "2026-12-04"
+   },
+   "list_sha256": "24dcaeccc0cf2ffc72719f766b263c14990a457b26aa59765fe17907fa4a8f97",
+   "fetched_at": "2026-12-05T18:19:20+08:00",
+   "status": 200,
+   "file": "https://www.chinaamc.com/front/front/out/etf/query/etfDownload",
+   "form": {
+    "fileName": "etfd_588000_20261204.xml",
+    "year": "2026",
+    "fundCode": "588000"
+   },
+   "last_modified": null,
+   "bytes": 19210,
+   "sha256": "09a7ad6ae0aea7e72ca71d4f3f09d9e57d452a93db5d1e547a20f982e11d842c",
+   "declared": 50,
+   "qty0": 0,
+   "must_cash": 6,
+   "members": "v1"
+  }
+ },
+ "stock_issues": {
+  "688009": {
+   "suspected": [
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18"
+   ]
+  }
+ },
+ "no_data": []
+}

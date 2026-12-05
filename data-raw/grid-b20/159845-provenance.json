@@ -1,0 +1,4431 @@
+{
+ "code": "159845",
+ "name": "中证1000ETF华夏",
+ "index": "000852",
+ "through": "2026-12-04",
+ "generatedAt": "2026-12-05T18:33:46+08:00",
+ "script": "scripts/grid_breadth_pilot.py",
+ "windows": [
+  55
+ ],
+ "pcf_days": 20,
+ "availability": "strict",
+ "calendar": {
+  "codes": [
+   "000001",
+   "600000",
+   "601318"
+  ],
+  "from": "2026-08-13",
+  "to": "2026-12-04",
+  "meta": [
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=2000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE&sortColumns=TRADE_DATE&sortTypes=1&filter=%28SECURITY_CODE+in+%28%22000001%22%2C%22600000%22%2C%22601318%22%29%29%28TRADE_DATE%3E%3D%272026-05-19%27%29",
+    "status": 200,
+    "bytes": 25609,
+    "sha256": "11d49db98aca971f96dbc812f85d15d6cc63663bf6e0c051168d574f8014c7c3",
+    "fetched_at": "2026-12-05T18:20:07+08:00"
+   }
+  ]
+ },
+ "daily": {
+  "2026-08-13": {
+   "rows": 5543,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-13%27%29",
+     "status": 200,
+     "bytes": 614765,
+     "sha256": "5ab88611a16c09c420ccb7937c2ab67ad13625f4b42237ab995f63781cfac65d",
+     "fetched_at": "2026-12-05T18:01:49+08:00"
+    }
+   ]
+  },
+  "2026-08-14": {
+   "rows": 5543,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-14%27%29",
+     "status": 200,
+     "bytes": 611971,
+     "sha256": "606fc101ab77b5c3ec11d4a2c042cb40948516ff50eafa852a697c15182da207",
+     "fetched_at": "2026-12-05T18:01:53+08:00"
+    }
+   ]
+  },
+  "2026-08-17": {
+   "rows": 5544,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-17%27%29",
+     "status": 200,
+     "bytes": 610755,
+     "sha256": "bf9ca673c9ab62ac7c357aa54d97092e0755c63818a21fb5bf2675085456392c",
+     "fetched_at": "2026-12-05T18:01:56+08:00"
+    }
+   ]
+  },
+  "2026-08-18": {
+   "rows": 5545,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-18%27%29",
+     "status": 200,
+     "bytes": 613426,
+     "sha256": "7f1f23a7e323f324e4c77846736643320bcf27595d189c5423c94ef16dba44db",
+     "fetched_at": "2026-12-05T18:02:01+08:00"
+    }
+   ]
+  },
+  "2026-08-19": {
+   "rows": 5547,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-19%27%29",
+     "status": 200,
+     "bytes": 616251,
+     "sha256": "013671b2e7939f4288c878ff1eba928c2c37282de0a50c9dd65bc52edd9c04e8",
+     "fetched_at": "2026-12-05T18:02:04+08:00"
+    }
+   ]
+  },
+  "2026-08-20": {
+   "rows": 5548,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-20%27%29",
+     "status": 200,
+     "bytes": 611815,
+     "sha256": "72a5a2bc634cae8a5459e0218f4e40d87ae9bd41981b68a3ed252cbf52be6b2d",
+     "fetched_at": "2026-12-05T18:02:07+08:00"
+    }
+   ]
+  },
+  "2026-08-21": {
+   "rows": 5549,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-21%27%29",
+     "status": 200,
+     "bytes": 612583,
+     "sha256": "0657e86beb1f84afa4961fc4801de5f25aa9e74c891607892e71f37a2fdf6131",
+     "fetched_at": "2026-12-05T18:02:13+08:00"
+    }
+   ]
+  },
+  "2026-08-24": {
+   "rows": 5549,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-24%27%29",
+     "status": 200,
+     "bytes": 614255,
+     "sha256": "227ce448468ddf96349157da454bb4b2c3134c9f17b9d35d4d7089353b82ddd1",
+     "fetched_at": "2026-12-05T18:02:15+08:00"
+    }
+   ]
+  },
+  "2026-08-25": {
+   "rows": 5550,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-25%27%29",
+     "status": 200,
+     "bytes": 612359,
+     "sha256": "92dc129c1012560fd0cf713b93a408200390128d9e25f79c96b761a8ec64699c",
+     "fetched_at": "2026-12-05T18:02:19+08:00"
+    }
+   ]
+  },
+  "2026-08-26": {
+   "rows": 5550,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-26%27%29",
+     "status": 200,
+     "bytes": 612426,
+     "sha256": "b47f9e9acb95a8143d951db82b72ad2f220b2b381bb6b011b18479f1297fd5de",
+     "fetched_at": "2026-12-05T18:02:21+08:00"
+    }
+   ]
+  },
+  "2026-08-27": {
+   "rows": 5550,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-27%27%29",
+     "status": 200,
+     "bytes": 611321,
+     "sha256": "1627b0960247849037b229b41e26678ee1e84dc7e067f25e3b85b029ea308077",
+     "fetched_at": "2026-12-05T18:02:25+08:00"
+    }
+   ]
+  },
+  "2026-08-28": {
+   "rows": 5551,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-28%27%29",
+     "status": 200,
+     "bytes": 612869,
+     "sha256": "7f0e34d64d82ce095f3501377890738923a0253f7622bd2577928010c88e8950",
+     "fetched_at": "2026-12-05T18:02:29+08:00"
+    }
+   ]
+  },
+  "2026-08-31": {
+   "rows": 5551,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-08-31%27%29",
+     "status": 200,
+     "bytes": 612485,
+     "sha256": "99ed9a92e6c935d6889ab35445f2fc1a84108e51f9e10433b802b9ae8880fcb3",
+     "fetched_at": "2026-12-05T18:02:32+08:00"
+    }
+   ]
+  },
+  "2026-09-01": {
+   "rows": 5553,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-01%27%29",
+     "status": 200,
+     "bytes": 612970,
+     "sha256": "f5c712dca7bdf5c1a285766957c39d7b6efad21d2b6edcf1a333d8b65f2b7275",
+     "fetched_at": "2026-12-05T18:02:36+08:00"
+    }
+   ]
+  },
+  "2026-09-02": {
+   "rows": 5554,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-02%27%29",
+     "status": 200,
+     "bytes": 615254,
+     "sha256": "4b83b083c205f80769aa1bea526d999d525f61e8015807e0c085a5fcfb093e53",
+     "fetched_at": "2026-12-05T18:02:38+08:00"
+    }
+   ]
+  },
+  "2026-09-03": {
+   "rows": 5555,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-03%27%29",
+     "status": 200,
+     "bytes": 614501,
+     "sha256": "4d575649e08f03b719bdc9d5372d748d03d7ce30062b18829f2b445d84784486",
+     "fetched_at": "2026-12-05T18:02:43+08:00"
+    }
+   ]
+  },
+  "2026-09-04": {
+   "rows": 5556,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-04%27%29",
+     "status": 200,
+     "bytes": 613186,
+     "sha256": "41f60e2feedb4d79119a8930bbb92a6c3986a68bd7b0cd06174e990861def05e",
+     "fetched_at": "2026-12-05T18:02:47+08:00"
+    }
+   ]
+  },
+  "2026-09-07": {
+   "rows": 5558,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-07%27%29",
+     "status": 200,
+     "bytes": 612807,
+     "sha256": "d0a66cd2c36b1b1b85cdbb3d904bb0f29ebbe26de1a6cf9b2ac2604dfda3eb4e",
+     "fetched_at": "2026-12-05T18:02:49+08:00"
+    }
+   ]
+  },
+  "2026-09-08": {
+   "rows": 5558,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-08%27%29",
+     "status": 200,
+     "bytes": 613762,
+     "sha256": "86c8e9c9546e9873ab52743967335cd3f84496deea8cfcc53b3718f07fbc5111",
+     "fetched_at": "2026-12-05T18:02:52+08:00"
+    }
+   ]
+  },
+  "2026-09-09": {
+   "rows": 5560,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-09%27%29",
+     "status": 200,
+     "bytes": 615460,
+     "sha256": "95b805522a30cb55ca3c129457b977f30fbcc90dfadd538b7c9cdef9fdac9a5e",
+     "fetched_at": "2026-12-05T18:02:55+08:00"
+    }
+   ]
+  },
+  "2026-09-10": {
+   "rows": 5561,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-10%27%29",
+     "status": 200,
+     "bytes": 616764,
+     "sha256": "5105c5b2f2f8d64326e3657d04dee27ffbf5dfff8adf71eba2b8eccf3cd682f4",
+     "fetched_at": "2026-12-05T18:02:59+08:00"
+    }
+   ]
+  },
+  "2026-09-11": {
+   "rows": 5562,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-11%27%29",
+     "status": 200,
+     "bytes": 617546,
+     "sha256": "92154b4bd59bf00adfa69ebb77b655ba0851a0441dcfc43cd42634ba5aff184b",
+     "fetched_at": "2026-12-05T18:03:03+08:00"
+    }
+   ]
+  },
+  "2026-09-14": {
+   "rows": 5562,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-14%27%29",
+     "status": 200,
+     "bytes": 612952,
+     "sha256": "2763631b2bc0f357367c24ff767c68547a0b9907acdb5c298f2ea86b2b3f7ea0",
+     "fetched_at": "2026-12-05T18:03:05+08:00"
+    }
+   ]
+  },
+  "2026-09-15": {
+   "rows": 5562,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-15%27%29",
+     "status": 200,
+     "bytes": 617123,
+     "sha256": "b4e09d65b096d705e78ebd2fd076e2b3b278eaa1dc32afeebf925d30a9d54e1e",
+     "fetched_at": "2026-12-05T18:03:10+08:00"
+    }
+   ]
+  },
+  "2026-09-16": {
+   "rows": 5564,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-16%27%29",
+     "status": 200,
+     "bytes": 612320,
+     "sha256": "c305e2b32bcaba7ae9e895c00399c4d22f52241e0726351f9aed5b7f3074f935",
+     "fetched_at": "2026-12-05T18:03:15+08:00"
+    }
+   ]
+  },
+  "2026-09-17": {
+   "rows": 5565,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-17%27%29",
+     "status": 200,
+     "bytes": 614501,
+     "sha256": "31a80371b137ffbe88f8fcecd70b51d64c07a3efcc1f71fe59bff627765a9418",
+     "fetched_at": "2026-12-05T18:04:45+08:00"
+    }
+   ]
+  },
+  "2026-09-18": {
+   "rows": 5565,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-18%27%29",
+     "status": 200,
+     "bytes": 612549,
+     "sha256": "47fce1fb5e26f966a98cfe1a7e16053c960fd82bf9693889f94094b393e03797",
+     "fetched_at": "2026-12-05T18:04:47+08:00"
+    }
+   ]
+  },
+  "2026-09-21": {
+   "rows": 5565,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-21%27%29",
+     "status": 200,
+     "bytes": 613498,
+     "sha256": "5489b1cefeade19b792d978002e01252469117a349ff81dc2c1d459d22ef4494",
+     "fetched_at": "2026-12-05T18:04:51+08:00"
+    }
+   ]
+  },
+  "2026-09-22": {
+   "rows": 5567,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-22%27%29",
+     "status": 200,
+     "bytes": 615244,
+     "sha256": "d40812ce7da3be2aa7750a0511f0d4583d25e5a9c12c13a014d9b04af9edf8eb",
+     "fetched_at": "2026-12-05T18:04:55+08:00"
+    }
+   ]
+  },
+  "2026-09-23": {
+   "rows": 5568,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-23%27%29",
+     "status": 200,
+     "bytes": 616422,
+     "sha256": "dd8bf10a91ebd2ba296a6654570d92b42ae5c1198d6cfc0ad9fa44b159e2a5b5",
+     "fetched_at": "2026-12-05T18:04:59+08:00"
+    }
+   ]
+  },
+  "2026-09-24": {
+   "rows": 5569,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-24%27%29",
+     "status": 200,
+     "bytes": 616847,
+     "sha256": "42e0c703bfd199dfd036242ef8a061dcc694013993787bbd20282f06a90a6fae",
+     "fetched_at": "2026-12-05T18:05:03+08:00"
+    }
+   ]
+  },
+  "2026-09-28": {
+   "rows": 5569,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-28%27%29",
+     "status": 200,
+     "bytes": 617077,
+     "sha256": "da34b45a79e9d33927dd36f1ed01d81608a4af87aa8426815555c176d0288101",
+     "fetched_at": "2026-12-05T18:05:07+08:00"
+    }
+   ]
+  },
+  "2026-09-29": {
+   "rows": 5571,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-29%27%29",
+     "status": 200,
+     "bytes": 614208,
+     "sha256": "7a25a2cbf5c0fd07698105ac832686b56b189e231407bce3e59d945649aa0a73",
+     "fetched_at": "2026-12-05T18:05:10+08:00"
+    }
+   ]
+  },
+  "2026-09-30": {
+   "rows": 5572,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-09-30%27%29",
+     "status": 200,
+     "bytes": 615133,
+     "sha256": "c1a46bb74967c872f5087811c8f9e89f6c904b39d6628e0494092f91a46e8a77",
+     "fetched_at": "2026-12-05T18:05:12+08:00"
+    }
+   ]
+  },
+  "2026-10-08": {
+   "rows": 5572,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-08%27%29",
+     "status": 200,
+     "bytes": 616693,
+     "sha256": "db5978f45bdcabea2e2af068011f2357b1e96c0ebe3ad5cfd97032a3a81f6296",
+     "fetched_at": "2026-12-05T18:05:17+08:00"
+    }
+   ]
+  },
+  "2026-10-09": {
+   "rows": 5573,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-09%27%29",
+     "status": 200,
+     "bytes": 615078,
+     "sha256": "8a7b883027b2bedb5e5b6bbe8d92fa3c4ac8ff2f326d8244b04189cd03e96196",
+     "fetched_at": "2026-12-05T18:05:21+08:00"
+    }
+   ]
+  },
+  "2026-10-12": {
+   "rows": 5573,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-12%27%29",
+     "status": 200,
+     "bytes": 617969,
+     "sha256": "8419cc6c56890e9e4bb6ef43a92d5bec0837d1012ddb2f61e2217a7fb85fdb04",
+     "fetched_at": "2026-12-05T18:05:24+08:00"
+    }
+   ]
+  },
+  "2026-10-13": {
+   "rows": 5574,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-13%27%29",
+     "status": 200,
+     "bytes": 614875,
+     "sha256": "9a11368e7e6a80db7567415663a4402ea89698106d334fa01edbc66874e0380e",
+     "fetched_at": "2026-12-05T18:05:28+08:00"
+    }
+   ]
+  },
+  "2026-10-14": {
+   "rows": 5574,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-14%27%29",
+     "status": 200,
+     "bytes": 618030,
+     "sha256": "fcf804fd4b89505fba96919ab1f5a454ba571bcface1a6ac07fe6c6c8b928f1b",
+     "fetched_at": "2026-12-05T18:05:33+08:00"
+    }
+   ]
+  },
+  "2026-10-15": {
+   "rows": 5576,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-15%27%29",
+     "status": 200,
+     "bytes": 619283,
+     "sha256": "81a90e85529e3fcf41a772445401d3a9fd5fb11a89ee4e4d5a3815a0ad5fa5c1",
+     "fetched_at": "2026-12-05T18:05:37+08:00"
+    }
+   ]
+  },
+  "2026-10-16": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-16%27%29",
+     "status": 200,
+     "bytes": 615204,
+     "sha256": "3a385d7225d949dac030590a13cf41d8352343cb6c0de6d3ff20a13d7c215feb",
+     "fetched_at": "2026-12-05T18:05:43+08:00"
+    }
+   ]
+  },
+  "2026-10-19": {
+   "rows": 5575,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-19%27%29",
+     "status": 200,
+     "bytes": 615515,
+     "sha256": "97b270bfab46e7465fdf14505d7199cf46d4922fbe038443b720170d0e0e58db",
+     "fetched_at": "2026-12-05T18:05:46+08:00"
+    }
+   ]
+  },
+  "2026-10-20": {
+   "rows": 5575,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-20%27%29",
+     "status": 200,
+     "bytes": 614862,
+     "sha256": "3ac25c25bdd71b2866b77c36bf2a0bf1dfcaeeca77ea6d53c021a7a0d2566a51",
+     "fetched_at": "2026-12-05T18:05:48+08:00"
+    }
+   ]
+  },
+  "2026-10-21": {
+   "rows": 5576,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-21%27%29",
+     "status": 200,
+     "bytes": 615237,
+     "sha256": "f66b9ef6d61da0bd5627818c236e87274121f64f4fc3e2da633752e36eacf770",
+     "fetched_at": "2026-12-05T18:05:52+08:00"
+    }
+   ]
+  },
+  "2026-10-22": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-22%27%29",
+     "status": 200,
+     "bytes": 618699,
+     "sha256": "cc2f84e9f4a8405439f5a793467b9fe257b169bf1c3f024fb389d4dabf1427aa",
+     "fetched_at": "2026-12-05T18:05:54+08:00"
+    }
+   ]
+  },
+  "2026-10-23": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-23%27%29",
+     "status": 200,
+     "bytes": 613807,
+     "sha256": "84c9d8cfb3b870fc9fdfbac846a5a3b7dd609b0216ed19d3e0387859c43890a6",
+     "fetched_at": "2026-12-05T18:05:59+08:00"
+    }
+   ]
+  },
+  "2026-10-26": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-26%27%29",
+     "status": 200,
+     "bytes": 616085,
+     "sha256": "67c5f7bd0b207dfc80a46407212955136c524e4dcef7da92745e8df7e7cbd1ee",
+     "fetched_at": "2026-12-05T18:06:01+08:00"
+    }
+   ]
+  },
+  "2026-10-27": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-27%27%29",
+     "status": 200,
+     "bytes": 618931,
+     "sha256": "dc69e298a639b43f6e324c5b593b1e10a0a39899513be0ebad829cd0c1734167",
+     "fetched_at": "2026-12-05T18:06:04+08:00"
+    }
+   ]
+  },
+  "2026-10-28": {
+   "rows": 5576,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-28%27%29",
+     "status": 200,
+     "bytes": 613526,
+     "sha256": "afdbceba361a536723a351a81c88fe1931da504707d6fbaff53f52cab726c1d5",
+     "fetched_at": "2026-12-05T18:06:09+08:00"
+    }
+   ]
+  },
+  "2026-10-29": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-29%27%29",
+     "status": 200,
+     "bytes": 618543,
+     "sha256": "c140dba68212dfccde3debf8c49b4cb044c3e6c0351e9ab523287af4d90ab566",
+     "fetched_at": "2026-12-05T18:06:11+08:00"
+    }
+   ]
+  },
+  "2026-10-30": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-10-30%27%29",
+     "status": 200,
+     "bytes": 618034,
+     "sha256": "73a85da9ab5af340043bbdc2fb16ec47b3af3b10d87c379b34846252e388110e",
+     "fetched_at": "2026-12-05T18:06:15+08:00"
+    }
+   ]
+  },
+  "2026-11-02": {
+   "rows": 5577,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-02%27%29",
+     "status": 200,
+     "bytes": 614243,
+     "sha256": "0d2245bb2082657e66fafcecfb7ef63cf12099d41d1e4514f2957f6bb4c9a059",
+     "fetched_at": "2026-12-05T18:06:18+08:00"
+    }
+   ]
+  },
+  "2026-11-03": {
+   "rows": 5578,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-03%27%29",
+     "status": 200,
+     "bytes": 616006,
+     "sha256": "f00a6095c7f1670180bf536d34f926f12a45c4435e140c767f6e2cc47525bf41",
+     "fetched_at": "2026-12-05T18:06:20+08:00"
+    }
+   ]
+  },
+  "2026-11-04": {
+   "rows": 5578,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-04%27%29",
+     "status": 200,
+     "bytes": 614015,
+     "sha256": "148a114b5a1e9a41fcebabf600b3385af410fb3250bc6f913ec7cecd6e3f71f5",
+     "fetched_at": "2026-12-05T18:06:23+08:00"
+    }
+   ]
+  },
+  "2026-11-05": {
+   "rows": 5578,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-05%27%29",
+     "status": 200,
+     "bytes": 614470,
+     "sha256": "a2ca9ef3793837f5c06fe36cb0337886f6e13baa3a67c05dc9a6931c8e98d0d6",
+     "fetched_at": "2026-12-05T18:06:28+08:00"
+    }
+   ]
+  },
+  "2026-11-06": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-06%27%29",
+     "status": 200,
+     "bytes": 618605,
+     "sha256": "c2b907dfb97ef345b7b29c1d82449e260deabfc3ec0183a190cc322d04df621c",
+     "fetched_at": "2026-12-05T18:06:34+08:00"
+    }
+   ]
+  },
+  "2026-11-09": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-09%27%29",
+     "status": 200,
+     "bytes": 615899,
+     "sha256": "db5b8128338c7406444df2301316c0729d86f6406a6a575ba431381f3a6106d9",
+     "fetched_at": "2026-12-05T18:06:36+08:00"
+    }
+   ]
+  },
+  "2026-11-10": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-10%27%29",
+     "status": 200,
+     "bytes": 614287,
+     "sha256": "e8044963855f927cb9bcb93c67ec0823c560d8a658a19fd83dda4a6d84932bae",
+     "fetched_at": "2026-12-05T18:06:40+08:00"
+    }
+   ]
+  },
+  "2026-11-11": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-11%27%29",
+     "status": 200,
+     "bytes": 614383,
+     "sha256": "5a8f8d4f8b84b7cae7fbd1c4375821efea4480efc377dce2c5ac2dd3e41610ff",
+     "fetched_at": "2026-12-05T18:06:44+08:00"
+    }
+   ]
+  },
+  "2026-11-12": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-12%27%29",
+     "status": 200,
+     "bytes": 619114,
+     "sha256": "5b660c25a77de161e097dd8ae19b39a5d7b1f194488a7d1006661dc113b6831b",
+     "fetched_at": "2026-12-05T18:06:49+08:00"
+    }
+   ]
+  },
+  "2026-11-13": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-13%27%29",
+     "status": 200,
+     "bytes": 618905,
+     "sha256": "a2899d3080b52cbb4864870d0607651299b7780a123fba5b8e28c62b73b85ce1",
+     "fetched_at": "2026-12-05T18:06:51+08:00"
+    }
+   ]
+  },
+  "2026-11-16": {
+   "rows": 5579,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-16%27%29",
+     "status": 200,
+     "bytes": 617884,
+     "sha256": "f1a2889d0fae9a4c0e36d983496aee6b2909aee2109f27a1b78ec1adf69ac518",
+     "fetched_at": "2026-12-05T18:06:55+08:00"
+    }
+   ]
+  },
+  "2026-11-17": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-17%27%29",
+     "status": 200,
+     "bytes": 617202,
+     "sha256": "2cb701a44b06a5facfb37b28580d64a86bc38acdc02f4001df48a868e33f9a97",
+     "fetched_at": "2026-12-05T18:06:59+08:00"
+    }
+   ]
+  },
+  "2026-11-18": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-18%27%29",
+     "status": 200,
+     "bytes": 617424,
+     "sha256": "815392504304e70f21e18dd6bce0e55f3d31ddfe25f9ba8ae0ac487537ef8377",
+     "fetched_at": "2026-12-05T18:07:02+08:00"
+    }
+   ]
+  },
+  "2026-11-19": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-19%27%29",
+     "status": 200,
+     "bytes": 618825,
+     "sha256": "fe157360a1f8e80066f83a4c9c77b6ec1f1efe021040368d425627326ab8b776",
+     "fetched_at": "2026-12-05T18:07:04+08:00"
+    }
+   ]
+  },
+  "2026-11-20": {
+   "rows": 5580,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-20%27%29",
+     "status": 200,
+     "bytes": 619365,
+     "sha256": "301d6e1663c20a0b6029e800b6d7030e15ad58a1ee44070a00e61177dbf5e3a2",
+     "fetched_at": "2026-12-05T18:09:43+08:00"
+    }
+   ]
+  },
+  "2026-11-23": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-23%27%29",
+     "status": 200,
+     "bytes": 613457,
+     "sha256": "5d0f2a93be608bd55a1c711b8b456f294cec74a512bf9c6fc89fbfce4f574041",
+     "fetched_at": "2026-12-05T18:09:46+08:00"
+    }
+   ]
+  },
+  "2026-11-24": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-24%27%29",
+     "status": 200,
+     "bytes": 616753,
+     "sha256": "4c89f37f31bb9ddbe4aaec81c8b2248ae569b3f2d126bc45bc18b3bd555397d1",
+     "fetched_at": "2026-12-05T18:09:48+08:00"
+    }
+   ]
+  },
+  "2026-11-25": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-25%27%29",
+     "status": 200,
+     "bytes": 618538,
+     "sha256": "8a53bb172f06c6f43a79fb03ec05991279848ac955f3f57372a809a5e27d8187",
+     "fetched_at": "2026-12-05T18:09:52+08:00"
+    }
+   ]
+  },
+  "2026-11-26": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-26%27%29",
+     "status": 200,
+     "bytes": 616089,
+     "sha256": "cbacd840f097cf0802d806060935e4c138024e5ecb0e10fc92d1392b9dd32654",
+     "fetched_at": "2026-12-05T18:09:57+08:00"
+    }
+   ]
+  },
+  "2026-11-27": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-27%27%29",
+     "status": 200,
+     "bytes": 614974,
+     "sha256": "6dbc51c518ae5a09583173ce6533acd63ff0046e9ccc1eff20760f3e61e31b69",
+     "fetched_at": "2026-12-05T18:10:01+08:00"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-11-30%27%29",
+     "status": 200,
+     "bytes": 614252,
+     "sha256": "0379e4cd72d57da87afed5567e2a27e751fa86da117160589cd52f1a58a5b007",
+     "fetched_at": "2026-12-05T18:10:04+08:00"
+    }
+   ]
+  },
+  "2026-12-01": {
+   "rows": 5581,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-01%27%29",
+     "status": 200,
+     "bytes": 617153,
+     "sha256": "6df50b2d11755191055a580bb956c8dedc2cf8180a23d6453040c5f4cf4331b2",
+     "fetched_at": "2026-12-05T18:10:09+08:00"
+    }
+   ]
+  },
+  "2026-12-02": {
+   "rows": 5582,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-02%27%29",
+     "status": 200,
+     "bytes": 614482,
+     "sha256": "301c9cdce8b0de3dedd917213daeb99c1853899ea4faa0eea38ed6ffb81d494d",
+     "fetched_at": "2026-12-05T18:10:13+08:00"
+    }
+   ]
+  },
+  "2026-12-03": {
+   "rows": 5583,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-03%27%29",
+     "status": 200,
+     "bytes": 614786,
+     "sha256": "bbcdc5ca6546e140c824248ade8dc9b0da518b6682f30cee5d131b878f19e64a",
+     "fetched_at": "2026-12-05T18:10:16+08:00"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "rows": 5582,
+   "pages": [
+    {
+     "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=6000&reportName=RPT_VALUEANALYSIS_DET&columns=SECURITY_CODE%2CTRADE_DATE%2CCLOSE_PRICE%2CCHANGE_RATE&sortColumns=SECURITY_CODE&sortTypes=1&filter=%28TRADE_DATE%3D%272026-12-04%27%29",
+     "status": 200,
+     "bytes": 619649,
+     "sha256": "05f9e4d145b9235e3f8e6d9fd37c8f16246b3315681dc7eaf9edb0568d3076b1",
+     "fetched_at": "2026-12-05T18:10:17+08:00"
+    }
+   ]
+  }
+ },
+ "events": {
+  "pages": [
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=1&pageSize=500&reportName=RPT_SHAREBONUS_DET&columns=SECURITY_CODE%2CEX_DIVIDEND_DATE%2CASSIGN_PROGRESS%2CIMPL_PLAN_PROFILE&sortColumns=EX_DIVIDEND_DATE&sortTypes=1&filter=%28EX_DIVIDEND_DATE%3E%3D%272026-08-13%27%29%28EX_DIVIDEND_DATE%3C%3D%272026-12-04%27%29",
+    "status": 200,
+    "bytes": 80725,
+    "sha256": "14f594cef7870a4f49c98749fe4d4687d81172f65692fe5873844bd2db63e762",
+    "fetched_at": "2026-12-05T18:20:10+08:00"
+   },
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=2&pageSize=500&reportName=RPT_SHAREBONUS_DET&columns=SECURITY_CODE%2CEX_DIVIDEND_DATE%2CASSIGN_PROGRESS%2CIMPL_PLAN_PROFILE&sortColumns=EX_DIVIDEND_DATE&sortTypes=1&filter=%28EX_DIVIDEND_DATE%3E%3D%272026-08-13%27%29%28EX_DIVIDEND_DATE%3C%3D%272026-12-04%27%29",
+    "status": 200,
+    "bytes": 80748,
+    "sha256": "b1b886ab5aa8d60059f9417b0d6c05df442bbc3e7c21cf11f9f3c8ba6d532421",
+    "fetched_at": "2026-12-05T18:20:11+08:00"
+   },
+   {
+    "url": "https://datacenter-web.eastmoney.com/api/data/v1/get?pageNumber=3&pageSize=500&reportName=RPT_SHAREBONUS_DET&columns=SECURITY_CODE%2CEX_DIVIDEND_DATE%2CASSIGN_PROGRESS%2CIMPL_PLAN_PROFILE&sortColumns=EX_DIVIDEND_DATE&sortTypes=1&filter=%28EX_DIVIDEND_DATE%3E%3D%272026-08-13%27%29%28EX_DIVIDEND_DATE%3C%3D%272026-12-04%27%29",
+    "status": 200,
+    "bytes": 12404,
+    "sha256": "a295c533b2583eb7b51cfac788099f76c9cb1e047225cd08a6e47716c1121320",
+    "fetched_at": "2026-12-05T18:20:13+08:00"
+   }
+  ],
+  "records": 1076
+ },
+ "tencent_check": {
+  "000089": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000089,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6139,
+     "sha256": "6b5d5fdc41c76fae0732cad3960f6a21e880bf7749e85df270703665c00bd654",
+     "fetched_at": "2026-12-05T18:15:07+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000650": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000650,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6250,
+     "sha256": "a890f3239a21dd5230bbfe5e3bb37279e083b8dcac819529dff14372f85e307f",
+     "fetched_at": "2026-12-05T18:15:08+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000682": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000682,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6420,
+     "sha256": "47c1d248a0adc7fb14bd5b019fad70e0d517b75f676adabdc38fdbe1e415eea0",
+     "fetched_at": "2026-12-05T18:15:09+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000686": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000686,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6218,
+     "sha256": "c6462f239b4bc9653e5d00b3887bc7cb0a412cc7f407d325ab9cebf79bd32349",
+     "fetched_at": "2026-12-05T18:15:10+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000727": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000727,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6171,
+     "sha256": "f203f2aebc7afce56593d598c784430b2eb6f5519c9756c147135e2de88c821c",
+     "fetched_at": "2026-12-05T18:15:11+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000778": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000778,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6156,
+     "sha256": "c17d8fd4f944f911803065ce2b180660e3d1b7f721f5cce74fe3bb945a248e7f",
+     "fetched_at": "2026-12-05T18:15:12+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000813": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000813,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6157,
+     "sha256": "cbcec96089753c99af20be596e8ed848f8b7b008661fbf1822c922b27921e60d",
+     "fetched_at": "2026-12-05T18:15:13+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "000950": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000950,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6133,
+     "sha256": "741867799f7483b083bd2521355aa07971232af71ac1da307cb9e861609d8595",
+     "fetched_at": "2026-12-05T18:15:14+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002061": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002061,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6142,
+     "sha256": "87d43ea15023e3f99abe3b8e8f779ea659bb8b32b06350db74bc744ecc34ac2e",
+     "fetched_at": "2026-12-05T18:15:16+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002075": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002075,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6246,
+     "sha256": "7b8c28ff114fa078308540618c701cb7ac27e6f7667c824af207852630ad2eda",
+     "fetched_at": "2026-12-05T18:15:17+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002093": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002093,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6142,
+     "sha256": "1aa5f48eb849dbf4e3e5cd6e48443fedf8936ce51fdc33d7d4c8fc5b1e835eec",
+     "fetched_at": "2026-12-05T18:15:18+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002239": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002239,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6147,
+     "sha256": "7addc4f2817be8db5d92949d3ea3de1e6c9729d686d7a67b19da2e87091f6039",
+     "fetched_at": "2026-12-05T18:15:19+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002249": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002249,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6269,
+     "sha256": "bff8862d18cd9945da9959f88696114da1c01cbd4ceab6f8ceedf5c5ff35550f",
+     "fetched_at": "2026-12-05T18:15:20+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002320": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002320,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6141,
+     "sha256": "50cda5ce24d1768f2e75ee5a25dc28d609331d0902f100b0b4d3e48b4ad32c55",
+     "fetched_at": "2026-12-05T18:15:21+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002351": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002351,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6303,
+     "sha256": "123186dc5f9e50ad3675929a7f21ccd22cf09c71a8a0d6abf4e4f5b50b20bcc1",
+     "fetched_at": "2026-12-05T18:15:22+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002408": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002408,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6157,
+     "sha256": "39d440058f0a2a9a6dd7ebf02601c1dba733f0e4e04ac95f2f17a371d8418613",
+     "fetched_at": "2026-12-05T18:15:23+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002516": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002516,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6225,
+     "sha256": "f6e3c71afbb5ba2589de1bb547cc4737d55351ad49e37c121711d93e045b6482",
+     "fetched_at": "2026-12-05T18:15:24+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002643": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002643,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6441,
+     "sha256": "e70aefb6907e9aac09cc823a1c7e95487eec499bb4179f8526e7a6a9993b35b7",
+     "fetched_at": "2026-12-05T18:15:25+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002698": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002698,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6358,
+     "sha256": "b95f68828e2eaf40f0c40e815d56a71787220bff056d22f1f764d0f7d0305640",
+     "fetched_at": "2026-12-05T18:15:26+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002827": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002827,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6207,
+     "sha256": "f6b38f8073e112068e743a013b3688a610437faadcfa6e009e0f750d45e19cbf",
+     "fetched_at": "2026-12-05T18:15:27+08:00",
+     "rows": 71,
+     "field": "day"
+    }
+   ]
+  },
+  "002906": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002906,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6137,
+     "sha256": "6fd4a72d7d8daaadb623453f2e01c8f749049d7b4004052ec4ce2ddc910807a9",
+     "fetched_at": "2026-12-05T18:15:28+08:00",
+     "rows": 72,
+     "field": "day"
+    }
+   ]
+  },
+  "002922": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002922,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6434,
+     "sha256": "2db29e1514fa47bca3ddcf7583d1c8cc0e0f534b333e6f882426f9ee85f1b295",
+     "fetched_at": "2026-12-05T18:15:29+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "002958": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002958,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6167,
+     "sha256": "6a73b9801647eb78afa44288facf2cd482f2f47aa0f3125d50feae826819e6f3",
+     "fetched_at": "2026-12-05T18:15:30+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "300119": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300119,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6371,
+     "sha256": "1f81006dca8b66766fa87b22c4a6459b395c91eeb02c6f1b16e3891054f8da86",
+     "fetched_at": "2026-12-05T18:15:32+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "300185": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300185,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6267,
+     "sha256": "c6fb0626aeaef15197057c7a9742cd9bc5f680b01e654da2e8b35f791169e984",
+     "fetched_at": "2026-12-05T18:15:33+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "300376": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300376,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6143,
+     "sha256": "01cfc8a004c2fc20a33961aeaa947f6b071ae580080428a1a2ed9a068fee6e9e",
+     "fetched_at": "2026-12-05T18:15:34+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "300446": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300446,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6377,
+     "sha256": "ac7e9a9699a0f80c86a09900545133f1eb120f65a0909e78ce5dcf659260cbd5",
+     "fetched_at": "2026-12-05T18:15:35+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "300773": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300773,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6119,
+     "sha256": "5f1e6d88c5064336d352ba173e4a7b9152b672a533ab280e806b1bb7fa044056",
+     "fetched_at": "2026-12-05T18:15:36+08:00",
+     "rows": 69,
+     "field": "day"
+    }
+   ]
+  },
+  "600017": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600017,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6257,
+     "sha256": "a8093510dae657a39f7990f612d3c0923a7a61fba062f32c20796d95df41a2dd",
+     "fetched_at": "2026-12-05T18:15:37+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600022": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600022,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6188,
+     "sha256": "1bc664212641d8bbdca2232ec7830bbcf6563b36e97c6f2c2343f884a75888d2",
+     "fetched_at": "2026-12-05T18:15:38+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600033": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600033,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6155,
+     "sha256": "7e2a0f735cfaf5c85f38a83e79aec93653e87e249ddc1373f1087a92ec5c0ccf",
+     "fetched_at": "2026-12-05T18:15:39+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600185": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600185,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 5569,
+     "sha256": "2b878b169a968fcc0b4d778a684ea8e931243fe17bf3cd3bc04eb0fe5f709e8b",
+     "fetched_at": "2026-12-05T18:15:40+08:00",
+     "rows": 66,
+     "field": "day"
+    }
+   ]
+  },
+  "600301": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600301,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6090,
+     "sha256": "5bfa17909836466622fbaf85609df2f9e397ee506e0f6ca1937886f847f22dca",
+     "fetched_at": "2026-12-05T18:15:41+08:00",
+     "rows": 71,
+     "field": "day"
+    }
+   ]
+  },
+  "600325": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600325,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6187,
+     "sha256": "73f84211d422fa9dec40c23eed625076d37ae7dfc32c4ccbb514315a17c321bb",
+     "fetched_at": "2026-12-05T18:15:42+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600361": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600361,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6164,
+     "sha256": "96aac65664428dae5f37d3f4999a4d78226973f8988b2722f6e577997c1e84d5",
+     "fetched_at": "2026-12-05T18:15:43+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600559": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600559,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6440,
+     "sha256": "f58cfdebb1846ef9bc7258da6012962ad9ea783944ccd6d62546109a4f57ce33",
+     "fetched_at": "2026-12-05T18:15:44+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600575": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600575,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6163,
+     "sha256": "dbcedd1b815d48907df6505d9ac43c0e85640924be8c05798a6b32a3a18039fb",
+     "fetched_at": "2026-12-05T18:15:46+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600619": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600619,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6476,
+     "sha256": "2614efc4a6f4b0ea61d9cb9d14a34872b1633a4bee412c9b23646944cf520bb7",
+     "fetched_at": "2026-12-05T18:15:47+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600621": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600621,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6431,
+     "sha256": "7181fcebe9d770d0f6e0dcfe96805dd41ae21304b4ab2323f73b5ad5a1b80781",
+     "fetched_at": "2026-12-05T18:15:48+08:00",
+     "rows": 74,
+     "field": "day"
+    }
+   ]
+  },
+  "600635": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600635,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6155,
+     "sha256": "d89ef52261baa9535993d9db3b6476d03f187caee280055060b67347a4b37316",
+     "fetched_at": "2026-12-05T18:15:49+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600649": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600649,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6158,
+     "sha256": "51771c9ff0e8a4ec993b17878fe36a5245e7c52127e2aa570a8873496f2939df",
+     "fetched_at": "2026-12-05T18:15:50+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600726": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600726,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6172,
+     "sha256": "2efcdf95aba32a9f25a8386134437554324ce6be0ac6a74affef8a77f11ec900",
+     "fetched_at": "2026-12-05T18:15:51+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600740": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600740,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6156,
+     "sha256": "bf1159b3bdd43c19096cf6d16851829dc49ecab76b6798c3594206f877a2a554",
+     "fetched_at": "2026-12-05T18:15:52+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600782": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600782,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6161,
+     "sha256": "81b4f3244a83aafdd686c41c5c69488d8a0f14ad67bfb44b3ea32f783cf8b0ed",
+     "fetched_at": "2026-12-05T18:15:53+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "600929": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600929,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 5551,
+     "sha256": "19bcb51daf54bee1be45f93ca0fc07f0be983b57653893cd666a2bfdce3582a7",
+     "fetched_at": "2026-12-05T18:15:54+08:00",
+     "rows": 66,
+     "field": "day"
+    }
+   ]
+  },
+  "601326": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601326,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 5558,
+     "sha256": "7ea97f788620858c632672b79fb6776357dbd33b9aaf5d0f3ab8268cf0ceef04",
+     "fetched_at": "2026-12-05T18:15:55+08:00",
+     "rows": 66,
+     "field": "day"
+    }
+   ]
+  },
+  "601333": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601333,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6164,
+     "sha256": "79f8f5b5d3e6630fb128a5a50ad51ca5300a7809e5ce41dfb275dbfe7c6875b3",
+     "fetched_at": "2026-12-05T18:15:56+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "601568": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601568,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6161,
+     "sha256": "342ffb14d1bd7e9472a9a8148a53fe9c8e82f319a5b00f0fe36bf1fb31b570ec",
+     "fetched_at": "2026-12-05T18:15:57+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "601619": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601619,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6154,
+     "sha256": "abee6dae9e3cf4003f1f332cc82523fb8e5d4c2374b1d288419bd32350125035",
+     "fetched_at": "2026-12-05T18:15:59+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "601860": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601860,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6165,
+     "sha256": "bb1e37b860a770a788ad8533e44b58ae825791f8072ba6bc878ddc033f65cc51",
+     "fetched_at": "2026-12-05T18:16:00+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "601908": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601908,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6162,
+     "sha256": "4ff085a86cd184f8f53aba9088c43c34612a1c256946ed54c642c31b1a541eca",
+     "fetched_at": "2026-12-05T18:16:01+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "603227": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603227,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6076,
+     "sha256": "7a834a562ef8d4f10d172abbc0e0f4e5252eb3b64d7c5159791532670e6b5248",
+     "fetched_at": "2026-12-05T18:16:02+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "603323": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603323,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6253,
+     "sha256": "5d5f8395108b57d829964b04f38034feeff2ee686c0eecf7736492568413fea1",
+     "fetched_at": "2026-12-05T18:16:03+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "603567": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603567,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6139,
+     "sha256": "74e8816bfffc592d22fa506f4a090024b28a8eadbe15253cabd3cbef83c77561",
+     "fetched_at": "2026-12-05T18:16:04+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "603997": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603997,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 6423,
+     "sha256": "e6a27b305d975e1027d24738118db1f4fbfddde7c0a2cc85d580a40ad50e8cb4",
+     "fetched_at": "2026-12-05T18:16:05+08:00",
+     "rows": 76,
+     "field": "day"
+    }
+   ]
+  },
+  "688432": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688432,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 5991,
+     "sha256": "1b6af5f7d535ffa00ca12cf138c085c8055fa1b987435317a62d3bdab5893a5f",
+     "fetched_at": "2026-12-05T18:16:06+08:00",
+     "rows": 66,
+     "field": "day"
+    }
+   ]
+  },
+  "688798": {
+   "pages": [
+    {
+     "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688798,day,2026-08-13,2026-12-04,2000,",
+     "status": 200,
+     "bytes": 5905,
+     "sha256": "2a94465f21a995d1ec7321440aabf86d857b64ac4bd07ee36ab5818327dc6cb5",
+     "fetched_at": "2026-12-05T18:16:07+08:00",
+     "rows": 66,
+     "field": "day"
+    }
+   ]
+  }
+ },
+ "baskets": {
+  "v1": [
+   "000012",
+   "000028",
+   "000029",
+   "000030",
+   "000035",
+   "000048",
+   "000049",
+   "000058",
+   "000059",
+   "000061",
+   "000065",
+   "000089",
+   "000099",
+   "000156",
+   "000403",
+   "000420",
+   "000422",
+   "000498",
+   "000503",
+   "000506",
+   "000534",
+   "000543",
+   "000550",
+   "000552",
+   "000555",
+   "000563",
+   "000567",
+   "000581",
+   "000600",
+   "000603",
+   "000612",
+   "000620",
+   "000628",
+   "000636",
+   "000650",
+   "000672",
+   "000676",
+   "000680",
+   "000681",
+   "000682",
+   "000685",
+   "000686",
+   "000688",
+   "000690",
+   "000712",
+   "000719",
+   "000727",
+   "000758",
+   "000762",
+   "000766",
+   "000767",
+   "000778",
+   "000791",
+   "000795",
+   "000801",
+   "000810",
+   "000811",
+   "000813",
+   "000828",
+   "000829",
+   "000833",
+   "000837",
+   "000848",
+   "000860",
+   "000875",
+   "000880",
+   "000885",
+   "000899",
+   "000901",
+   "000902",
+   "000913",
+   "000917",
+   "000923",
+   "000927",
+   "000928",
+   "000930",
+   "000935",
+   "000950",
+   "000962",
+   "000966",
+   "000969",
+   "000970",
+   "000973",
+   "000990",
+   "000998",
+   "001227",
+   "001233",
+   "001236",
+   "001267",
+   "001287",
+   "001301",
+   "001337",
+   "001339",
+   "001359",
+   "001369",
+   "001382",
+   "001896",
+   "001914",
+   "002003",
+   "002004",
+   "002006",
+   "002010",
+   "002011",
+   "002015",
+   "002017",
+   "002019",
+   "002020",
+   "002023",
+   "002036",
+   "002041",
+   "002043",
+   "002045",
+   "002046",
+   "002048",
+   "002051",
+   "002053",
+   "002060",
+   "002061",
+   "002063",
+   "002073",
+   "002075",
+   "002077",
+   "002081",
+   "002091",
+   "002093",
+   "002096",
+   "002097",
+   "002099",
+   "002100",
+   "002101",
+   "002104",
+   "002110",
+   "002121",
+   "002123",
+   "002125",
+   "002127",
+   "002139",
+   "002145",
+   "002149",
+   "002151",
+   "002158",
+   "002163",
+   "002170",
+   "002171",
+   "002174",
+   "002176",
+   "002181",
+   "002182",
+   "002183",
+   "002192",
+   "002194",
+   "002204",
+   "002212",
+   "002215",
+   "002216",
+   "002221",
+   "002222",
+   "002226",
+   "002233",
+   "002237",
+   "002239",
+   "002243",
+   "002245",
+   "002246",
+   "002249",
+   "002250",
+   "002251",
+   "002254",
+   "002258",
+   "002267",
+   "002268",
+   "002270",
+   "002276",
+   "002287",
+   "002290",
+   "002292",
+   "002315",
+   "002317",
+   "002320",
+   "002324",
+   "002326",
+   "002332",
+   "002338",
+   "002345",
+   "002351",
+   "002354",
+   "002364",
+   "002368",
+   "002372",
+   "002373",
+   "002378",
+   "002389",
+   "002396",
+   "002400",
+   "002405",
+   "002408",
+   "002416",
+   "002428",
+   "002434",
+   "002456",
+   "002458",
+   "002468",
+   "002484",
+   "002488",
+   "002497",
+   "002498",
+   "002506",
+   "002507",
+   "002511",
+   "002516",
+   "002518",
+   "002531",
+   "002534",
+   "002536",
+   "002537",
+   "002539",
+   "002541",
+   "002544",
+   "002545",
+   "002549",
+   "002550",
+   "002557",
+   "002563",
+   "002572",
+   "002588",
+   "002597",
+   "002605",
+   "002611",
+   "002617",
+   "002626",
+   "002635",
+   "002636",
+   "002639",
+   "002643",
+   "002651",
+   "002654",
+   "002668",
+   "002675",
+   "002681",
+   "002690",
+   "002698",
+   "002701",
+   "002705",
+   "002706",
+   "002716",
+   "002727",
+   "002737",
+   "002745",
+   "002747",
+   "002755",
+   "002761",
+   "002768",
+   "002779",
+   "002807",
+   "002815",
+   "002827",
+   "002832",
+   "002838",
+   "002839",
+   "002840",
+   "002847",
+   "002859",
+   "002867",
+   "002881",
+   "002882",
+   "002891",
+   "002892",
+   "002895",
+   "002896",
+   "002897",
+   "002901",
+   "002906",
+   "002911",
+   "002913",
+   "002922",
+   "002925",
+   "002928",
+   "002929",
+   "002936",
+   "002941",
+   "002946",
+   "002947",
+   "002948",
+   "002958",
+   "002960",
+   "002961",
+   "002965",
+   "002967",
+   "002978",
+   "002979",
+   "002985",
+   "002987",
+   "002993",
+   "003006",
+   "003010",
+   "003039",
+   "300007",
+   "300008",
+   "300009",
+   "300026",
+   "300031",
+   "300034",
+   "300035",
+   "300036",
+   "300045",
+   "300047",
+   "300049",
+   "300065",
+   "300070",
+   "300075",
+   "300077",
+   "300080",
+   "300083",
+   "300085",
+   "300088",
+   "300098",
+   "300101",
+   "300102",
+   "300113",
+   "300119",
+   "300127",
+   "300130",
+   "300131",
+   "300133",
+   "300134",
+   "300153",
+   "300166",
+   "300170",
+   "300171",
+   "300180",
+   "300181",
+   "300182",
+   "300184",
+   "300185",
+   "300188",
+   "300199",
+   "300224",
+   "300229",
+   "300236",
+   "300244",
+   "300253",
+   "300257",
+   "300260",
+   "300276",
+   "300277",
+   "300284",
+   "300294",
+   "300296",
+   "300298",
+   "300303",
+   "300315",
+   "300319",
+   "300322",
+   "300323",
+   "300327",
+   "300337",
+   "300341",
+   "300342",
+   "300348",
+   "300353",
+   "300357",
+   "300360",
+   "300363",
+   "300376",
+   "300378",
+   "300398",
+   "300409",
+   "300415",
+   "300416",
+   "300428",
+   "300438",
+   "300443",
+   "300446",
+   "300455",
+   "300456",
+   "300457",
+   "300459",
+   "300468",
+   "300482",
+   "300492",
+   "300493",
+   "300503",
+   "300525",
+   "300529",
+   "300568",
+   "300573",
+   "300576",
+   "300579",
+   "300580",
+   "300593",
+   "300595",
+   "300598",
+   "300601",
+   "300602",
+   "300607",
+   "300613",
+   "300618",
+   "300624",
+   "300633",
+   "300634",
+   "300638",
+   "300641",
+   "300655",
+   "300657",
+   "300660",
+   "300672",
+   "300674",
+   "300678",
+   "300680",
+   "300682",
+   "300684",
+   "300685",
+   "300687",
+   "300693",
+   "300702",
+   "300723",
+   "300725",
+   "300726",
+   "300738",
+   "300747",
+   "300761",
+   "300762",
+   "300768",
+   "300770",
+   "300772",
+   "300773",
+   "300775",
+   "300776",
+   "300777",
+   "300779",
+   "300783",
+   "300806",
+   "300809",
+   "300811",
+   "300814",
+   "300820",
+   "300821",
+   "300827",
+   "300841",
+   "300850",
+   "300855",
+   "300861",
+   "300870",
+   "300872",
+   "300910",
+   "300913",
+   "300925",
+   "300926",
+   "300969",
+   "300990",
+   "301000",
+   "301005",
+   "301015",
+   "301018",
+   "301029",
+   "301031",
+   "301035",
+   "301039",
+   "301047",
+   "301050",
+   "301061",
+   "301071",
+   "301078",
+   "301087",
+   "301091",
+   "301095",
+   "301101",
+   "301109",
+   "301127",
+   "301153",
+   "301155",
+   "301171",
+   "301175",
+   "301177",
+   "301196",
+   "301205",
+   "301207",
+   "301215",
+   "301216",
+   "301217",
+   "301219",
+   "301225",
+   "301238",
+   "301262",
+   "301263",
+   "301267",
+   "301268",
+   "301275",
+   "301291",
+   "301293",
+   "301316",
+   "301327",
+   "301339",
+   "301345",
+   "301363",
+   "301371",
+   "301381",
+   "301389",
+   "301392",
+   "301396",
+   "301413",
+   "301421",
+   "301458",
+   "301487",
+   "301488",
+   "301489",
+   "301500",
+   "301510",
+   "301511",
+   "301522",
+   "301550",
+   "301551",
+   "301556",
+   "301563",
+   "301565",
+   "301571",
+   "301584",
+   "301589",
+   "301592",
+   "301600",
+   "301602",
+   "301622",
+   "301626",
+   "301631",
+   "301632",
+   "301658",
+   "301662",
+   "301665",
+   "301678",
+   "600006",
+   "600012",
+   "600017",
+   "600022",
+   "600033",
+   "600037",
+   "600055",
+   "600056",
+   "600057",
+   "600058",
+   "600059",
+   "600063",
+   "600064",
+   "600072",
+   "600075",
+   "600094",
+   "600113",
+   "600114",
+   "600116",
+   "600120",
+   "600123",
+   "600129",
+   "600133",
+   "600151",
+   "600155",
+   "600158",
+   "600163",
+   "600167",
+   "600179",
+   "600184",
+   "600185",
+   "600186",
+   "600201",
+   "600206",
+   "600210",
+   "600211",
+   "600216",
+   "600226",
+   "600246",
+   "600248",
+   "600252",
+   "600258",
+   "600259",
+   "600266",
+   "600267",
+   "600268",
+   "600269",
+   "600273",
+   "600285",
+   "600301",
+   "600305",
+   "600315",
+   "600320",
+   "600323",
+   "600325",
+   "600328",
+   "600330",
+   "600331",
+   "600335",
+   "600338",
+   "600345",
+   "600353",
+   "600361",
+   "600366",
+   "600373",
+   "600388",
+   "600389",
+   "600391",
+   "600395",
+   "600399",
+   "600403",
+   "600409",
+   "600416",
+   "600420",
+   "600422",
+   "600428",
+   "600446",
+   "600452",
+   "600456",
+   "600458",
+   "600459",
+   "600461",
+   "600475",
+   "600478",
+   "600480",
+   "600490",
+   "600502",
+   "600507",
+   "600508",
+   "600509",
+   "600528",
+   "600529",
+   "600531",
+   "600550",
+   "600552",
+   "600556",
+   "600557",
+   "600559",
+   "600572",
+   "600575",
+   "600577",
+   "600587",
+   "600596",
+   "600597",
+   "600612",
+   "600618",
+   "600619",
+   "600621",
+   "600623",
+   "600629",
+   "600633",
+   "600635",
+   "600639",
+   "600640",
+   "600641",
+   "600643",
+   "600645",
+   "600649",
+   "600651",
+   "600654",
+   "600657",
+   "600662",
+   "600664",
+   "600667",
+   "600675",
+   "600682",
+   "600686",
+   "600710",
+   "600717",
+   "600718",
+   "600726",
+   "600728",
+   "600729",
+   "600739",
+   "600740",
+   "600744",
+   "600746",
+   "600750",
+   "600751",
+   "600757",
+   "600761",
+   "600771",
+   "600773",
+   "600776",
+   "600782",
+   "600783",
+   "600787",
+   "600789",
+   "600812",
+   "600821",
+   "600827",
+   "600835",
+   "600850",
+   "600859",
+   "600864",
+   "600866",
+   "600867",
+   "600869",
+   "600872",
+   "600877",
+   "600882",
+   "600888",
+   "600908",
+   "600916",
+   "600928",
+   "600929",
+   "600933",
+   "600956",
+   "600961",
+   "600963",
+   "600971",
+   "600986",
+   "600993",
+   "600996",
+   "600997",
+   "601003",
+   "601020",
+   "601022",
+   "601026",
+   "601033",
+   "601038",
+   "601068",
+   "601069",
+   "601083",
+   "601089",
+   "601096",
+   "601101",
+   "601107",
+   "601126",
+   "601137",
+   "601187",
+   "601200",
+   "601208",
+   "601222",
+   "601311",
+   "601326",
+   "601333",
+   "601369",
+   "601375",
+   "601519",
+   "601528",
+   "601568",
+   "601595",
+   "601606",
+   "601609",
+   "601619",
+   "601636",
+   "601677",
+   "601678",
+   "601702",
+   "601777",
+   "601778",
+   "601801",
+   "601858",
+   "601860",
+   "601882",
+   "601890",
+   "601900",
+   "601908",
+   "601918",
+   "601921",
+   "601949",
+   "601952",
+   "601963",
+   "601965",
+   "601969",
+   "601975",
+   "603005",
+   "603009",
+   "603013",
+   "603014",
+   "603025",
+   "603026",
+   "603027",
+   "603033",
+   "603039",
+   "603043",
+   "603055",
+   "603057",
+   "603063",
+   "603072",
+   "603093",
+   "603099",
+   "603100",
+   "603103",
+   "603108",
+   "603118",
+   "603124",
+   "603127",
+   "603132",
+   "603162",
+   "603166",
+   "603169",
+   "603171",
+   "603193",
+   "603194",
+   "603202",
+   "603218",
+   "603219",
+   "603220",
+   "603227",
+   "603236",
+   "603248",
+   "603267",
+   "603279",
+   "603283",
+   "603297",
+   "603299",
+   "603300",
+   "603301",
+   "603305",
+   "603306",
+   "603317",
+   "603319",
+   "603323",
+   "603327",
+   "603328",
+   "603337",
+   "603355",
+   "603358",
+   "603360",
+   "603376",
+   "603393",
+   "603395",
+   "603402",
+   "603406",
+   "603418",
+   "603456",
+   "603477",
+   "603496",
+   "603505",
+   "603508",
+   "603516",
+   "603530",
+   "603533",
+   "603556",
+   "603567",
+   "603583",
+   "603588",
+   "603599",
+   "603612",
+   "603613",
+   "603619",
+   "603638",
+   "603662",
+   "603663",
+   "603667",
+   "603678",
+   "603680",
+   "603690",
+   "603693",
+   "603698",
+   "603707",
+   "603713",
+   "603730",
+   "603733",
+   "603809",
+   "603826",
+   "603866",
+   "603871",
+   "603876",
+   "603881",
+   "603883",
+   "603887",
+   "603888",
+   "603915",
+   "603919",
+   "603927",
+   "603929",
+   "603950",
+   "603983",
+   "603992",
+   "603997",
+   "605011",
+   "605020",
+   "605090",
+   "605099",
+   "605111",
+   "605116",
+   "605118",
+   "605123",
+   "605196",
+   "605198",
+   "605296",
+   "605333",
+   "605376",
+   "605507",
+   "605555",
+   "605599",
+   "688001",
+   "688003",
+   "688005",
+   "688006",
+   "688016",
+   "688025",
+   "688029",
+   "688031",
+   "688032",
+   "688048",
+   "688050",
+   "688062",
+   "688063",
+   "688068",
+   "688083",
+   "688088",
+   "688091",
+   "688097",
+   "688100",
+   "688102",
+   "688106",
+   "688107",
+   "688110",
+   "688116",
+   "688123",
+   "688127",
+   "688128",
+   "688131",
+   "688139",
+   "688141",
+   "688146",
+   "688147",
+   "688150",
+   "688153",
+   "688158",
+   "688165",
+   "688167",
+   "688177",
+   "688182",
+   "688190",
+   "688195",
+   "688205",
+   "688206",
+   "688208",
+   "688232",
+   "688252",
+   "688262",
+   "688279",
+   "688289",
+   "688300",
+   "688306",
+   "688321",
+   "688326",
+   "688327",
+   "688332",
+   "688333",
+   "688351",
+   "688352",
+   "688353",
+   "688362",
+   "688368",
+   "688372",
+   "688380",
+   "688382",
+   "688388",
+   "688390",
+   "688392",
+   "688400",
+   "688403",
+   "688408",
+   "688409",
+   "688432",
+   "688433",
+   "688439",
+   "688443",
+   "688449",
+   "688484",
+   "688486",
+   "688502",
+   "688503",
+   "688515",
+   "688516",
+   "688519",
+   "688522",
+   "688523",
+   "688531",
+   "688536",
+   "688543",
+   "688545",
+   "688548",
+   "688549",
+   "688552",
+   "688559",
+   "688567",
+   "688584",
+   "688586",
+   "688591",
+   "688593",
+   "688596",
+   "688605",
+   "688612",
+   "688627",
+   "688630",
+   "688631",
+   "688639",
+   "688652",
+   "688658",
+   "688660",
+   "688668",
+   "688686",
+   "688690",
+   "688691",
+   "688698",
+   "688700",
+   "688717",
+   "688726",
+   "688766",
+   "688776",
+   "688779",
+   "688789",
+   "688798",
+   "688800"
+  ]
+ },
+ "names": {
+  "000012": "南玻A",
+  "000028": "国药一致",
+  "000029": "深深房A",
+  "000030": "富奥股份",
+  "000035": "中国天楹",
+  "000048": "京基智农",
+  "000049": "德赛电池",
+  "000058": "深赛格",
+  "000059": "华锦股份",
+  "000061": "农产品",
+  "000065": "北方国际",
+  "000089": "深圳机场",
+  "000099": "中信海直",
+  "000156": "华数传媒",
+  "000403": "派林生物",
+  "000420": "吉林化纤",
+  "000422": "湖北宜化",
+  "000498": "山东路桥",
+  "000503": "国新健康",
+  "000506": "招金黄金",
+  "000534": "万泽股份",
+  "000543": "皖能电力",
+  "000550": "江铃汽车",
+  "000552": "甘肃能化",
+  "000555": "神州信息",
+  "000563": "陕国投A",
+  "000567": "海德股份",
+  "000581": "威孚高科",
+  "000600": "建投能源",
+  "000603": "盛达资源",
+  "000612": "焦作万方",
+  "000620": "盈新发展",
+  "000628": "高新发展",
+  "000636": "风华高科",
+  "000650": "仁和药业",
+  "000672": "上峰材料",
+  "000676": "智度股份",
+  "000680": "山推股份",
+  "000681": "视觉中国",
+  "000682": "东方电子",
+  "000685": "中山公用",
+  "000686": "东北证券",
+  "000688": "国城矿业",
+  "000690": "宝新能源",
+  "000712": "锦龙股份",
+  "000719": "中原传媒",
+  "000727": "冠捷科技",
+  "000758": "中色股份",
+  "000762": "西藏矿业",
+  "000766": "通化金马",
+  "000767": "晋控电力",
+  "000778": "新兴铸管",
+  "000791": "甘肃能源",
+  "000795": "英洛华",
+  "000801": "四川九洲",
+  "000810": "创维数字",
+  "000811": "冰轮环境",
+  "000813": "德展健康",
+  "000828": "东莞控股",
+  "000829": "天音控股",
+  "000833": "粤桂股份",
+  "000837": "秦川机床",
+  "000848": "承德露露",
+  "000860": "顺鑫农业",
+  "000875": "电投绿能",
+  "000880": "潍柴重机",
+  "000885": "城发环境",
+  "000899": "赣能股份",
+  "000901": "航天科技",
+  "000902": "新洋丰",
+  "000913": "钱江摩托",
+  "000917": "电广传媒",
+  "000923": "河钢资源",
+  "000927": "中国铁物",
+  "000928": "中钢国际",
+  "000930": "中粮科技",
+  "000935": "四川双马",
+  "000950": "重药控股",
+  "000962": "东方钽业",
+  "000966": "长源电力",
+  "000969": "安泰科技",
+  "000970": "中科三环",
+  "000973": "佛塑科技",
+  "000990": "诚志股份",
+  "000998": "隆平高科",
+  "001227": "兰州银行",
+  "001233": "海安集团",
+  "001236": "弘业期货",
+  "001267": "汇绿生态",
+  "001287": "中电港",
+  "001301": "尚太科技",
+  "001337": "四川黄金",
+  "001339": "智微智能",
+  "001359": "平安电工",
+  "001369": "双欣材料",
+  "001382": "新亚电缆",
+  "001896": "豫能控股",
+  "001914": "招商积余",
+  "002003": "伟星股份",
+  "002004": "华邦健康",
+  "002006": "精工科技",
+  "002010": "传化智联",
+  "002011": "盾安环境",
+  "002015": "协鑫能科",
+  "002017": "东信和平",
+  "002019": "亿帆医药",
+  "002020": "京新药业",
+  "002023": "海特高新",
+  "002036": "联创电子",
+  "002041": "登海种业",
+  "002043": "兔宝宝",
+  "002045": "国光电器",
+  "002046": "国机精工",
+  "002048": "宁波华翔",
+  "002051": "中工国际",
+  "002053": "云南能投",
+  "002060": "广东建工",
+  "002061": "浙江交科",
+  "002063": "远光软件",
+  "002073": "软控股份",
+  "002075": "沙钢股份",
+  "002077": "大港股份",
+  "002081": "金螳螂",
+  "002091": "江苏国泰",
+  "002093": "国脉科技",
+  "002096": "易普力",
+  "002097": "山河智能",
+  "002099": "海翔药业",
+  "002100": "天康生物",
+  "002101": "广东鸿图",
+  "002104": "恒宝股份",
+  "002110": "三钢闽光",
+  "002121": "科陆电子",
+  "002123": "梦网科技",
+  "002125": "湘潭电化",
+  "002127": "南极电商",
+  "002139": "拓邦股份",
+  "002145": "钛能化学",
+  "002149": "西部材料",
+  "002151": "北斗星通",
+  "002158": "汉钟精机",
+  "002163": "海南发展",
+  "002170": "芭田股份",
+  "002171": "楚江新材",
+  "002174": "游族网络",
+  "002176": "江特电机",
+  "002181": "粤传媒",
+  "002182": "宝武镁业",
+  "002183": "怡亚通",
+  "002192": "融捷股份",
+  "002194": "武汉凡谷",
+  "002204": "大连重工",
+  "002212": "天融信",
+  "002215": "诺普信",
+  "002216": "三全食品",
+  "002221": "东华能源",
+  "002222": "福晶科技",
+  "002226": "江南化工",
+  "002233": "塔牌集团",
+  "002237": "恒邦股份",
+  "002239": "奥特佳",
+  "002243": "力合科创",
+  "002245": "蔚蓝锂芯",
+  "002246": "北化股份",
+  "002249": "大洋电机",
+  "002250": "联化科技",
+  "002251": "步步高",
+  "002254": "泰和新材",
+  "002258": "利尔化学",
+  "002267": "陕天然气",
+  "002268": "电科网安",
+  "002270": "华明装备",
+  "002276": "万马股份",
+  "002287": "奇正藏药",
+  "002290": "禾盛新材",
+  "002292": "奥飞娱乐",
+  "002315": "焦点科技",
+  "002317": "众生药业",
+  "002320": "海峡股份",
+  "002324": "普利特",
+  "002326": "永太科技",
+  "002332": "仙琚制药",
+  "002338": "奥普光电",
+  "002345": "潮宏基",
+  "002351": "漫步者",
+  "002354": "天娱数科",
+  "002364": "中恒电气",
+  "002368": "太极股份",
+  "002372": "伟星新材",
+  "002373": "千方科技",
+  "002378": "章源钨业",
+  "002389": "航天彩虹",
+  "002396": "星网锐捷",
+  "002400": "省广集团",
+  "002405": "四维图新",
+  "002408": "齐翔腾达",
+  "002416": "爱施德",
+  "002428": "云南锗业",
+  "002434": "万里扬",
+  "002456": "欧菲光",
+  "002458": "益生股份",
+  "002468": "申通快递",
+  "002484": "江海股份",
+  "002488": "金固股份",
+  "002497": "雅化集团",
+  "002498": "汉缆股份",
+  "002506": "协鑫集成",
+  "002507": "涪陵榨菜",
+  "002511": "中顺洁柔",
+  "002516": "旷达科技",
+  "002518": "科士达",
+  "002531": "天顺风能",
+  "002534": "西子洁能",
+  "002536": "飞龙股份",
+  "002537": "海联金汇",
+  "002539": "云图控股",
+  "002541": "鸿路钢构",
+  "002544": "普天科技",
+  "002545": "东方铁塔",
+  "002549": "凯美特气",
+  "002550": "千红制药",
+  "002557": "洽洽食品",
+  "002563": "森马服饰",
+  "002572": "索菲亚",
+  "002588": "史丹利",
+  "002597": "金禾实业",
+  "002605": "姚记科技",
+  "002611": "东方精工",
+  "002617": "露笑科技",
+  "002626": "金达威",
+  "002635": "安洁科技",
+  "002636": "金安国纪",
+  "002639": "雪人集团",
+  "002643": "万润股份",
+  "002651": "利君股份",
+  "002654": "万润科技",
+  "002668": "TCL智家",
+  "002675": "东诚药业",
+  "002681": "奋达科技",
+  "002690": "美亚光电",
+  "002698": "博实股份",
+  "002701": "奥瑞金",
+  "002705": "新宝股份",
+  "002706": "良信股份",
+  "002716": "湖南白银",
+  "002727": "一心堂",
+  "002737": "葵花药业",
+  "002745": "木林森",
+  "002747": "埃斯顿",
+  "002755": "奥赛康",
+  "002761": "浙江建投",
+  "002768": "国恩股份",
+  "002779": "中坚科技",
+  "002807": "江阴银行",
+  "002815": "崇达技术",
+  "002827": "高争民爆",
+  "002832": "比音勒芬",
+  "002838": "道恩股份",
+  "002839": "张家港行",
+  "002840": "华统股份",
+  "002847": "盐津铺子",
+  "002859": "洁美科技",
+  "002867": "周大生",
+  "002881": "美格智能",
+  "002882": "金龙羽",
+  "002891": "中宠股份",
+  "002892": "科力尔",
+  "002895": "川恒股份",
+  "002896": "中大力德",
+  "002897": "意华股份",
+  "002901": "大博医疗",
+  "002906": "华阳集团",
+  "002911": "佛燃能源",
+  "002913": "奥士康",
+  "002922": "伊戈尔",
+  "002925": "盈趣科技",
+  "002928": "华夏航空",
+  "002929": "润建股份",
+  "002936": "郑州银行",
+  "002941": "新疆交建",
+  "002946": "新乳业",
+  "002947": "恒铭达",
+  "002948": "青岛银行",
+  "002958": "青农商行",
+  "002960": "青鸟智控",
+  "002961": "瑞达期货",
+  "002965": "祥鑫科技",
+  "002967": "广电计量",
+  "002978": "安宁股份",
+  "002979": "雷赛智能",
+  "002985": "北摩高科",
+  "002987": "京北方",
+  "002993": "奥海科技",
+  "003006": "百亚股份",
+  "003010": "若羽臣",
+  "003039": "顺控发展",
+  "300007": "汉威科技",
+  "300008": "天海防务",
+  "300009": "安科生物",
+  "300026": "红日药业",
+  "300031": "宝通科技",
+  "300034": "钢研高纳",
+  "300035": "中科电气",
+  "300036": "超图软件",
+  "300045": "华力创通",
+  "300047": "天源迪科",
+  "300049": "福瑞医科",
+  "300065": "海兰信",
+  "300070": "碧水源",
+  "300075": "数字政通",
+  "300077": "国民技术",
+  "300080": "易成新能",
+  "300083": "创世纪",
+  "300085": "银之杰",
+  "300088": "长信科技",
+  "300098": "高新兴",
+  "300101": "振芯科技",
+  "300102": "乾照光电",
+  "300113": "顺网科技",
+  "300119": "瑞普生物",
+  "300127": "银河磁体",
+  "300130": "新国都",
+  "300131": "英唐智控",
+  "300133": "华策影视",
+  "300134": "大富科技",
+  "300153": "科泰电源",
+  "300166": "东方国信",
+  "300170": "汉得信息",
+  "300171": "东富龙",
+  "300180": "华峰超纤",
+  "300181": "佐力药业",
+  "300182": "捷成股份",
+  "300184": "力源信息",
+  "300185": "通裕重工",
+  "300188": "国投智能",
+  "300199": "翰宇药业",
+  "300224": "正海磁材",
+  "300229": "拓尔思",
+  "300236": "上海新阳",
+  "300244": "迪安诊断",
+  "300253": "卫宁健康",
+  "300257": "开山股份",
+  "300260": "新莱应材",
+  "300276": "三丰智能",
+  "300277": "汽轮科技",
+  "300284": "苏交科",
+  "300294": "博雅生物",
+  "300296": "利亚德",
+  "300298": "三诺生物",
+  "300303": "聚飞光电",
+  "300315": "掌趣科技",
+  "300319": "麦捷科技",
+  "300322": "硕贝德",
+  "300323": "华灿光电",
+  "300327": "中颖电子",
+  "300337": "银邦股份",
+  "300341": "麦克奥迪",
+  "300342": "天银机电",
+  "300348": "长亮科技",
+  "300353": "东土科技",
+  "300357": "我武生物",
+  "300360": "炬华科技",
+  "300363": "博腾股份",
+  "300376": "易事特",
+  "300378": "鼎捷数智",
+  "300398": "飞凯材料",
+  "300409": "道氏技术",
+  "300415": "伊之密",
+  "300416": "苏试试验",
+  "300428": "立中集团",
+  "300438": "鹏辉能源",
+  "300443": "金雷股份",
+  "300446": "航天智造",
+  "300455": "航天智装",
+  "300456": "赛微电子",
+  "300457": "赢合科技",
+  "300459": "汤姆猫",
+  "300468": "四方精创",
+  "300482": "万孚生物",
+  "300492": "华图科技",
+  "300493": "润欣科技",
+  "300503": "昊志机电",
+  "300525": "博思软件",
+  "300529": "健帆生物",
+  "300568": "星源材质",
+  "300573": "兴齐眼药",
+  "300576": "容大感光",
+  "300579": "数字认证",
+  "300580": "贝斯特",
+  "300593": "新雷能",
+  "300595": "欧普康视",
+  "300598": "诚迈科技",
+  "300601": "康泰生物",
+  "300602": "飞荣达",
+  "300607": "拓斯达",
+  "300613": "富瀚微",
+  "300618": "寒锐钴业",
+  "300624": "万兴科技",
+  "300633": "开立医疗",
+  "300634": "彩讯股份",
+  "300638": "广和通",
+  "300641": "正丹股份",
+  "300655": "晶瑞电材",
+  "300657": "弘信电子",
+  "300660": "江苏雷利",
+  "300672": "国科微",
+  "300674": "宇信科技",
+  "300678": "中科信息",
+  "300680": "隆盛科技",
+  "300682": "朗新科技",
+  "300684": "中石科技",
+  "300685": "艾德生物",
+  "300687": "赛意信息",
+  "300693": "盛弘股份",
+  "300702": "天宇股份",
+  "300723": "一品红",
+  "300725": "药石科技",
+  "300726": "宏达电子",
+  "300738": "奥飞数据",
+  "300747": "锐科激光",
+  "300761": "立华股份",
+  "300762": "上海瀚讯",
+  "300768": "迪普科技",
+  "300770": "新媒股份",
+  "300772": "运达股份",
+  "300773": "拉卡拉",
+  "300775": "三角防务",
+  "300776": "帝尔激光",
+  "300777": "中简科技",
+  "300779": "惠城环保",
+  "300783": "三只松鼠",
+  "300806": "斯迪克",
+  "300809": "华辰装备",
+  "300811": "铂科新材",
+  "300814": "中富电路",
+  "300820": "英杰电气",
+  "300821": "东岳硅材",
+  "300827": "上能电气",
+  "300841": "康华生物",
+  "300850": "新强联",
+  "300855": "图南股份",
+  "300861": "美畅股份",
+  "300870": "欧陆通",
+  "300872": "天阳科技",
+  "300910": "瑞丰新材",
+  "300913": "兆龙互连",
+  "300925": "法本信息",
+  "300926": "博俊科技",
+  "300969": "恒帅股份",
+  "300990": "同飞股份",
+  "301000": "肇民科技",
+  "301005": "超捷股份",
+  "301015": "百洋制药",
+  "301018": "申菱环境",
+  "301029": "怡合达",
+  "301031": "中熔电气",
+  "301035": "润丰股份",
+  "301039": "中集车辆",
+  "301047": "义翘神州",
+  "301050": "雷电微力",
+  "301061": "匠心家居",
+  "301071": "力量钻石",
+  "301078": "孩子王",
+  "301087": "可孚医疗",
+  "301091": "深城交",
+  "301095": "广立微",
+  "301101": "明月镜片",
+  "301109": "军信股份",
+  "301127": "武汉天源",
+  "301153": "中科江南",
+  "301155": "海力风电",
+  "301171": "易点天下",
+  "301175": "中科环保",
+  "301177": "迪阿股份",
+  "301196": "唯科科技",
+  "301205": "联特科技",
+  "301207": "华兰疫苗",
+  "301215": "中汽股份",
+  "301216": "万凯新材",
+  "301217": "铜冠铜箔",
+  "301219": "腾远钴业",
+  "301225": "恒勃股份",
+  "301238": "瑞泰新材",
+  "301262": "海看股份",
+  "301263": "泰恩康",
+  "301267": "华厦眼科",
+  "301268": "铭利达",
+  "301275": "汉朔科技",
+  "301291": "明阳电气",
+  "301293": "三博脑科",
+  "301316": "慧博云通",
+  "301327": "华宝新能",
+  "301339": "苏交数智",
+  "301345": "涛涛车业",
+  "301363": "美好医疗",
+  "301371": "敷尔佳",
+  "301381": "赛维时代",
+  "301389": "隆扬电子",
+  "301392": "汇成真空",
+  "301396": "宏景科技",
+  "301413": "安培龙",
+  "301421": "波长光电",
+  "301458": "钧崴电子",
+  "301487": "盟固利",
+  "301488": "豪恩汽电",
+  "301489": "思泉新材",
+  "301500": "飞南资源",
+  "301510": "固高科技",
+  "301511": "德福科技",
+  "301522": "上大股份",
+  "301550": "斯菱智驱",
+  "301551": "无线传媒",
+  "301556": "托普云农",
+  "301563": "云汉芯城",
+  "301565": "中仑新材",
+  "301571": "国科天成",
+  "301584": "建发致新",
+  "301589": "诺瓦星云",
+  "301592": "六九一二",
+  "301600": "慧翰股份",
+  "301602": "超研股份",
+  "301622": "英思特",
+  "301626": "苏州天脉",
+  "301631": "壹连科技",
+  "301632": "广东建科",
+  "301658": "首航新能",
+  "301662": "宏工科技",
+  "301665": "泰禾股份",
+  "301678": "新恒汇",
+  "600006": "东风股份",
+  "600012": "皖通高速",
+  "600017": "日照港",
+  "600022": "山东钢铁",
+  "600033": "福建高速",
+  "600037": "歌华有线",
+  "600055": "万东医疗",
+  "600056": "中国医药",
+  "600057": "厦门象屿",
+  "600058": "五矿发展",
+  "600059": "古越龙山",
+  "600063": "皖维高新",
+  "600064": "南京高科",
+  "600072": "中船科技",
+  "600075": "新疆天业",
+  "600094": "大名城",
+  "600113": "浙江东日",
+  "600114": "东睦股份",
+  "600116": "三峡水利",
+  "600120": "浙江东方",
+  "600123": "兰花科创",
+  "600129": "太极集团",
+  "600133": "东湖高新",
+  "600151": "航天机电",
+  "600155": "华创云信",
+  "600158": "中体产业",
+  "600163": "中闽能源",
+  "600167": "联美控股",
+  "600179": "安通控股",
+  "600184": "光电股份",
+  "600185": "珠免集团",
+  "600186": "莲花控股",
+  "600201": "生物股份",
+  "600206": "有研新材",
+  "600210": "紫江企业",
+  "600211": "西藏药业",
+  "600216": "浙江医药",
+  "600226": "亨通股份",
+  "600246": "万通发展",
+  "600248": "陕建股份",
+  "600252": "中恒集团",
+  "600258": "首旅酒店",
+  "600259": "中稀有色",
+  "600266": "城建发展",
+  "600267": "海正药业",
+  "600268": "国电南自",
+  "600269": "赣粤高速",
+  "600273": "嘉化能源",
+  "600285": "羚锐制药",
+  "600301": "华锡有色",
+  "600305": "恒顺醋业",
+  "600315": "上海家化",
+  "600320": "振华重工",
+  "600323": "瀚蓝环境",
+  "600325": "华发股份",
+  "600328": "中盐化工",
+  "600330": "天通股份",
+  "600331": "宏达股份",
+  "600335": "国机汽车",
+  "600338": "西藏珠峰",
+  "600345": "长江通信",
+  "600353": "旭光电子",
+  "600361": "创新新材",
+  "600366": "宁波韵升",
+  "600373": "中文传媒",
+  "600388": "紫金龙净",
+  "600389": "江山股份",
+  "600391": "航发科技",
+  "600395": "盘江股份",
+  "600399": "抚顺特钢",
+  "600403": "大有能源",
+  "600409": "三友化工",
+  "600416": "湘电股份",
+  "600420": "国药现代",
+  "600422": "昆药集团",
+  "600428": "中远海特",
+  "600446": "金证股份",
+  "600452": "涪陵电力",
+  "600456": "宝钛股份",
+  "600458": "时代新材",
+  "600459": "贵研铂业",
+  "600461": "洪城环境",
+  "600475": "华光环能",
+  "600478": "科力远",
+  "600480": "凌云股份",
+  "600490": "鹏欣资源",
+  "600502": "安徽建工",
+  "600507": "方大特钢",
+  "600508": "上海能源",
+  "600509": "天富能源",
+  "600528": "中铁工业",
+  "600529": "山东药玻",
+  "600531": "豫光金铅",
+  "600550": "保变电气",
+  "600552": "凯盛科技",
+  "600556": "天下秀",
+  "600557": "康缘药业",
+  "600559": "老白干酒",
+  "600572": "康恩贝",
+  "600575": "淮河能源",
+  "600577": "精达股份",
+  "600587": "新华医疗",
+  "600596": "新安股份",
+  "600597": "光明乳业",
+  "600612": "老凤祥",
+  "600618": "氯碱化工",
+  "600619": "海立股份",
+  "600621": "华鑫股份",
+  "600623": "华谊集团",
+  "600629": "华建集团",
+  "600633": "浙数文化",
+  "600635": "大众公用",
+  "600639": "浦东金桥",
+  "600640": "国脉文化",
+  "600641": "先导基电",
+  "600643": "爱建集团",
+  "600645": "中源协和",
+  "600649": "城投控股",
+  "600651": "飞乐音响",
+  "600654": "中安科",
+  "600657": "信达地产",
+  "600662": "外服控股",
+  "600664": "哈药股份",
+  "600667": "太极实业",
+  "600675": "中华企业",
+  "600682": "南京新百",
+  "600686": "金龙汽车",
+  "600710": "苏美达",
+  "600717": "天津港",
+  "600718": "东软集团",
+  "600726": "华电能源",
+  "600728": "佳都科技",
+  "600729": "重百集团",
+  "600739": "辽宁成大",
+  "600740": "山西焦化",
+  "600744": "华银电力",
+  "600746": "江苏索普",
+  "600750": "华润江中",
+  "600751": "海航科技",
+  "600757": "长江传媒",
+  "600761": "安徽合力",
+  "600771": "广誉远",
+  "600773": "西藏城投",
+  "600776": "东方通信",
+  "600782": "新钢股份",
+  "600783": "鲁信创投",
+  "600787": "中储股份",
+  "600789": "鲁抗医药",
+  "600812": "华北制药",
+  "600821": "金开新能",
+  "600827": "百联股份",
+  "600835": "上海机电",
+  "600850": "电科数字",
+  "600859": "王府井",
+  "600864": "哈投股份",
+  "600866": "星湖科技",
+  "600867": "通化东宝",
+  "600869": "远东股份",
+  "600872": "中炬高新",
+  "600877": "电科芯片",
+  "600882": "妙可蓝多",
+  "600888": "新疆众和",
+  "600908": "无锡银行",
+  "600916": "中国黄金",
+  "600928": "西安银行",
+  "600929": "雪天盐业",
+  "600933": "爱柯迪",
+  "600956": "新天绿能",
+  "600961": "株冶集团",
+  "600963": "岳阳林纸",
+  "600971": "恒源煤电",
+  "600986": "浙文互联",
+  "600993": "马应龙",
+  "600996": "贵广网络",
+  "600997": "开滦股份",
+  "601003": "柳钢股份",
+  "601020": "华钰矿业",
+  "601022": "宁波远洋",
+  "601026": "道生天合",
+  "601033": "永兴股份",
+  "601038": "一拖股份",
+  "601068": "中铝国际",
+  "601069": "西部黄金",
+  "601083": "锦江航运",
+  "601089": "福元医药",
+  "601096": "宏盛华源",
+  "601101": "昊华能源",
+  "601107": "四川成渝",
+  "601126": "四方股份",
+  "601137": "博威合金",
+  "601187": "厦门银行",
+  "601200": "上海环境",
+  "601208": "东材科技",
+  "601222": "林洋能源",
+  "601311": "骆驼股份",
+  "601326": "秦港股份",
+  "601333": "广深铁路",
+  "601369": "陕鼓动力",
+  "601375": "中原证券",
+  "601519": "大智慧",
+  "601528": "瑞丰银行",
+  "601568": "北元化工",
+  "601595": "上海电影",
+  "601606": "长城军工",
+  "601609": "金田股份",
+  "601619": "嘉泽新能",
+  "601636": "旗滨集团",
+  "601677": "明泰铝业",
+  "601678": "滨化股份",
+  "601702": "华峰铝业",
+  "601777": "千里科技",
+  "601778": "晶科科技",
+  "601801": "皖新传媒",
+  "601858": "中国科传",
+  "601860": "紫金银行",
+  "601882": "海天精工",
+  "601890": "亚星锚链",
+  "601900": "南方传媒",
+  "601908": "京运通",
+  "601918": "新集能源",
+  "601921": "浙版传媒",
+  "601949": "中国出版",
+  "601952": "苏垦农发",
+  "601963": "重庆银行",
+  "601965": "中国汽研",
+  "601969": "海南矿业",
+  "601975": "招商南油",
+  "603005": "晶方科技",
+  "603009": "北特科技",
+  "603013": "亚普股份",
+  "603014": "威高血净",
+  "603025": "大豪科技",
+  "603026": "石大胜华",
+  "603027": "千禾味业",
+  "603033": "三维股份",
+  "603039": "泛微网络",
+  "603043": "广州酒家",
+  "603055": "台华新材",
+  "603057": "紫燕食品",
+  "603063": "禾望电气",
+  "603072": "天和磁材",
+  "603093": "南华期货",
+  "603099": "长白山",
+  "603100": "川仪股份",
+  "603103": "横店影视",
+  "603108": "润达医疗",
+  "603118": "共进股份",
+  "603124": "江南新材",
+  "603127": "昭衍新药",
+  "603132": "金徽股份",
+  "603162": "海通发展",
+  "603166": "福达股份",
+  "603169": "兰石重装",
+  "603171": "税友股份",
+  "603193": "润本股份",
+  "603194": "中力股份",
+  "603202": "天有为",
+  "603218": "日月股份",
+  "603219": "富佳股份",
+  "603220": "中贝通信",
+  "603227": "雪峰科技",
+  "603236": "移远通信",
+  "603248": "锡华科技",
+  "603267": "鸿远电子",
+  "603279": "景津装备",
+  "603283": "赛腾股份",
+  "603297": "永新光学",
+  "603299": "苏盐井神",
+  "603300": "海南华铁",
+  "603301": "振德医疗",
+  "603305": "旭升集团",
+  "603306": "华懋科技",
+  "603317": "天味食品",
+  "603319": "美湖股份",
+  "603323": "苏农银行",
+  "603327": "福蓉科技",
+  "603328": "依顿电子",
+  "603337": "杰克科技",
+  "603355": "莱克电气",
+  "603358": "华达科技",
+  "603360": "百傲化学",
+  "603376": "大明电子",
+  "603393": "新天然气",
+  "603395": "红四方",
+  "603402": "陕西旅游",
+  "603406": "天富龙",
+  "603418": "友升股份",
+  "603456": "九洲药业",
+  "603477": "巨星农牧",
+  "603496": "恒为科技",
+  "603505": "金石资源",
+  "603508": "思维列控",
+  "603516": "淳中科技",
+  "603530": "神马电力",
+  "603533": "掌阅科技",
+  "603556": "海兴电力",
+  "603567": "珍宝岛",
+  "603583": "捷昌驱动",
+  "603588": "高能时代",
+  "603599": "广信股份",
+  "603612": "索通发展",
+  "603613": "国联股份",
+  "603619": "中曼石油",
+  "603638": "艾迪精密",
+  "603662": "柯力传感",
+  "603663": "三祥新材",
+  "603667": "五洲新春",
+  "603678": "火炬电子",
+  "603680": "今创集团",
+  "603690": "至纯科技",
+  "603693": "江苏新能",
+  "603698": "航天工程",
+  "603707": "健友股份",
+  "603713": "密尔克卫",
+  "603730": "岱美股份",
+  "603733": "仙鹤股份",
+  "603809": "豪能股份",
+  "603826": "坤彩科技",
+  "603866": "桃李面包",
+  "603871": "嘉友国际",
+  "603876": "鼎胜新材",
+  "603881": "数据港",
+  "603883": "老百姓",
+  "603887": "城地香江",
+  "603888": "新华网",
+  "603915": "国茂股份",
+  "603919": "金徽酒",
+  "603927": "中科软",
+  "603929": "亚翔集成",
+  "603950": "长源东谷",
+  "603983": "丸美生物",
+  "603992": "松霖科技",
+  "603997": "继峰股份",
+  "605011": "杭州热电",
+  "605020": "永和股份",
+  "605090": "九丰能源",
+  "605099": "共创草坪",
+  "605111": "新洁能",
+  "605116": "奥锐特",
+  "605118": "力鼎光电",
+  "605123": "派克新材",
+  "605196": "华通线缆",
+  "605198": "安德利",
+  "605296": "神农集团",
+  "605333": "沪光股份",
+  "605376": "博迁新材",
+  "605507": "国邦医药",
+  "605555": "德昌股份",
+  "605599": "菜百股份",
+  "688001": "华兴源创",
+  "688003": "天准科技",
+  "688005": "容百科技",
+  "688006": "杭可科技",
+  "688016": "心脉医疗",
+  "688025": "杰普特",
+  "688029": "南微医学",
+  "688031": "星环科技",
+  "688032": "禾迈股份",
+  "688048": "长光华芯",
+  "688050": "爱博医疗",
+  "688062": "迈威生物",
+  "688063": "派能科技",
+  "688068": "热景生物",
+  "688083": "中望软件",
+  "688088": "虹软科技",
+  "688091": "上海谊众",
+  "688097": "博众精工",
+  "688100": "威胜信息",
+  "688102": "斯瑞新材",
+  "688106": "金宏气体",
+  "688107": "安路科技",
+  "688110": "东芯股份",
+  "688116": "天奈科技",
+  "688123": "聚辰股份",
+  "688127": "蓝特光学",
+  "688128": "中国电研",
+  "688131": "皓元医药",
+  "688139": "海尔生物",
+  "688141": "杰华特",
+  "688146": "中船特气",
+  "688147": "微导纳米",
+  "688150": "莱特光电",
+  "688153": "唯捷创芯",
+  "688158": "优刻得",
+  "688165": "埃夫特",
+  "688167": "炬光科技",
+  "688177": "百奥泰",
+  "688182": "灿勤科技",
+  "688190": "云路股份",
+  "688195": "腾景科技",
+  "688205": "德科立",
+  "688206": "概伦电子",
+  "688208": "道通科技",
+  "688232": "新点软件",
+  "688252": "天德钰",
+  "688262": "国芯科技",
+  "688279": "峰岹科技",
+  "688289": "圣湘生物",
+  "688300": "联瑞新材",
+  "688306": "均普智能",
+  "688321": "微芯生物",
+  "688326": "经纬恒润",
+  "688327": "云从科技",
+  "688332": "中科蓝讯",
+  "688333": "铂力特",
+  "688351": "微电生理",
+  "688352": "颀中科技",
+  "688353": "华盛锂电",
+  "688362": "甬矽电子",
+  "688368": "晶丰明源",
+  "688372": "伟测科技",
+  "688380": "中微半导",
+  "688382": "益方生物",
+  "688388": "嘉元科技",
+  "688390": "固德威",
+  "688392": "骄成超声",
+  "688400": "凌云光",
+  "688403": "汇成股份",
+  "688408": "中信博",
+  "688409": "富创精密",
+  "688432": "有研硅",
+  "688433": "华曙高科",
+  "688439": "振华风光",
+  "688443": "智翔金泰",
+  "688449": "联芸科技",
+  "688484": "南芯科技",
+  "688486": "龙迅股份",
+  "688502": "茂莱光学",
+  "688503": "聚和材料",
+  "688515": "裕太微",
+  "688516": "奥特维",
+  "688519": "南亚新材",
+  "688522": "纳睿雷达",
+  "688523": "航天环宇",
+  "688531": "日联科技",
+  "688536": "思瑞浦",
+  "688543": "国科军工",
+  "688545": "兴福电子",
+  "688548": "广钢气体",
+  "688549": "中巨芯",
+  "688552": "航天南湖",
+  "688559": "海目星",
+  "688567": "孚能科技",
+  "688584": "上海合晶",
+  "688586": "江航装备",
+  "688591": "泰凌微",
+  "688593": "新相微",
+  "688596": "正帆科技",
+  "688605": "先锋精科",
+  "688612": "威迈斯",
+  "688627": "精智达",
+  "688630": "芯碁微装",
+  "688631": "莱斯信息",
+  "688639": "华恒生物",
+  "688652": "京仪装备",
+  "688658": "悦康药业",
+  "688660": "电气风电",
+  "688668": "鼎通科技",
+  "688686": "奥普特",
+  "688690": "纳微科技",
+  "688691": "灿芯股份",
+  "688698": "伟创电气",
+  "688700": "东威科技",
+  "688717": "艾罗能源",
+  "688726": "拉普拉斯",
+  "688766": "普冉股份",
+  "688776": "国光电气",
+  "688779": "五矿新能",
+  "688789": "宏华数科",
+  "688798": "艾为电子",
+  "688800": "瑞可达"
+ },
+ "pcf": {
+  "2026-11-09": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261109.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:04+08:00",
+   "last_modified": "Mon, 09 Nov 2026 00:11:30 GMT",
+   "last_modified_bj": "2026-11-09 08:11:30",
+   "bytes": 222843,
+   "sha256": "1ddf1f70bb10aea9cce012d4059bdec50d1bf1690265bff48940d347fc7cce40",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-10": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261110.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:05+08:00",
+   "last_modified": "Tue, 10 Nov 2026 00:11:27 GMT",
+   "last_modified_bj": "2026-11-10 08:11:27",
+   "bytes": 222842,
+   "sha256": "89ae851411080d787f73815f52eb79ab375764b4846216b21aafc9bf3addfd2e",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-11": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261111.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:07+08:00",
+   "last_modified": "Wed, 11 Nov 2026 00:10:59 GMT",
+   "last_modified_bj": "2026-11-11 08:10:59",
+   "bytes": 222840,
+   "sha256": "7b3edeb9a3e4c93e93e4f1b1d5459b642b9c4a5dff7b1e3f1d5f7f57a0f2ab09",
+   "declared": 1001,
+   "qty0": 33,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-11-12": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261112.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:08+08:00",
+   "last_modified": "Thu, 12 Nov 2026 00:11:26 GMT",
+   "last_modified_bj": "2026-11-12 08:11:26",
+   "bytes": 222845,
+   "sha256": "539b64c3fca203098ef43d58a9ba0bca5ad041574045ed22eb35752dee68c9c7",
+   "declared": 1001,
+   "qty0": 33,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-11-13": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261113.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:09+08:00",
+   "last_modified": "Fri, 13 Nov 2026 00:10:57 GMT",
+   "last_modified_bj": "2026-11-13 08:10:57",
+   "bytes": 222843,
+   "sha256": "e4b08da88f67a1863396ead55e28d34643f6f1a58bea0c8d05e2e9a6ebbc15be",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-16": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261116.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:11+08:00",
+   "last_modified": "Mon, 16 Nov 2026 00:11:32 GMT",
+   "last_modified_bj": "2026-11-16 08:11:32",
+   "bytes": 222844,
+   "sha256": "21f7f1287fb8a09ef5a58355ed09ff158b1ecba1eb64bf2f311552d2263814c0",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-17": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261117.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:12+08:00",
+   "last_modified": "Tue, 17 Nov 2026 00:11:44 GMT",
+   "last_modified_bj": "2026-11-17 08:11:44",
+   "bytes": 222844,
+   "sha256": "94b16c10a76c27e7237d2becc242bef9922a08a85673eaf63ed7be2bf99065fe",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-18": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261118.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:14+08:00",
+   "last_modified": "Wed, 18 Nov 2026 00:11:17 GMT",
+   "last_modified_bj": "2026-11-18 08:11:17",
+   "bytes": 222844,
+   "sha256": "1a2efd2d31920834ebca503dd31db2a16d2a6feda7378befe51677bb919b31ee",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-19": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261119.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:15+08:00",
+   "last_modified": "Thu, 19 Nov 2026 00:11:16 GMT",
+   "last_modified_bj": "2026-11-19 08:11:16",
+   "bytes": 222845,
+   "sha256": "cc8e3b72da5139320522e3e96710d6ac816461939da8accb27737d5cca1cf1b3",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-11-20": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261120.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:17+08:00",
+   "last_modified": "Fri, 20 Nov 2026 00:11:41 GMT",
+   "last_modified_bj": "2026-11-20 08:11:41",
+   "bytes": 222845,
+   "sha256": "1b9c278805e7e37ea52229a34627d974d58dbc7522b7a4893518f68ddfffa0cc",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-11-23": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261123.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:18+08:00",
+   "last_modified": "Mon, 23 Nov 2026 00:11:39 GMT",
+   "last_modified_bj": "2026-11-23 08:11:39",
+   "bytes": 222842,
+   "sha256": "23d137070fd349928144e19bcc3b460428268600cefe942c791645232821ba4e",
+   "declared": 1001,
+   "qty0": 31,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-24": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261124.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:20+08:00",
+   "last_modified": "Tue, 24 Nov 2026 00:11:37 GMT",
+   "last_modified_bj": "2026-11-24 08:11:37",
+   "bytes": 222842,
+   "sha256": "6ce0d823c52878ba31474f521d55d0e423af8b3608e497ce8364f82218f53927",
+   "declared": 1001,
+   "qty0": 33,
+   "must_cash": 35,
+   "members": "v1"
+  },
+  "2026-11-25": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261125.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:22+08:00",
+   "last_modified": "Wed, 25 Nov 2026 00:11:10 GMT",
+   "last_modified_bj": "2026-11-25 08:11:10",
+   "bytes": 222844,
+   "sha256": "439b5ccc1561aa806ed7ce85a4785ab03f707a7fa2f53b5185961cc368d51ffe",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-11-26": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261126.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:23+08:00",
+   "last_modified": "Thu, 26 Nov 2026 00:11:32 GMT",
+   "last_modified_bj": "2026-11-26 08:11:32",
+   "bytes": 222843,
+   "sha256": "b31c720637e0b0a84affdb1846caf300362ddd349fda136ce920f804441bc451",
+   "declared": 1001,
+   "qty0": 31,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-11-27": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261127.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:24+08:00",
+   "last_modified": "Fri, 27 Nov 2026 00:11:11 GMT",
+   "last_modified_bj": "2026-11-27 08:11:11",
+   "bytes": 222843,
+   "sha256": "ba801ad38d9945e3bd0dd66e8421ca6dcf4c878f20b0947eef7ccae86c01c2f9",
+   "declared": 1001,
+   "qty0": 33,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-11-30": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261130.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:26+08:00",
+   "last_modified": "Mon, 30 Nov 2026 00:11:26 GMT",
+   "last_modified_bj": "2026-11-30 08:11:26",
+   "bytes": 222844,
+   "sha256": "86088f780c60c6fe56618121be71e6dfd5d86db1559eb20ba46973880e51432c",
+   "declared": 1001,
+   "qty0": 33,
+   "must_cash": 36,
+   "members": "v1"
+  },
+  "2026-12-01": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261201.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:27+08:00",
+   "last_modified": "Tue, 01 Dec 2026 00:11:48 GMT",
+   "last_modified_bj": "2026-12-01 08:11:48",
+   "bytes": 222845,
+   "sha256": "5441c4e8d51f7d84f0c9963de2994116ba44f4c7a095eae3d654de72e868cbec",
+   "declared": 1001,
+   "qty0": 31,
+   "must_cash": 34,
+   "members": "v1"
+  },
+  "2026-12-02": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261202.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:29+08:00",
+   "last_modified": "Wed, 02 Dec 2026 00:11:32 GMT",
+   "last_modified_bj": "2026-12-02 08:11:32",
+   "bytes": 222844,
+   "sha256": "de8e6ddfa9f60c8c5618784a4748a0291847c70f8a593b3c04bef9501eea5124",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-12-03": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261203.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:30+08:00",
+   "last_modified": "Thu, 03 Dec 2026 00:11:46 GMT",
+   "last_modified_bj": "2026-12-03 08:11:46",
+   "bytes": 222845,
+   "sha256": "ad9f4979b0c6c687254c908e987f31b176ff62899d7192732c530fdbd8825895",
+   "declared": 1001,
+   "qty0": 32,
+   "must_cash": 33,
+   "members": "v1"
+  },
+  "2026-12-04": {
+   "url": "https://reportdocs.static.szse.cn/files/text/etf/ETF15984520261204.txt",
+   "status": 200,
+   "fetched_at": "2026-12-05T18:13:31+08:00",
+   "last_modified": "Fri, 04 Dec 2026 00:11:05 GMT",
+   "last_modified_bj": "2026-12-04 08:11:05",
+   "bytes": 222844,
+   "sha256": "4d2e862e328507a82c5360c448bd8ace860c71f8350a047c5eb277f172abc556",
+   "declared": 1001,
+   "qty0": 31,
+   "must_cash": 32,
+   "members": "v1"
+  }
+ },
+ "stock_issues": {
+  "000089": {
+   "flat_ok": [
+    "2026-09-09",
+    "2026-09-10"
+   ]
+  },
+  "000650": {
+   "flat_ok": [
+    "2026-09-17",
+    "2026-09-18"
+   ]
+  },
+  "000682": {
+   "flat_ok": [
+    "2026-11-23",
+    "2026-11-24"
+   ]
+  },
+  "000686": {
+   "flat_ok": [
+    "2026-08-28",
+    "2026-08-31"
+   ]
+  },
+  "000727": {
+   "flat_ok": [
+    "2026-09-17",
+    "2026-09-18"
+   ]
+  },
+  "000778": {
+   "flat_ok": [
+    "2026-10-13",
+    "2026-10-14"
+   ]
+  },
+  "000813": {
+   "flat_ok": [
+    "2026-09-28",
+    "2026-09-29"
+   ]
+  },
+  "000950": {
+   "flat_ok": [
+    "2026-09-16",
+    "2026-09-17",
+    "2026-11-25",
+    "2026-11-26"
+   ]
+  },
+  "002061": {
+   "flat_ok": [
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-10-29",
+    "2026-10-30"
+   ]
+  },
+  "002075": {
+   "flat_ok": [
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  "002093": {
+   "flat_ok": [
+    "2026-08-21",
+    "2026-08-24"
+   ]
+  },
+  "002239": {
+   "flat_ok": [
+    "2026-11-09",
+    "2026-11-10"
+   ]
+  },
+  "002249": {
+   "flat_ok": [
+    "2026-09-16",
+    "2026-09-17"
+   ]
+  },
+  "002320": {
+   "flat_ok": [
+    "2026-09-16",
+    "2026-09-17"
+   ]
+  },
+  "002351": {
+   "flat_ok": [
+    "2026-09-28",
+    "2026-09-29"
+   ]
+  },
+  "002408": {
+   "flat_ok": [
+    "2026-09-03",
+    "2026-09-04"
+   ]
+  },
+  "002516": {
+   "flat_ok": [
+    "2026-10-21",
+    "2026-10-22"
+   ]
+  },
+  "002643": {
+   "flat_ok": [
+    "2026-10-09",
+    "2026-10-12"
+   ]
+  },
+  "002698": {
+   "flat_ok": [
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  "002827": {
+   "suspected": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+   ]
+  },
+  "002906": {
+   "suspected": [
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21"
+   ]
+  },
+  "002922": {
+   "flat_ok": [
+    "2026-08-28",
+    "2026-08-31"
+   ]
+  },
+  "002958": {
+   "flat_ok": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  "300119": {
+   "flat_ok": [
+    "2026-12-01",
+    "2026-12-02"
+   ]
+  },
+  "300185": {
+   "flat_ok": [
+    "2026-09-03",
+    "2026-09-04",
+    "2026-10-23",
+    "2026-10-26"
+   ]
+  },
+  "300376": {
+   "flat_ok": [
+    "2026-09-07",
+    "2026-09-08",
+    "2026-11-10",
+    "2026-11-11"
+   ]
+  },
+  "300446": {
+   "flat_ok": [
+    "2026-09-29",
+    "2026-09-30"
+   ]
+  },
+  "300773": {
+   "suspected": [
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16"
+   ]
+  },
+  "301087": {
+   "diff_div": [
+    "2026-09-30"
+   ]
+  },
+  "301589": {
+   "diff_div": [
+    "2026-09-16"
+   ]
+  },
+  "600017": {
+   "flat_ok": [
+    "2026-08-18",
+    "2026-08-19",
+    "2026-09-24",
+    "2026-09-28"
+   ]
+  },
+  "600022": {
+   "flat_ok": [
+    "2026-08-21",
+    "2026-08-24",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-11-10",
+    "2026-11-11"
+   ]
+  },
+  "600033": {
+   "flat_ok": [
+    "2026-09-07",
+    "2026-09-08"
+   ]
+  },
+  "600185": {
+   "suspected": [
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25"
+   ]
+  },
+  "600211": {
+   "diff_div": [
+    "2026-09-15"
+   ]
+  },
+  "600301": {
+   "suspected": [
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18"
+   ]
+  },
+  "600325": {
+   "flat_ok": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04"
+   ]
+  },
+  "600361": {
+   "flat_ok": [
+    "2026-08-31",
+    "2026-09-01"
+   ]
+  },
+  "600559": {
+   "flat_ok": [
+    "2026-10-12",
+    "2026-10-13"
+   ]
+  },
+  "600575": {
+   "flat_ok": [
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-10-28",
+    "2026-10-29"
+   ]
+  },
+  "600619": {
+   "flat_ok": [
+    "2026-09-28",
+    "2026-09-29"
+   ]
+  },
+  "600621": {
+   "suspected": [
+    "2026-10-26",
+    "2026-10-27"
+   ]
+  },
+  "600635": {
+   "flat_ok": [
+    "2026-08-21",
+    "2026-08-24"
+   ]
+  },
+  "600649": {
+   "flat_ok": [
+    "2026-08-26",
+    "2026-08-27",
+    "2026-11-10",
+    "2026-11-11"
+   ]
+  },
+  "600726": {
+   "flat_ok": [
+    "2026-09-29",
+    "2026-09-30",
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  "600740": {
+   "flat_ok": [
+    "2026-08-17",
+    "2026-08-18"
+   ]
+  },
+  "600782": {
+   "flat_ok": [
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-12"
+   ]
+  },
+  "600929": {
+   "suspected": [
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11"
+   ]
+  },
+  "601326": {
+   "suspected": [
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03"
+   ]
+  },
+  "601333": {
+   "flat_ok": [
+    "2026-11-16",
+    "2026-11-17"
+   ]
+  },
+  "601568": {
+   "flat_ok": [
+    "2026-10-12",
+    "2026-10-13",
+    "2026-11-19",
+    "2026-11-20"
+   ]
+  },
+  "601619": {
+   "flat_ok": [
+    "2026-11-13",
+    "2026-11-16"
+   ]
+  },
+  "601860": {
+   "flat_ok": [
+    "2026-09-03",
+    "2026-09-04"
+   ]
+  },
+  "601908": {
+   "flat_ok": [
+    "2026-09-04",
+    "2026-09-07"
+   ]
+  },
+  "603227": {
+   "flat_ok": [
+    "2026-08-24",
+    "2026-08-25"
+   ]
+  },
+  "603323": {
+   "flat_ok": [
+    "2026-11-02",
+    "2026-11-03"
+   ]
+  },
+  "603567": {
+   "flat_ok": [
+    "2026-10-20",
+    "2026-10-21"
+   ]
+  },
+  "603997": {
+   "flat_ok": [
+    "2026-09-29",
+    "2026-09-30"
+   ]
+  },
+  "688016": {
+   "diff_div": [
+    "2026-10-20"
+   ]
+  },
+  "688432": {
+   "suspected": [
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11"
+   ]
+  },
+  "688798": {
+   "suspected": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23"
+   ]
+  }
+ },
+ "no_data": []
+}

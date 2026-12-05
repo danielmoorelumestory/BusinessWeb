@@ -3,9 +3,19 @@ import { href } from './url';
 /**
  * 申赎篮子宽度 B20 / B55 / B120：只读 scripts/grid_b20.py 生成的静态快照（notes-site/public/data/grid-b20/{code}.json），
  * 浏览器不请求 PCF 或个股行情。只有经过核验的代码才列在这里；其他 ETF 不显示。
- * 快照 v2 含三个周期（series.{20,55,120}）；v1 旧快照只有 B20，按 B20 读入（兼容迁移期间的缓存）。
+ * 快照 v2 含 windows 列出的周期（159593 为 series.{20,55,120}；试点 159845 / 588000 只有 series.55，
+ * 由 scripts/grid_breadth_pilot.py 生成）；v1 旧快照只有 B20，按 B20 读入（兼容迁移期间的缓存）。
  */
-export const B20_SNAPSHOTS: Readonly<Record<string, string>> = { '159593': 'data/grid-b20/159593.json' };
+export const B20_SNAPSHOTS: Readonly<Record<string, string>> = {
+  '159593': 'data/grid-b20/159593.json',
+  '159845': 'data/grid-b20/159845.json',
+  '588000': 'data/grid-b20/588000.json',
+};
+/**
+ * 试点标的：只有 B55，用独立的开关记忆键 bPilot55（默认开），不改写 159593 的 b20 / b55 / b120 本地记忆。
+ * 未列在这里的已核验标的按 B20 / B55 / B120 三个开关处理。
+ */
+export const B_PILOT_WINDOWS: Readonly<Record<string, readonly BWindow[]>> = { '159845': [55], '588000': [55] };
 
 export const B_WINDOWS = [20, 55, 120] as const;
 export type BWindow = typeof B_WINDOWS[number];
@@ -20,6 +30,8 @@ export type B20Reason = 'pcf' | 'coverage' | 'warmup' | 'lm_late' | 'lm_missing'
 export type B20Point = { date: string; value: number | null; above: number | null; valid: number | null; total: number | null; reason: B20Reason | null; detail: string | null };
 export type B20Summary = { days: number; value: number; coverage: number; pcf: number; lm_late: number; lm_missing: number; warmup: number; firstValid: string | null; lastValid: string | null; warmupFrom: string | null; warmupTo: string | null };
 export type B20Period = { summary: B20Summary; points: Map<string, B20Point> };
+/** 试点快照的取数说明：strict = 深交所 PCF 带可核验 Last-Modified（保留 09:00 门槛）；observation = 没有可核验 Last-Modified 的观察版。 */
+export type B20Pilot = { availability: 'strict' | 'observation'; pcfFrom: string; pcfTo: string; pcfDays: number; pcfSource: string; priceSource: string; adjustment: string; suspension: string };
 export type B20Series = {
   code: string;
   through: string;
@@ -29,6 +41,8 @@ export type B20Series = {
   reasons: Record<string, string>;
   summary: { days: number; members: number; baskets: number };
   periods: Map<BWindow, B20Period>;
+  /** 试点快照才有；159593 的正式快照为 null。 */
+  pilot: B20Pilot | null;
 };
 
 const FIELDS = ['date', 'value', 'above', 'valid', 'total', 'reason', 'detail'];
@@ -78,15 +92,28 @@ export function parseB20Snapshot(payload: unknown, code: string): B20Series {
   } else {
     const windows = data.windows as unknown[];
     const series = (data.series ?? {}) as Record<string, { summary?: unknown; rows?: unknown }>;
-    if (!Array.isArray(windows) || !windows.includes(20) || windows.some(n => !(B_WINDOWS as readonly unknown[]).includes(n))) throw new Error('B20 快照周期异常');
+    if (!Array.isArray(windows) || !windows.length || new Set(windows).size !== windows.length || windows.some(n => !(B_WINDOWS as readonly unknown[]).includes(n))) throw new Error('B20 快照周期异常');
     for (const n of windows as BWindow[]) {
       if (!series[n]) throw new Error(`B${n} 快照缺失`);
       periods.set(n, { summary: summaryOf(series[n].summary), points: parseRows(series[n].rows, through, `B${n}`) });
     }
     summary = data.summary as B20Series['summary'];
   }
+  const pilot = parsePilot(data.pilot);
+  // 观察版没有可得性门槛，不能出现 Last-Modified 留空原因；严格版与正式快照照常
+  if (pilot?.availability === 'observation' && [...periods.values()].some(p => [...p.points.values()].some(x => x.reason === 'lm_late' || x.reason === 'lm_missing'))) throw new Error('观察版快照不应含 Last-Modified 原因');
   return { code, through, generatedAt: String(data.generatedAt ?? ''), calendarFrom: typeof data.calendarFrom === 'string' ? data.calendarFrom : null,
-    reasons: (data.reasons ?? {}) as Record<string, string>, summary, periods };
+    reasons: (data.reasons ?? {}) as Record<string, string>, summary, periods, pilot };
+}
+
+function parsePilot(raw: unknown): B20Pilot | null {
+  if (raw === undefined || raw === null) return null;
+  const p = raw as Record<string, unknown>;
+  const text = (key: string) => { if (typeof p[key] !== 'string' || !p[key]) throw new Error(`试点快照缺少 ${key}`); return p[key] as string; };
+  if (p.availability !== 'strict' && p.availability !== 'observation') throw new Error('试点快照可得性标注异常');
+  const pcfFrom = text('pcfFrom'), pcfTo = text('pcfTo');
+  if (!DATE.test(pcfFrom) || !DATE.test(pcfTo) || pcfFrom > pcfTo || !Number.isInteger(p.pcfDays) || (p.pcfDays as number) < 1) throw new Error('试点快照清单范围异常');
+  return { availability: p.availability, pcfFrom, pcfTo, pcfDays: p.pcfDays as number, pcfSource: text('pcfSource'), priceSource: text('priceSource'), adjustment: text('adjustment'), suspension: text('suspension') };
 }
 
 export async function fetchB20(code: string): Promise<B20Series> {
@@ -104,6 +131,7 @@ export function bWindowLine(series: B20Series, n: BWindow, date: string): string
   const tag = `B${n}`, period = series.periods.get(n);
   if (!period) return `${tag} 缺失 · 快照无此周期`;
   const point = period.points.get(date);
+  if (!point && series.pilot && date < series.pilot.pcfFrom) return `${tag} 未计算 · 试点自 ${series.pilot.pcfFrom} 起`;
   if (!point) return date > series.through ? `${tag} 缺失 · 收盘后更新（快照截至 ${series.through}）` : `${tag} 缺失 · 当日无记录`;
   if (point.value !== null) return `${tag} ${pct(point.value)} · 站上 ${point.above} / 有效 ${point.valid} / 篮子 ${point.total}`;
   switch (point.reason) {

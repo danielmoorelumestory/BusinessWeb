@@ -1,5 +1,8 @@
+import { readFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { B20_SNAPSHOTS, B_STYLE, bNoteLine, bWindowLine, parseB20Snapshot } from './grid-b20';
+import { B20_SNAPSHOTS, B_PILOT_WINDOWS, B_STYLE, bNoteLine, bWindowLine, parseB20Snapshot } from './grid-b20';
 import { renderEquityChart, type Candle, type ChartIndicators } from './grid-trading';
 
 const FIELDS = ['date', 'value', 'above', 'valid', 'total', 'reason', 'detail'];
@@ -34,8 +37,10 @@ const v2 = (series: Record<string, unknown[][]> = { 20: B20_ROWS, 55: B55_ROWS, 
 const v1 = (rows: unknown[][] = B20_ROWS) => ({ version: 1, code: '159593', through: '2026-11-25', generatedAt: 'x', fields: FIELDS, reasons: REASONS, summary: { ...SUMMARY, members: 50, baskets: 1 }, rows });
 
 describe('申赎篮子宽度快照解析', () => {
-  it('只为已核验的 159593 提供快照', () => {
-    expect(Object.keys(B20_SNAPSHOTS)).toEqual(['159593']);
+  it('只为已核验的 159593 与 B55 试点 159845 / 588000 提供快照；试点只有 B55', () => {
+    expect(Object.keys(B20_SNAPSHOTS)).toEqual(['159593', '159845', '588000']);
+    expect(B_PILOT_WINDOWS).toEqual({ '159845': [55], '588000': [55] });
+    expect(B_PILOT_WINDOWS['159593']).toBeUndefined();
   });
 
   it('v2：三个周期各自解析，保留缺失原因与计数', () => {
@@ -59,7 +64,9 @@ describe('申赎篮子宽度快照解析', () => {
     expect(() => parseB20Snapshot(v2({ 20: B20_ROWS, 55: [['2026-11-19', 0.5, 23, 46, 50, null, null]] }), '159593')).toThrow(/B55 快照数值与计数不符/);
     expect(() => parseB20Snapshot(v2({ 20: [['2026-11-26', 0.5, 25, 50, 50, null, null]] }), '159593')).toThrow(/日期/);
     expect(() => parseB20Snapshot(v2({ 20: B20_ROWS, 120: [['2026-11-19', null, 25, 50, 50, null, null]] }), '159593')).toThrow(/B120 快照缺少原因/);
-    expect(() => parseB20Snapshot(v2({ 55: B55_ROWS }), '159593')).toThrow(/周期/);              // 必须含 B20
+    expect(parseB20Snapshot(v2({ 55: B55_ROWS }), '159593').periods.size).toBe(1);               // 只有 B55 也可（试点）
+    expect(() => parseB20Snapshot({ ...v2(), windows: [] }, '159593')).toThrow(/周期/);
+    expect(() => parseB20Snapshot({ ...v2(), windows: [20, 20] }, '159593')).toThrow(/周期/);
     expect(() => parseB20Snapshot({ ...v2(), windows: [20, 60] }, '159593')).toThrow(/周期/);
     expect(() => parseB20Snapshot({ ...v2(), windows: [20, 55] , series: { 20: { rows: B20_ROWS } } }, '159593')).toThrow(/B55 快照缺失/);
     expect(parseB20Snapshot(v2({ 20: [['2026-11-19', 0.526316, 10, 19, 20, null, null]] }), '159593').periods.get(20)!.points.size).toBe(1); // 恰好 95%
@@ -147,5 +154,53 @@ describe('申赎篮子宽度副图', () => {
     expect(draw(all, v2(), { from: '2026-11-26' }).querySelector('.ptitle-b20')).toBeNull(); // 区间内没有记录
     const early = draw(all, v2({ 20: B20_ROWS, 55: B55_ROWS, 120: B120_ROWS.slice(3) }), { to: '2026-11-20' });
     expect([...early.querySelectorAll('.b-legend text')].map(t => t.textContent)).toEqual(['B20', 'B55']);
+  });
+});
+
+const PILOT = { availability: 'observation', pcfFrom: '2026-11-19', pcfTo: '2026-11-25', pcfDays: 5, pcfSource: '华夏基金官网 ETFDefinition XML', priceSource: '东财按日报表', adjustment: '比例后复权', suspension: '连续平盘核实' };
+const pilotSnap = (extra: Record<string, unknown> = {}, rows: unknown[][] = B55_ROWS.slice(1)) => ({ ...v2({ 55: rows }), code: '588000', pilot: PILOT, ...extra });
+
+describe('B55 试点快照（159845 / 588000）', () => {
+  it('只含 B55，带取数说明；观察版不得出现 Last-Modified 原因；说明字段缺失即拒绝', () => {
+    const s = parseB20Snapshot(pilotSnap(), '588000');
+    expect([...s.periods.keys()]).toEqual([55]);
+    expect(s.pilot).toMatchObject({ availability: 'observation', pcfFrom: '2026-11-19', pcfDays: 5 });
+    expect(bWindowLine(s, 55, '2026-11-24')).toBe('B55 44.0% · 站上 22 / 有效 50 / 篮子 50');
+    expect(bWindowLine(s, 55, '2026-11-18')).toBe('B55 未计算 · 试点自 2026-11-19 起');
+    expect(bWindowLine(s, 55, '2026-11-26')).toBe('B55 缺失 · 收盘后更新（快照截至 2026-11-25）');
+    expect(parseB20Snapshot(v2(), '159593').pilot).toBeNull();
+    expect(() => parseB20Snapshot(pilotSnap({}, [['2026-11-24', null, 22, 50, 50, 'lm_late', null]]), '588000')).toThrow(/观察版/);
+    expect(parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, availability: 'strict' } }, [['2026-11-24', null, 22, 50, 50, 'lm_late', null]]), '588000').pilot!.availability).toBe('strict');
+    expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, availability: 'guess' } }), '588000')).toThrow(/可得性/);
+    expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, pcfSource: '' } }), '588000')).toThrow(/pcfSource/);
+    expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, pcfFrom: '2026-11-26' } }), '588000')).toThrow(/清单范围/);
+  });
+
+  it('仓库里的三份快照都能通过解析；试点只有 B55、每天都有篮子数、最新一日有值', () => {
+    for (const code of Object.keys(B20_SNAPSHOTS)) {
+      const raw = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '../../public', B20_SNAPSHOTS[code]), 'utf8'));
+      const s = parseB20Snapshot(raw, code);
+      if (!B_PILOT_WINDOWS[code]) { expect([...s.periods.keys()]).toEqual([20, 55, 120]); expect(s.pilot).toBeNull(); continue; }
+      expect([...s.periods.keys()]).toEqual([55]);
+      expect(s.pilot!.availability).toBe(code === '588000' ? 'observation' : 'strict');
+      const points = [...s.periods.get(55)!.points.values()];
+      expect(points.length).toBe(s.pilot!.pcfDays);
+      expect(points.every(p => p.total !== null && p.total > 0)).toBe(true);
+      expect(points.at(-1)!.value).not.toBeNull();
+      expect(points.at(-1)!.date).toBe(s.through);
+    }
+  });
+
+  it('副图只画 B55，标题注明试点 / 观察版，悬浮含站上 / 有效 / 篮子', () => {
+    const candles: Candle[] = ['2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-25']
+      .map((date, i) => ({ date, open: 1 + i / 100, close: 1.01 + i / 100, high: 1.02 + i / 100, low: .99 + i / 100, volume: 1000 }));
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    document.body.appendChild(svg);
+    renderEquityChart(svg, [], undefined, undefined, [], undefined, undefined, candles, {}, undefined, undefined, false, { b55: true }, {}, undefined, parseB20Snapshot(pilotSnap(), '588000'));
+    expect(svg.querySelector('.b55-line')).not.toBeNull();
+    expect(svg.querySelector('.b20-line')).toBeNull();
+    expect(svg.querySelector('.ptitle-b20')!.textContent).toContain('前 55 日');
+    expect(svg.querySelector('.ptitle-b20')!.textContent).toContain('试点观察版');
+    expect([...svg.querySelectorAll('[class^="tip-b"]')].map(t => t.getAttribute('class'))).toEqual(['tip-b55', 'tip-b-note']);
   });
 });
