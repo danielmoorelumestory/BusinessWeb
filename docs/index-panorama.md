@@ -9,12 +9,13 @@ A 股、港股、美股的宽基与行业主题指数（数量以 `data-bundle.j
 | 路径 | 内容 | 是否公开 |
 |---|---|---|
 | `tools/index-panorama/` | 源目录：前端源码、数据管线（`fetch_data.py`、`providers/`、`refresh_runner.py`）、测试、刷新需要的缓存（`data/store`、`data/providers`）、数据口径报告（`reports/`） | 否 |
-| `public/index-panorama/` | 发布目录：只有页面运行需要的 13 个文件（`index.html`、css/js（含图表端点吸附 `chart-edge.js`、ETF 区块 `etf-view.js`）、`assets/echarts.min.js` 与许可、`etf-catalog.js`、`data-bundle.js`），白名单见 `PUBLIC_FILES` | 是，随站点构建 |
+| `public/index-panorama/` | 发布目录：只有页面运行需要的文件（`index.html`、css/js（含图表端点吸附 `chart-edge.js`、ETF 区块 `etf-view.js`、位置全景 `position*.js/css`、数据包解码 `bundle-pack.js`）、`assets/echarts.min.js` 与许可、`etf-catalog.js`、`data-bundle.js`），白名单见 `PUBLIC_FILES` | 是，随站点构建 |
 | `tools/index-panorama/etf-catalog.js` | 已核实的相关 ETF 目录（`window.PANO_ETFS`，schemaVersion 1），由 ETF 目录维护者生成；研究底稿与原始抓取不公开 | 发布副本公开 |
 | `scripts/index-panorama-sync.mjs` | 源目录 → 发布目录：白名单复制、数据包校验、拒绝退化；`check` 核对两边一致 | — |
 | `.github/workflows/index-panorama.yml` | 工作日定时刷新 | — |
 
-`data-bundle.js` 只在 `public/index-panorama/` 提交一份；源目录里的副本被忽略，刷新前用 `npm run index-panorama:restore` 取回。前端代码改在源目录，再 `npm run index-panorama:publish`；`npm run test:scripts` 里的检查会发现两边不一致。
+`data-bundle.js` 只在 `public/index-panorama/` 提交一份；源目录里的副本被忽略，刷新前用 `npm run index-panorama:restore` 取回。
+发布目录里的数据包是**无损压缩格式**（`window.PANO_DATA=PanoPack.unpack({...})`）：日期轴改为首日 + 间隔天数，13 个字段去掉首尾的 null、整列全空的字段不写，页面先加载 `bundle-pack.js` 再还原，结果与源数据逐值一致（Python 写出的 `-0.0` 按 JSON 语义视为 0）。原因是 2026-12-05 合入本地版后指数增到 103 只，原格式约 39 MiB，超过 Cloudflare Pages 单文件 25 MiB 上限；压缩后约 19 MiB。`publish` 会先核对还原结果、再检查体积，超限直接拒绝发布；`restore` 取回时还原成原格式，源目录与 Python 管线只读写原格式。前端代码改在源目录，再 `npm run index-panorama:publish`；`npm run test:scripts` 里的检查会发现两边不一致。
 
 ## ETF 目录
 

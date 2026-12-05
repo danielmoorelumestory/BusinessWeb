@@ -13,7 +13,7 @@
   S4b 成分股自算：providers/constituent_fin.py --as-of <同上>  （中证成分权重 + 东财财报，整体法 ROE/净利润合计；
                    只覆盖 TARGETS；结果不合格 → staging 恢复旧缓存）
   S5 最终包：      fetch_data.py --enrich-only                （默认 domestic,supplemental,original_eps,constituent_fin 四个 provider）
-  S6 门禁：        结构/指数不减少（清单见 fetch_data.INDICES，2026-11-16 起 63 只）/逐字段不丢观测、末日不回退、选源不切换、EPS 与 raw 一一对应、manager_audit（有 node 时）
+  S6 门禁：        结构/指数名册不减少（清单见 fetch_data.INDICES）/逐字段不丢观测、末日不回退、选源不切换、EPS 与 raw 一一对应、manager_audit（有 node 时）
   S7 发布：        备份将被覆盖的生产文件 → 逐文件原子替换（data-bundle.js 最后）→ 任一失败全部回滚
 
 说明：fetch_data.py --collect-providers 在进程内调用 domestic.collect(out_path=None)，不会写 domestic.json，
@@ -610,7 +610,7 @@ class Runner:
                       failures=fails[:30])
         else:
             self.step("行情/中证 fetch_data", "ok",
-                      f"腾讯行情在线刷新；中证仅刷新生产已有中证 store 的指数（选源不变）{fails_note}", t0)
+                      f"腾讯和申万行情在线刷新；中证仅刷新生产已有中证 store 的指数{fails_note}", t0)
         return True
 
     def provider_step(self, name: str, as_of: str) -> None:

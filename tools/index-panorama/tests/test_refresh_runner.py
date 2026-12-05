@@ -497,23 +497,32 @@ class TestEndToEnd(unittest.TestCase):
         r = self.runner(mode="online")
         os.makedirs(r.work, exist_ok=True)
         r.prepare()
-        # 腾讯无日K、以中证 store 初始化的指数：中证2000 + 2026-11-16 新增的 19 只（按 INDICES 顺序）
-        expect = [m["code"] for m in fd.INDICES if m.get("csi") and not m.get("tsym")]
-        self.assertIn("932000.CSI", expect)
-        self.assertEqual(len(expect), 20)
-        self.assertEqual(r.csi_codes_in_prod(), expect)
+        expected = []
+        for meta in r.load_fd().INDICES:
+            tag = meta["code"].replace(".", "_")
+            if meta.get("csi") and any(os.path.isfile(r.prod(f"data/store/{kind}_{tag}.csv")) for kind in ("csi", "indicator")):
+                expected.append(meta["code"])
+        self.assertIn("932000.CSI", expected)
+        # 腾讯无日K、以中证 store 初始化的指数（中证2000 + 2026-11-16 新增 19 只）都在刷新名单里
+        csi_only = [m["code"] for m in r.load_fd().INDICES if m.get("csi") and not m.get("tsym")]
+        self.assertEqual(len(csi_only), 20)
+        self.assertTrue(set(csi_only) <= set(expected))
+        self.assertEqual(r.csi_codes_in_prod(), expected)
+        unseeded = "data/store/indicator_999999_SH.csv"
+        self.assertFalse(os.path.exists(r.prod(unseeded)))
         calls = []
 
         def fake(args, name, timeout=None):
             calls.append(args)
             if "--only" in args:  # 模拟 fetch_data 顺带新建 indicator store
-                with open(r.stg("data/store/indicator_932000_CSI.csv"), "w", encoding="utf-8") as f:
+                with open(r.stg(unseeded), "w", encoding="utf-8") as f:
                     f.write("date,pe1,pe2,dy1,dy2\n")
             return 0, ""
         with mock.patch.object(r, "run_cmd", side_effect=fake):
             self.assertTrue(r.s1_market())
         self.assertIn("--no-csi", calls[0])
-        self.assertEqual(calls[1][calls[1].index("--only") + 1], ",".join(expect))
+        self.assertEqual(calls[1][calls[1].index("--only") + 1].split(","), expected)
+        self.assertFalse(os.path.exists(r.stg(unseeded)))
         self.assertFalse(os.path.exists(r.stg("data/store/indicator_932000_CSI.csv")))
         self.assertIn("丢弃", r.steps[-1]["detail"])
         shutil.rmtree(r.work, ignore_errors=True)

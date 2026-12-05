@@ -6,23 +6,36 @@
 //   node scripts/index-panorama-sync.mjs check     核对发布目录与源目录一致、数据包结构有效（不写盘）
 //
 // etf-catalog.js 由 ETF 目录维护者生成（已核实的产品目录），与数据包一样在发布前校验。
-// data-bundle.js 只在 public/index-panorama 里提交一份（源目录的副本被 .gitignore 忽略），避免 13MB 文件重复入库。
-import { appendFileSync, copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync } from 'node:fs'
+// data-bundle.js 只在 public/index-panorama 里提交一份（源目录的副本被 .gitignore 忽略），避免大文件重复入库。
+// 发布目录里的数据包是无损压缩格式（tools/index-panorama/bundle-pack.js，页面加载时还原），以满足 Cloudflare Pages
+// 单文件 25 MiB 上限；源目录与 Python 管线仍是原格式，restore 时还原写回。
+import { appendFileSync, copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { createRequire } from 'node:module'
+import { isDeepStrictEqual } from 'node:util'
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 export const SOURCE_DIR = join(ROOT, 'tools', 'index-panorama')
 export const PUBLIC_DIR = join(ROOT, 'public', 'index-panorama')
 export const BUNDLE = 'data-bundle.js'
 export const ETF_CATALOG = 'etf-catalog.js'
+export const PACKER = 'bundle-pack.js'
+/** Cloudflare Pages 单个静态文件上限 */
+export const MAX_FILE_BYTES = 25 * 1024 * 1024
+const PanoPack = createRequire(import.meta.url)(join(SOURCE_DIR, PACKER))
+/** 按 JSON 语义比较数据：Python 写出的 -0.0 经 JSON 往返变成 0，页面显示与正负判断都不受影响，不算差异。 */
+const sameData = (a, b) => isDeepStrictEqual(JSON.parse(JSON.stringify(a)), JSON.parse(JSON.stringify(b)))
 
 /** 页面运行需要的全部文件（相对路径）。其余（Python、测试、缓存、报告）不进入公开目录。 */
 export const PUBLIC_FILES = [
   'index.html',
   'styles.css',
   'detail.css',
+  'position.css',
   'analytics.js',
+  'position-math.js',
+  'position.js',
   'chart-edge.js',
   'etf-view.js',
   'detail.js',
@@ -31,6 +44,7 @@ export const PUBLIC_FILES = [
   'assets/echarts.min.js',
   'assets/ECHARTS-LICENSE.txt',
   ETF_CATALOG,
+  PACKER,
   BUNDLE,
 ]
 
@@ -42,11 +56,17 @@ export const MIN_INDICES = 36
 export function validateBundle(text, { minIndices = MIN_INDICES } = {}) {
   const errors = []
   const prefix = 'window.PANO_DATA='
+  const packedAt = text.indexOf(PanoPack.PREFIX)
   const at = text.indexOf(prefix)
   if (at < 0) return { data: null, errors: ['缺少 window.PANO_DATA= 赋值'] }
   let data
   try {
-    data = JSON.parse(text.slice(at + prefix.length).trim().replace(/;\s*$/, ''))
+    if (packedAt >= 0) {
+      // 发布目录的压缩格式：window.PANO_DATA=PanoPack.unpack({...});
+      data = PanoPack.unpack(JSON.parse(text.slice(packedAt + PanoPack.PREFIX.length).trim().replace(/\);\s*$/, '')))
+    } else {
+      data = JSON.parse(text.slice(at + prefix.length).trim().replace(/;\s*$/, ''))
+    }
   } catch (error) {
     return { data: null, errors: [`JSON 解析失败：${error.message}`] }
   }
@@ -211,12 +231,19 @@ export function publish({ source = SOURCE_DIR, target = PUBLIC_DIR, allowRegress
       if (problems.length) throw new Error(`新数据包相对已发布版本退化，未发布：\n  ${problems.slice(0, 20).join('\n  ')}`)
     }
   }
+  // 无损压缩后发布：先确认还原结果与源数据逐值一致、体积在 Cloudflare Pages 单文件上限内
+  const packed = PanoPack.packedText(next)
+  const { data: roundTrip, errors: packErrors } = validateBundle(packed)
+  if (packErrors.length || !sameData(roundTrip, next)) throw new Error('数据包压缩后无法逐值还原，未发布')
+  const bytes = Buffer.byteLength(packed)
+  if (bytes > MAX_FILE_BYTES) throw new Error(`压缩后的数据包 ${(bytes / 1048576).toFixed(1)} MiB，超过 Cloudflare Pages 单文件上限 25 MiB，未发布`)
   mkdirSync(target, { recursive: true })
   for (const f of PUBLIC_FILES) {
     const to = join(target, f)
     mkdirSync(dirname(to), { recursive: true })
     const tmp = `${to}.tmp-${process.pid}`
-    copyFileSync(join(source, f), tmp)
+    if (f === BUNDLE) writeFileSync(tmp, packed)
+    else copyFileSync(join(source, f), tmp)
     renameSync(tmp, to)
   }
   const keep = new Set(PUBLIC_FILES)
@@ -233,8 +260,11 @@ export function restore({ source = SOURCE_DIR, target = PUBLIC_DIR } = {}) {
   if (existsSync(to)) return { restored: false }
   const from = join(target, BUNDLE)
   if (!existsSync(from)) throw new Error(`发布目录也没有 ${BUNDLE}，无法取回上一版`)
-  readBundle(from)
-  copyFileSync(from, to)
+  const text = readFileSync(from, 'utf8')
+  const data = readBundle(from)
+  // 发布目录是压缩格式时还原成原格式写回，源目录与 Python 管线只读原格式
+  if (text.includes(PanoPack.PREFIX)) writeFileSync(to, `window.PANO_DATA=${JSON.stringify(data)};\n`)
+  else copyFileSync(from, to)
   return { restored: true }
 }
 
@@ -249,6 +279,12 @@ export function check({ source = SOURCE_DIR, target = PUBLIC_DIR } = {}) {
     const src = join(source, f)
     if (f === BUNDLE && !existsSync(src)) continue
     if (!existsSync(src)) { problems.push(`源目录缺少 ${f}`); continue }
+    if (f === BUNDLE) {
+      // 数据包按还原后的数据比较（发布目录是压缩格式）
+      const a = validateBundle(readFileSync(src, 'utf8')).data, b = validateBundle(readFileSync(pub, 'utf8')).data
+      if (!sameData(a, b)) problems.push(`${f} 与源目录不一致，请运行 npm run index-panorama:publish`)
+      continue
+    }
     if (!readFileSync(src).equals(readFileSync(pub))) problems.push(`${f} 与源目录不一致，请运行 npm run index-panorama:publish`)
   }
   let codes = null
