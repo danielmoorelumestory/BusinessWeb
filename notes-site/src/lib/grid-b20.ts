@@ -31,7 +31,7 @@ export type B20Point = { date: string; value: number | null; above: number | nul
 export type B20Summary = { days: number; value: number; coverage: number; pcf: number; lm_late: number; lm_missing: number; warmup: number; firstValid: string | null; lastValid: string | null; warmupFrom: string | null; warmupTo: string | null };
 export type B20Period = { summary: B20Summary; points: Map<string, B20Point> };
 /** 试点快照的取数说明：strict = 深交所 PCF 带可核验 Last-Modified（保留 09:00 门槛）；observation = 没有可核验 Last-Modified 的观察版。 */
-export type B20Pilot = { availability: 'strict' | 'observation'; pcfFrom: string; pcfTo: string; pcfDays: number; pcfSource: string; priceSource: string; adjustment: string; suspension: string };
+export type B20Pilot = { availability: 'strict' | 'observation'; pcfFrom: string; pcfTo: string; pcfDays: number; pcfSource: string; priceSource: string; adjustment: string; suspension: string; limits: string };
 export type B20Series = {
   code: string;
   through: string;
@@ -113,7 +113,7 @@ function parsePilot(raw: unknown): B20Pilot | null {
   if (p.availability !== 'strict' && p.availability !== 'observation') throw new Error('试点快照可得性标注异常');
   const pcfFrom = text('pcfFrom'), pcfTo = text('pcfTo');
   if (!DATE.test(pcfFrom) || !DATE.test(pcfTo) || pcfFrom > pcfTo || !Number.isInteger(p.pcfDays) || (p.pcfDays as number) < 1) throw new Error('试点快照清单范围异常');
-  return { availability: p.availability, pcfFrom, pcfTo, pcfDays: p.pcfDays as number, pcfSource: text('pcfSource'), priceSource: text('priceSource'), adjustment: text('adjustment'), suspension: text('suspension') };
+  return { availability: p.availability, pcfFrom, pcfTo, pcfDays: p.pcfDays as number, pcfSource: text('pcfSource'), priceSource: text('priceSource'), adjustment: text('adjustment'), suspension: text('suspension'), limits: text('limits') };
 }
 
 export async function fetchB20(code: string): Promise<B20Series> {

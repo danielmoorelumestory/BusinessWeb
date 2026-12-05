@@ -43,15 +43,26 @@ def day_rows(seq):
 
 
 class Series(unittest.TestCase):
-    def test_flat_runs_are_suspected_unless_tencent_traded(self):
+    def test_listed_days_from_suspension_records(self):
+        recs = [{"SECURITY_CODE": "X", "SUSPEND_START_TIME": f"{D[1]} 09:30:00", "SUSPEND_END_TIME": f"{D[2]} 15:00:00", "SUSPEND_EXPIRE": "连续停牌"},
+                {"SECURITY_CODE": "Y", "SUSPEND_START_TIME": f"{D[4]} 09:30:00", "SUSPEND_END_TIME": f"{D[4]} 15:00:00", "SUSPEND_EXPIRE": "停牌一天"},
+                {"SECURITY_CODE": "Z", "SUSPEND_START_TIME": f"{D[5]} 10:30:00", "SUSPEND_END_TIME": f"{D[5]} 11:30:00", "SUSPEND_EXPIRE": "盘中停牌"},
+                {"SECURITY_CODE": "W", "SUSPEND_START_TIME": f"{D[6]} 13:00:00", "SUSPEND_END_TIME": f"{D[7]} 15:00:00", "SUSPEND_EXPIRE": "连续停牌"},
+                {"SECURITY_CODE": "V", "SUSPEND_START_TIME": f"{D[8]} 09:30:00", "SUSPEND_END_TIME": None, "SUSPEND_EXPIRE": "连续停牌"}]
+        self.assertEqual(P.listed_days(recs, D), {"X": {D[1], D[2]}, "Y": {D[4]}, "W": {D[7]}, "V": {D[8], D[9]}})
+
+    def test_suspension_list_and_flat_runs(self):
         seq = [(10, 0), (10, 0), (10, 0), (10.5, 5), (10.5, 0), (11, 4.761904761905), (11, 0), (11, 0), (11.2, 1.818181818182), (11.2, 0)]
-        S = P.build_series("X", D, day_rows(seq), {})
-        # 连续两天及以上平盘（含首日之后的 D[1], D[2]；D[6], D[7]）记疑似停牌缺失；孤立一天（D[4], D[9]）按平盘计
-        self.assertEqual(S["suspected"], [D[1], D[2], D[6], D[7]])
-        self.assertNotIn(D[1], S["adj"]); self.assertIn(D[4], S["adj"]); self.assertIn(D[9], S["adj"])
-        # 腾讯有成交且收盘一致 → 真实平盘；收盘不一致 → 仍缺失
-        T = P.build_series("X", D, day_rows(seq), {}, traded={D[1]: 10.0, D[2]: 10.0, D[6]: 11.0, D[7]: 11.01})
-        self.assertEqual(T["flat_ok"], [D[1], D[2], D[6]]); self.assertEqual(T["suspected"], [D[7]])
+        # 列表停牌的日子一律缺失，含孤立一天（D[4] 单日停牌）
+        S = P.build_series("X", D, day_rows(seq), {}, listed={D[1], D[2], D[4]})
+        self.assertEqual(S["listed"], [D[1], D[2], D[4]])
+        for d in (D[1], D[2], D[4]): self.assertNotIn(d, S["adj"])
+        # 列表没列的连续平盘 D[6], D[7]：没有腾讯复核 → 按列表判平盘（run_unchecked）；孤立平盘 D[9] → 平盘
+        self.assertEqual(S["run_unchecked"], [D[6], D[7]]); self.assertIn(D[6], S["adj"]); self.assertIn(D[9], S["adj"])
+        # 有腾讯复核：有成交且收盘一致 → 平盘；腾讯无行 → 缺失（与列表冲突）
+        T = P.build_series("X", D, day_rows(seq), {}, listed={D[1], D[2]}, traded={D[6]: 11.0})
+        self.assertEqual((T["flat_ok"], T["suspected"], T["run_unchecked"]), ([D[6]], [D[7]], []))
+        self.assertNotIn(D[7], T["adj"])
         self.assertEqual(P.tx_traded([[D[0], "1", "10.0", "1", "1", "0.000"], [D[1], "1", "10.0", "1", "1", "5.000"]]), {D[1]: 10.0})
 
     def test_event_check_and_back_adjust(self):
@@ -68,9 +79,13 @@ class Series(unittest.TestCase):
         self.assertEqual((S2["bad_ev"], S2["diff_div"]), ([], [D[3]]))
         seq3 = [(10, 1), (10.2, 2), (10, -1.960784313725), (9.69, 2)] + [None] * 6
         self.assertEqual(P.build_series("X", D, day_rows(seq3), {"X": {D[3]: (1.0, 0.0)}})["bad_ev"], [D[3]])
-        # 送转不走差异化分红例外：10 送 10，前收应为 5，给 5.2 → 未核实
+        # 送转的差异化分配：10 送 10，名义前收 5；k ∈ [0.9, 1] 对应 5.00~5.26，给 5.2 → 认可；给 5.5 → 未核实
         seq4 = [(10, 1), (10.2, 2), (10, -1.960784313725), (5.304, 2)] + [None] * 6
-        self.assertEqual(P.build_series("X", D, day_rows(seq4), {"X": {D[3]: (0.0, 1.0)}})["bad_ev"], [D[3]])
+        self.assertEqual(P.build_series("X", D, day_rows(seq4), {"X": {D[3]: (0.0, 1.0)}})["diff_div"], [D[3]])
+        seq5 = [(10, 1), (10.2, 2), (10, -1.960784313725), (5.61, 2)] + [None] * 6
+        self.assertEqual(P.build_series("X", D, day_rows(seq5), {"X": {D[3]: (0.0, 1.0)}})["bad_ev"], [D[3]])
+        # 真实样例：尚太科技 2026-07-03 10转4股派8元，前收盘 87.76，交易所前收 62.19（名义 62.11）→ 差异化认可
+        self.assertTrue(P.diff_ref_ok(87.76, 62.19, [(0.8, 0.4)])); self.assertFalse(P.diff_ref_ok(87.76, 66.0, [(0.8, 0.4)]))
 
     def test_missing_rows_and_unknown_member(self):
         seq = [(10, 1), None, (10.1, 1)] + [None] * 7

@@ -157,7 +157,7 @@ describe('申赎篮子宽度副图', () => {
   });
 });
 
-const PILOT = { availability: 'observation', pcfFrom: '2026-11-19', pcfTo: '2026-11-25', pcfDays: 5, pcfSource: '华夏基金官网 ETFDefinition XML', priceSource: '东财按日报表', adjustment: '比例后复权', suspension: '连续平盘核实' };
+const PILOT = { availability: 'observation', pcfFrom: '2026-11-19', pcfTo: '2026-11-25', pcfDays: 5, pcfSource: '华夏基金官网 ETFDefinition XML', priceSource: '东财按日报表', adjustment: '比例后复权', suspension: '停复牌列表', limits: '列表漏登的单日停牌会按平盘计' };
 const pilotSnap = (extra: Record<string, unknown> = {}, rows: unknown[][] = B55_ROWS.slice(1)) => ({ ...v2({ 55: rows }), code: '588000', pilot: PILOT, ...extra });
 
 describe('B55 试点快照（159845 / 588000）', () => {
@@ -173,6 +173,7 @@ describe('B55 试点快照（159845 / 588000）', () => {
     expect(parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, availability: 'strict' } }, [['2026-11-24', null, 22, 50, 50, 'lm_late', null]]), '588000').pilot!.availability).toBe('strict');
     expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, availability: 'guess' } }), '588000')).toThrow(/可得性/);
     expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, pcfSource: '' } }), '588000')).toThrow(/pcfSource/);
+    expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, limits: undefined } }), '588000')).toThrow(/limits/);
     expect(() => parseB20Snapshot(pilotSnap({ pilot: { ...PILOT, pcfFrom: '2026-11-26' } }), '588000')).toThrow(/清单范围/);
   });
 
@@ -200,7 +201,7 @@ describe('B55 试点快照（159845 / 588000）', () => {
     expect(svg.querySelector('.b55-line')).not.toBeNull();
     expect(svg.querySelector('.b20-line')).toBeNull();
     expect(svg.querySelector('.ptitle-b20')!.textContent).toContain('前 55 日');
-    expect(svg.querySelector('.ptitle-b20')!.textContent).toContain('试点观察版');
+    expect(svg.querySelector('.ptitle-b20')!.textContent).toContain('试点观察版 · 自 2026-11-19');
     expect([...svg.querySelectorAll('[class^="tip-b"]')].map(t => t.getAttribute('class'))).toEqual(['tip-b55', 'tip-b-note']);
   });
 });

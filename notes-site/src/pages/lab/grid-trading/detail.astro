@@ -21,7 +21,7 @@ const etfReviewUrl = href('lab/etf-review');
     <div class="chart-head"><div><h2>资金与收盘价变化曲线</h2><p>当前标的的历史回测数据；上图价格、下图资金，共用同一条时间轴；日K 上可叠加 10 / 20 日均线；勾选 MACD / 波段顶底会在价格图下方加副图（只用于观察，不参与回测）</p></div><div class="legend axis-legend"><div class="legend-row"><b class="axis-tag tag-price">上图 · 价格</b><span class="kline-swatch up"></span>涨 <span class="kline-swatch down"></span>跌 <span class="zone-swatch support"></span>支撑区间 <span class="zone-swatch resistance"></span>压力区间（★ 越多越强） <span class="line fib-sw-retr"></span>斐波那契回撤 <span class="line fib-sw-ext"></span>延长线 <span class="line buy-level"></span>预计买入 <span class="line sell-level"></span>预计卖出</div><div class="legend-row"><b class="axis-tag tag-money">下图 · 资金</b><span class="line position"></span>持仓市值 <span class="line capital"></span>占用本金 <span class="line profit"></span>总盈亏</div></div></div>
     <div class="range-bar" id="range-bar" aria-label="曲线时间区间">
       <div class="range-presets" role="group" aria-label="快捷区间">
-        <button type="button" data-range="3">近三个月</button><button type="button" data-range="6">近半年</button><button type="button" data-range="12">近 1 年</button><button type="button" data-range="36">近 3 年</button><button type="button" data-range="60">近 5 年</button><button type="button" data-range="all" class="active">全部</button>
+        <button type="button" data-range="3">近三个月</button><button type="button" data-range="6">近半年</button><button type="button" data-range="12">近 1 年</button><button type="button" data-range="36">近 3 年</button><button type="button" data-range="60">近 5 年</button><button type="button" data-range="all" class="active">全部</button><button type="button" data-range="b55" id="range-b55" hidden title="把 K 线与 B55 副图切到 B55 试点有数据的日期（共用日期轴）">B55 区间</button>
       </div>
       <label>起 <input id="range-from" type="date"></label><label>止 <input id="range-to" type="date"></label>
       <span id="range-note" class="range-note" hidden></span>
@@ -460,6 +460,7 @@ const etfReviewUrl = href('lab/etf-review');
     b20Label.querySelectorAll<HTMLElement>('[data-b-main]').forEach(el => { el.hidden = bPilot; });
     b20Label.querySelectorAll<HTMLElement>('[data-b-pilot]').forEach(el => { el.hidden = !bPilot; });
     b20Note.hidden = !anyBreadth(input.code);
+    (document.querySelector('#range-b55') as HTMLButtonElement).hidden = !(bPilot && b20?.series?.pilot);
     const shownWindows = b20Supported ? shownBWindows(input.code) : [];
     if (anyBreadth(input.code) && bPilot) {
       const series = b20?.series, pilot = series?.pilot;
@@ -467,11 +468,11 @@ const etfReviewUrl = href('lab/etf-review');
       const s = series?.periods.get(55)?.summary;
       b20Note.textContent = b20?.status === 'failed' ? '暂时无法读取申赎篮子宽度快照，可重新勾选重试。'
         : !series || !pilot || !s ? '正在读取申赎篮子宽度快照…'
-        : `申赎篮子宽度 B55（试点${pilot.availability === 'observation' ? '·观察版' : ''}，收盘观察）：t 日官方申赎清单的股票成员中，后复权收盘严格高于此前 55 个 A 股交易日（不含当天）均值的占比。`
-          + `成员 = 当日清单全部股票（不含现金占位 159900，零股数与必须现金替代仍算），每天只用当天的篮子，不用今天的篮子回填；t 与此前 55 日任一缺数据（含停牌）、或窗口内有未核实除权的成员不计入有效数，有效数 < 篮子 95% 时留空。`
-          + `清单：${pilot.pcfSource}。行情：${pilot.priceSource}；${pilot.adjustment}；停牌：${pilot.suspension}。`
-          + `试点只覆盖 ${pilot.pcfFrom} ~ ${pilot.pcfTo} 共 ${pilot.pcfDays} 个清单日（个股行情自 ${series.calendarFrom ?? '—'} 起），之前不是缺数而是未计算；B55 有值 ${s.value} 日、覆盖不足 ${s.coverage} 日、清单缺失 ${s.pcf} 日${s.lm_late || s.lm_missing ? `、Last-Modified 门槛留空 ${s.lm_late + s.lm_missing} 日` : ''}；快照截至 ${series.through}。`
-          + `按 159593 的口径再计算，未经过原研究的冻结哈希与独立复核流程；只作观察，不参与回测与买卖信号。${inRange ? '' : '所选区间没有 B55 记录。'}`;
+        : `B55 试点（${pilot.availability === 'observation' ? '观察版：清单无可核验发布时间' : '篮子门槛严格版：只指 PCF 09:00 可得性门槛，不代表行情另有逐笔核实'}）：`
+          + `数据 ${pilot.pcfFrom} ~ ${pilot.pcfTo} 共 ${pilot.pcfDays} 个清单日，有值 ${s.value} 日、覆盖不足 ${s.coverage} 日、清单缺失 ${s.pcf} 日${s.lm_late || s.lm_missing ? `、Last-Modified 门槛留空 ${s.lm_late + s.lm_missing} 日` : ''}；${pilot.pcfFrom} 之前未计算（不是缺数），点“B55 区间”只看这段。快照截至 ${series.through}。`
+          + `口径：t 日官方申赎清单股票成员中，后复权收盘严格高于此前 55 个 A 股交易日（不含当天）均值的占比；成员 = 当日清单全部股票（不含现金占位 159900，零股数与必须现金替代仍算），每天只用当天的篮子，不回填；t 与此前 55 日任一缺数据（含停牌）或窗口内有未核实除权的成员不计入有效数，有效数 < 篮子 95% 时留空。`
+          + `清单：${pilot.pcfSource}。行情：${pilot.priceSource}（个股行情自 ${series.calendarFrom ?? '—'} 起）；${pilot.adjustment}；停牌：${pilot.suspension}。`
+          + `局限：${pilot.limits} 只作观察，不参与回测与买卖信号。${inRange ? '' : '所选区间没有 B55 记录。'}`;
     } else if (anyBreadth(input.code)) {
       const series = b20?.series;
       const inRange = series && candles.some(bar => bar.date >= from && (!rangeTo || bar.date <= rangeTo) && shownWindows.some(n => series.periods.get(n)?.points.has(bar.date)));
@@ -607,7 +608,9 @@ const etfReviewUrl = href('lab/etf-review');
       rangeKey = key;
       rangeTo = undefined;
       const latest = chartCandles?.candles.at(-1)?.date;
-      rangeFrom = key === 'all' ? ALL_FROM : latest ? monthsBefore(latest, Number(key)) : undefined;
+      // B55 区间：试点快照第一个清单日起到最新，K 线与 B55 共用日期轴；不改默认区间
+      const b55From = b20State?.code === chartInput.code ? b20State.series?.pilot?.pcfFrom : undefined;
+      rangeFrom = key === 'all' ? ALL_FROM : key === 'b55' ? b55From : latest ? monthsBefore(latest, Number(key)) : undefined;
       void drawEquity();
     });
     const onDateChange = () => {

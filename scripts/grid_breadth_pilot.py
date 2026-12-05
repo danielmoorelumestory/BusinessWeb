@@ -2,27 +2,31 @@
 
 口径与 159593 的 B20 / B55 / B120（scripts/grid_b20.py）相同，只换了取数方式以免逐股刷上千次请求：
 - t 日篮子 = 当日官方申赎清单的全部股票（不含现金占位 159900，零股数与必须现金替代仍算），每天只用当天的篮子，不回填。
-  · 159845：深交所 ETF15984520YYMMDD.txt，核验日期 / 基金代码 / 目标指数 000852 / 申明只数，保留 Last-Modified 门槛（严格版）。
+  · 159845：深交所 ETF15984520YYMMDD.txt，核验日期 / 基金代码 / 目标指数 000852 / 申明只数，保留 Last-Modified 门槛
+    （“严格”只指篮子可得性门槛，不代表行情另有逐笔核实）。
   · 588000：华夏基金官网的公开历史下载（tradeList → etfDownload，得到基金公司的 ETFDefinition XML），核验
     FundInstrumentID / UnderlyingIndex 000688 / TradingDay / RecordNumber。2026-12-04 一份已与上交所官方当日文件
     （query.sse.com.cn downloadETF2Bulletin）逐项比对一致；上交所只给当日文件，历史日期只能用基金公司下载。
     两处都没有可核验的 Last-Modified，所以 588000 是“观察版”：不套 09:00 门槛，页面写明。网页表格是“辅助参考材料”，不用。
 - 个股日线：东财数据中心按交易日的全市场报表（RPT_VALUEANALYSIS_DET，一个交易日一次请求），取收盘价与全精度涨跌幅；
   交易所前收（除权参考价）= 收盘 ÷ (1 + 涨跌幅)。三个来源共用同一份按日缓存，多只 ETF 共享、去重。
-- 后复权：比例链 adj_t = adj_前一交易日 × 收盘_t ÷ 前收_t（交易所自己的除权参考价）。每个交易日都核对：
+- 后复权：比例链 adj_t = adj_前一交易日 × 收盘_t ÷ 基准_t。基准 = 无事件时前一交易日收盘；有事件且与交易所前收一致时用名义事件推算的
+  参考价（与 159593 的事件链相同）；差异化分配用交易所前收（交易所前收 = 收盘 ÷ (1 + 涨跌幅)）。每个交易日都核对：
   · 东财分红送配（RPT_SHAREBONUS_DET，按除权日区间批量查，“实施分配”）在 (前一交易日, t] 有事件 → 事件推出的参考价须与交易所前收一致；
   · 没有事件 → 交易所前收须等于前一交易日收盘。
-  例外：只派现、交易所隐含派现（前一交易日收盘 − 前收）落在名义每股派现的 90%~100%（各 ±0.01）之间 → 差异化分红
-  （回购专户股份不参与分配，交易所按虚拟派现算参考价），记 diff_div 照常计入；复权因子本来就用交易所前收。
+  例外：差异化分配（回购专户股份不参与分配，交易所按虚拟派现 / 虚拟转增算参考价）：存在 k ∈ [0.9, 1]
+  （回购专户上限为总股本 10%）使 (前一交易日收盘 − k × 每股派现) ÷ (1 + k × 每股送转) 与交易所前收相差 ≤ 0.011
+  → 记 diff_div 照常计入，该日因子用交易所前收。
   其余不一致的日子记为未核实（配股、遗漏事件等），窗口跨越它的周期该成员未知。
-- 停牌：按日报表会把停牌日填成前一日收盘、涨跌幅 0，报表里没有成交量，无法与真实平盘区分。规则（缺失门槛）：
-  连续两天及以上“收盘不变且涨跌幅 0”的日子记为疑似停牌，只对这些成员（几十只）逐只取腾讯不复权日线核实：
-  腾讯在停牌日不出行，有行且成交量 > 0、收盘与东财一致 → 真实平盘，照常计入；否则（含腾讯取不到）记缺失，不填充。
-  孤立的一天按真实平盘计。
-  已知局限：只停一天的停牌会被当作平盘。东财停复牌列表（RPT_CUSTOM_SUSPEND_DATA_INTERFACE）按日期查询的结果与
-  当日涨跌对不上（含开始日期晚于查询日的记录），不作依据。
+- 停牌：按日报表会把停牌日填成前一日收盘、涨跌幅 0，报表里没有成交量，无法与真实平盘区分。规则：
+  · 东财停复牌列表（RPT_CUSTOM_SUSPEND_DATA_INTERFACE，filter 必须带 DATETIME）对日历内每个交易日各查一次、取并集
+    （单次查询返回当日在停与近期将停的记录，含“停牌一天”），按起止时间展开成整日停牌日（盘中停牌不算）；这些日子一律记缺失。
+  · 连续两天及以上“收盘不变且涨跌幅 0”但列表没列的日子，再取腾讯不复权日线复核（腾讯停牌日不出行）：有成交 → 平盘；
+    无行 → 记缺失并计入冲突；腾讯取不到 → 按列表判平盘（run_unchecked，溯源里列出）。孤立一天平盘且列表没列 → 平盘。
+  · 2026-12-05 验证（08-13~12-04）：腾讯确认停牌的 73 个成员×日列表全部收录、0 漏；9089 个腾讯有成交的日子列表 0 误报；
+    列表整日停牌且行情有行的 571 个成员×日全部是平盘；孤立平盘新浪抽查 179 个全部有成交。残余风险：列表漏登的单日停牌会按平盘计。
 - B55：成员 adj_t 严格高于此前 55 个交易日（不含 t）均值；t 与这 55 日任一缺失或跨未核实事件 → 未知；有效 / 篮子 < 95% 留空。
-- 只取最近 PCF_DAYS 个交易日的清单（之前已收录的日期保留），个股日线只取这些日子及此前 55 日；不回填上市以来。
+- 清单自 PCF_FROM 起（之前已收录的日期保留），个股日线只取这些日子及此前 55 日；不回填上市以来。
 
 写盘保护沿用 grid_b20.commit_outputs：任何来源 403/429 或拉取 / 解析 / 核验失败 → 两份产物都不动（退出码 2）；
 过去有数的日期被重算成缺失 → 不动（退出码 3）；无变化不写。
@@ -44,7 +48,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import grid_b20 as G  # noqa: E402
 
 WINDOW = 55
-PCF_DAYS = 20
+PCF_FROM = "2026-06-01"   # 试点清单起点（约 6 个月）；个股日线自其前 56 个交易日起
+CAL_FROM = "2026-01-15"   # 日历查询起点，须早于 PCF_FROM 之前第 56 个交易日
+SUSP_REFRESH = 3          # 最近几个交易日的停复牌列表每次在线运行都重取（补登）
 PILOTS = {
     "159845": {"name": "中证1000ETF华夏", "index": "000852", "pcf": "szse"},
     "588000": {"name": "科创50ETF华夏", "index": "000688", "pcf": "amc"},
@@ -131,35 +137,70 @@ def tx_traded(rows: list) -> dict:
     return {r[0]: float(r[2]) for r in rows if len(r) > 5 and float(r[5]) > 0}
 
 
-def build_series(code: str, dates: list, daily: dict, events: dict, traded: dict | None = None) -> dict | None:
-    """比例后复权链 + 逐日核对。返回 {adj, bad_ev, suspected, flat_ok, missing} 或 None（这些日子都没有该股数据）。
-    traded = tx_traded(腾讯日线)；疑似停牌日在其中且收盘一致 → 真实平盘（flat_ok），否则仍记缺失。"""
+def listed_days(records: list, cal: list) -> dict:
+    """停复牌列表记录 → {代码: 整日停牌的交易日集合}。盘中停牌不算；开始日 09:30 后起停、结束日 15:00 前复牌的那天不算整日；
+    没有结束时间视为至今。"""
+    out: dict = {}
+    for r in records:
+        if r.get("SUSPEND_EXPIRE") == "盘中停牌": continue
+        st, en = r.get("SUSPEND_START_TIME") or "", r.get("SUSPEND_END_TIME") or ""
+        if not st: continue
+        sd, ed = st[:10], (en[:10] if en else "9999-12-31")
+        for d in cal:
+            if d < sd or d > ed: continue
+            if d == sd and st[11:16] > "09:30": continue
+            if en and d == ed and en[11:16] < "15:00": continue
+            out.setdefault(r["SECURITY_CODE"], set()).add(d)
+    return out
+
+
+def diff_ref_ok(pc: float, ref: float, evs: list, k_min: float = 0.9) -> bool:
+    """差异化分配：参考价随 k 单调，k ∈ [k_min, 1] 两端的参考价夹住交易所前收（±EV_TOL）即认可。"""
+    if not any(c > 0 or b > 0 for c, b in evs): return False
+    def at(k):
+        x = pc
+        for cash, bonus in evs: x = (x - k * cash) / (1 + k * bonus)
+        return x
+    lo, hi = sorted((at(k_min), at(1.0)))
+    return lo - EV_TOL <= ref <= hi + EV_TOL
+
+
+def build_series(code: str, dates: list, daily: dict, events: dict, listed: set | frozenset = frozenset(), traded: dict | None = None) -> dict | None:
+    """比例后复权链 + 逐日核对。返回 {adj, bad_ev, listed, suspected, flat_ok, run_unchecked, diff_div, missing}，或 None（这些日子都没有该股数据）。
+    listed = 停复牌列表中该股整日停牌的日子：一律记缺失。连续两天及以上平盘且列表没列：traded（tx_traded(腾讯日线)）有成交且收盘一致
+    → 平盘（flat_ok）；腾讯无该日 → 缺失（suspected，与列表冲突）；traded 为 None → 按列表判平盘（run_unchecked）。"""
     seen = [(d, daily[d][code]) for d in dates if code in daily[d]]
     if not seen: return None
     ev = events.get(code, {})
     row = dict(seen)
-    flat_ok = sorted(d for d in suspected_days(seen) if traded and d in traded and abs(traded[d] - row[d][0]) < 1e-9)
-    suspected = suspected_days(seen) - set(flat_ok)
+    flat_ok: list = []; suspected: list = []; unchecked: list = []
+    for d in sorted(suspected_days(seen) - set(listed)):
+        if traded is None: unchecked.append(d)
+        elif d in traded and abs(traded[d] - row[d][0]) < 1e-9: flat_ok.append(d)
+        else: suspected.append(d)
+    skip = set(listed) | set(suspected)
     adj: dict = {}; bad: list = []; diff_div: list = []; a = None; pc = pd = None
     for d, (close, chg) in seen:
-        if d in suspected or close is None or chg is None: continue
+        if d in skip or close is None or chg is None: continue
         ref = close / (1 + chg / 100)
         if pc is None: a = close
         else:
             evs = sorted(e for e in ev if pd < e <= d)
+            # 因子分母（前一日收盘在今天的等价价）：与 159593 的事件链一致——无事件用前一日收盘，事件与交易所前收一致时用名义事件推算值；
+            # 只有差异化分配（虚拟派现 / 转增无法精确得知）和未核实时用交易所前收
             if evs:
                 expect = pc
                 for e in evs: cash, bonus = ev[e]; expect = (expect - cash) / (1 + bonus)
-                ok = abs(expect - ref) <= EV_TOL
-                cash = sum(ev[e][0] for e in evs)
-                if not ok and cash > 0 and all(ev[e][1] == 0 for e in evs) and 0.9 * cash - EV_TOL <= pc - ref <= cash + EV_TOL:
-                    ok = True; diff_div.append(d)
-            else: ok = abs(ref - pc) <= REF_TOL
-            if not ok: bad.append(d)
-            a = a * close / ref
+                ok = abs(expect - ref) <= EV_TOL; base = expect
+                if not ok and diff_ref_ok(pc, ref, [ev[e] for e in evs]):
+                    ok = True; diff_div.append(d); base = ref
+            else: ok = abs(ref - pc) <= REF_TOL; base = pc
+            if not ok: bad.append(d); base = ref
+            a = a * close / base
         adj[d] = a; pc, pd = close, d
     missing = [d for d in dates if d >= seen[0][0] and d not in adj]
-    return {"adj": adj, "bad_ev": bad, "suspected": sorted(suspected), "flat_ok": flat_ok, "diff_div": diff_div, "missing": missing}
+    return {"adj": adj, "bad_ev": bad, "listed": sorted(d for d in listed if d in row), "suspected": suspected, "flat_ok": flat_ok,
+            "run_unchecked": unchecked, "diff_div": diff_div, "missing": missing}
 
 
 # ---------------------------------------------------------------- 主流程
@@ -188,17 +229,24 @@ def update(code: str, offline: bool, log=print, allow_regress: bool = False, now
         return x
 
     # 1) 日历（几只大盘股交易日并集）
-    start = (now.date() - dt.timedelta(days=200)).isoformat()
+    start = CAL_FROM
     try:
         cal_x = cached("calendar.json", lambda: (lambda r: {"dates": sorted({z["TRADE_DATE"][:10] for z in r[0]}), "meta": r[1]})(
             em_all(em, 2000, reportName="RPT_VALUEANALYSIS_DET", columns="SECURITY_CODE,TRADE_DATE", sortColumns="TRADE_DATE", sortTypes=1,
                    filter=f'(SECURITY_CODE in ({",".join(chr(34) + c + chr(34) for c in CAL_CODES)}))(TRADE_DATE>=\'{start}\')')))
     except G.UpdateFailed as e:
         fail(str(e)); return {"written": False, "status": "failed", "failures": failures, "regressions": [], "changes": []}
-    cal_all = [d for d in cal_x["dates"] if d >= start] if not offline else cal_x["dates"]
+    cal_all = [d for d in cal_x["dates"] if d >= start]
     through = G.settle_through(cal_all, cal_all, now)
     cal_all = [d for d in cal_all if d <= through]
-    pcf_dates = sorted(set(cal_all[-PCF_DAYS:]) | {d for d in pcf_man if d <= through})
+    pcf_dates = sorted({d for d in cal_all if d >= PCF_FROM} | {d for d in pcf_man if d <= through})
+    prev_through = prov.get("through")
+    ahead = [d for d in pcf_dates if not prev_through or d > prev_through]
+    backfill = [d for d in pcf_dates if prev_through and d <= prev_through and d not in pcf_man]
+    log(("离线 build：只用本地缓存重算，不取任何新数据；" if offline else "在线 update：") +
+        f"日历最新交易日 {through}，上次快照截至 {prev_through or '—'}；"
+        + (f"前进 {len(ahead)} 个交易日" if ahead else "没有新交易日，截止日不会前进")
+        + (f"；回补更早的清单日 {len(backfill)} 个" if backfill else ""))
     first = pcf_dates[0]
     if cal_all.index(first) < WINDOW + 1: fail(f"日历不足：{first} 之前只有 {cal_all.index(first)} 个交易日")
     cal = cal_all[max(0, cal_all.index(first) - WINDOW - 1):]
@@ -281,11 +329,28 @@ def update(code: str, offline: bool, log=print, allow_regress: bool = False, now
             ev = events_by_code(ex["rows"]); ev_meta = {"pages": ex["meta"], "records": len(ex["rows"])}
         except G.UpdateFailed as e: fail(str(e))
 
+    # 停复牌列表：每个交易日一次查询，取并集（已有日期用缓存，最近 SUSP_REFRESH 个交易日在线时重取）
+    susp_records: dict = {}; susp_meta: dict = {}; sdir = shared / "suspend"; sdir.mkdir(exist_ok=True)
+    for d in cal:
+        if failures: break
+        p = sdir / f"{d}.json"; x = G.read_json(p)
+        if not offline and (x is None or d in cal[-SUSP_REFRESH:]):
+            try:
+                rows_s, metas = em_all(em, 500, reportName="RPT_CUSTOM_SUSPEND_DATA_INTERFACE", columns="ALL", sortColumns="SUSPEND_START_DATE",
+                                       sortTypes=1, filter=f'(MARKET="全部")(DATETIME=\'{d}\')')
+            except (G.Blocked, OSError, json.JSONDecodeError) as e: fail(f"东财停复牌列表 {d}：{e}"); break
+            x = {"date": d, "rows": rows_s, "meta": metas}; p.write_text(json.dumps(x, ensure_ascii=False), "utf-8")
+        if x is None: fail(f"东财停复牌列表 {d}：缺少本地缓存"); break
+        for r in x["rows"]: susp_records[(r["SECURITY_CODE"], r.get("SUSPEND_START_TIME"), r.get("SUSPEND_END_TIME"), r.get("SUSPEND_EXPIRE"))] = r
+        susp_meta[d] = {"records": len(x["rows"]), "sha256": [m["sha256"] for m in x["meta"]]}
+    listed = listed_days(list(susp_records.values()), cal) if not failures else {}
+
     # 4) 成员序列与逐日 B55
     union = sorted({c for v in baskets.values() for c in v})
-    # 疑似停牌成员逐只用腾讯不复权日线核实（缓存覆盖到最后一个疑似日就复用）；取不到不算失败，那些日子照旧记缺失
+    # 列表没列的连续平盘逐只用腾讯不复权日线复核（缓存覆盖到最后一个疑似日就复用）；取不到不算失败，按列表判平盘并在溯源列出
     traded: dict = {}; tx_meta: dict = {}; tx_src = G.Source("腾讯日线", 1.0); tx_dir = shared / "tx"; tx_dir.mkdir(exist_ok=True)
-    need_tx = {} if failures else {c: max(sd) for c in union if (sd := suspected_days([(d, daily[d][c]) for d in cal if c in daily[d]]))}
+    need_tx = {} if failures else {c: max(sd) for c in union
+                                   if (sd := suspected_days([(d, daily[d][c]) for d in cal if c in daily[d]]) - listed.get(c, set()))}
     for c, last_sd in sorted(need_tx.items()):
         p = tx_dir / f"{c}.json"; x = G.read_json(p)
         if (x is None or x["from"] > cal[0] or x["to"] < last_sd) and not offline:
@@ -293,16 +358,27 @@ def update(code: str, offline: bool, log=print, allow_regress: bool = False, now
                 rows_tx, m = G.fetch_tx(tx_src, G.prefix(c) + c, cal[0], through, "", "day")
                 x = {"from": cal[0], "to": through, "rows": rows_tx, "meta": m}; p.write_text(json.dumps(x, ensure_ascii=False), "utf-8")
             except G.Blocked as e: log(f"腾讯日线被拒，停止核实：{e}"); break
-            except (OSError, json.JSONDecodeError) as e: log(f"腾讯日线 {c} 取不到（这些疑似日仍记缺失）：{e}"); continue
+            except (OSError, json.JSONDecodeError) as e: log(f"腾讯日线 {c} 取不到（这些日子按停复牌列表判平盘）：{e}"); continue
         if x is not None and x["from"] <= cal[0] and x["to"] >= last_sd:
             traded[c] = tx_traded(x["rows"]); tx_meta[c] = x["meta"]
-    log(f"疑似停牌成员 {len(need_tx)}，腾讯核实 {len(traded)}")
-    stocks = {c: build_series(c, cal, daily, ev, traded.get(c)) for c in union} if not failures else {}
+    log(f"停复牌列表记录 {len(susp_records)} 条；列表没列的连续平盘成员 {len(need_tx)}，腾讯复核 {len(traded)}")
+    stocks = {c: build_series(c, cal, daily, ev, listed.get(c, set()), traded.get(c)) for c in union} if not failures else {}
+    # 列表与行情的一致性：列表整日停牌但行情不是平盘（列表可能误登，该日仍记缺失）
+    def is_flat(c, d):
+        i = cal.index(d); return i == 0 or c in daily[d] and i > 0 and c in daily[cal[i - 1]] and daily[d][c][1] == 0 and daily[d][c][0] == daily[cal[i - 1]][c][0]
+    list_conflict = sorted((c, d) for c in union for d in listed.get(c, set()) if c in daily.get(d, {}) and not is_flat(c, d)) if not failures else []
+    audit = {"listed_member_days": sum(len(s["listed"]) for s in stocks.values() if s),
+             "run_flat_tencent_ok": sum(len(s["flat_ok"]) for s in stocks.values() if s),
+             "run_tencent_suspended_not_listed": sum(len(s["suspected"]) for s in stocks.values() if s),
+             "run_unchecked": sum(len(s["run_unchecked"]) for s in stocks.values() if s),
+             "listed_but_not_flat": [list(x) for x in list_conflict]}
+    log(f"停牌核对：列表整日停牌 {audit['listed_member_days']} 成员×日；连续平盘腾讯确认有成交 {audit['run_flat_tencent_ok']}，"
+        f"腾讯无行而列表未列 {audit['run_tencent_suspended_not_listed']}，未复核 {audit['run_unchecked']}；列表停牌但行情非平盘 {len(list_conflict)}")
     rows, counts = G.compute_rows(pcf_dates, baskets, issues, {d: (r or {}).get("last_modified_bj") for d, r in pcf_man.items()},
                                   stocks, cal, WINDOW, gate=cfg["pcf"] == "szse")
     last = next((r for r in reversed(rows) if r[1] is not None), None)
     strict = cfg["pcf"] == "szse"
-    pcf_note = (f"深交所官方 PCF（ETF{code}YYYYMMDD.txt），保留 Last-Modified 晚于当日 09:00:00 留空的严格门槛" if strict else
+    pcf_note = (f"深交所官方 PCF（ETF{code}YYYYMMDD.txt），保留 Last-Modified 晚于当日 09:00:00 留空的篮子可得性门槛（“严格”只指这一项，不代表行情另有逐笔核实）" if strict else
                 "华夏基金官网公开历史下载的 ETFDefinition XML（2026-12-04 一份与上交所官方当日文件逐项一致）；"
                 "两处都没有可核验的 Last-Modified，本页为观察版：不套 09:00 门槛，不能证明历史上开盘前可得")
     page = {
@@ -317,23 +393,28 @@ def update(code: str, offline: bool, log=print, allow_regress: bool = False, now
         "pilot": {"availability": "strict" if strict else "observation", "pcfFrom": pcf_dates[0], "pcfTo": pcf_dates[-1], "pcfDays": len(pcf_dates),
                   "pcfSource": pcf_note,
                   "priceSource": "东财数据中心全市场按日报表（收盘价、全精度涨跌幅 → 交易所前收），每个交易日一次请求",
-                  "adjustment": "比例后复权（因子 = 收盘 ÷ 交易所前收）；交易所前收与东财“实施分配”事件逐日核对，差异化分红（隐含派现为名义的 90%~100%）照计，其余不一致记未核实",
-                  "suspension": "连续两天及以上收盘不变且涨跌幅 0 的成员逐只用腾讯不复权日线核实：有成交 → 平盘照计；无行 / 取不到 → 记缺失，不填充；孤立一天按平盘计（只停一天的停牌会漏判）"},
+                  "adjustment": "比例后复权（无事件按前一日收盘、事件按东财“实施分配”名义金额，与 159593 相同）；每天核对交易所前收，差异化分配（回购专户不参与，参与比例 90%~100%）按交易所前收照计，其余不一致记未核实",
+                  "suspension": "东财停复牌列表逐日查询取并集，整日停牌日记缺失、不填充；列表没列的连续平盘再用腾讯不复权日线复核",
+                  "limits": "行情没有成交量字段：列表漏登的单日停牌会按平盘计。停牌核验（2026-12-05）：08-13~12-04 腾讯确认的 73 个停牌成员×日列表 0 漏、"
+                            "9089 个有成交成员×日 0 误报；03-09~12-04 列表没列的连续平盘经腾讯复核 284 个成员×日全部有成交；孤立平盘新浪抽查 179 个全部有成交。"
+                            "复权依赖交易所前收与东财分红表，未经过原研究冻结与独立复核。"},
         "method": f"B55 = 当日官方申赎清单股票成员中，后复权收盘严格高于此前 55 个 A 股交易日（不含当天）均值的成员数 ÷ 有效成员数；"
-                  f"t 与此前 55 日全部有已核实收盘、窗口内不跨未核实除权才有效；覆盖率 < 95% 留空；每天只用当天的篮子；试点只覆盖最近 {len(pcf_dates)} 个清单日。",
+                  f"t 与此前 55 日全部有已核实收盘、窗口内不跨未核实除权才有效；覆盖率 < 95% 留空；每天只用当天的篮子；试点只覆盖 {pcf_dates[0]} 起 {len(pcf_dates)} 个清单日。",
     }
-    issues_by_stock = {c: {k: v for k, v in s.items() if k in ("bad_ev", "suspected", "flat_ok", "diff_div") and v} for c, s in stocks.items() if s and (s["bad_ev"] or s["suspected"] or s["flat_ok"] or s["diff_div"])}
+    issues_by_stock = {c: {k: v for k, v in s.items() if k in ("bad_ev", "listed", "suspected", "flat_ok", "run_unchecked", "diff_div") and v} for c, s in stocks.items()
+                       if s and any(s[k] for k in ("bad_ev", "listed", "suspected", "flat_ok", "run_unchecked", "diff_div"))}
     prov_out = {
         "code": code, "name": cfg["name"], "index": cfg["index"], "through": through, "generatedAt": page["generatedAt"],
-        "script": "scripts/grid_breadth_pilot.py", "windows": [WINDOW], "pcf_days": PCF_DAYS, "availability": page["pilot"]["availability"],
+        "script": "scripts/grid_breadth_pilot.py", "windows": [WINDOW], "pcf_from": PCF_FROM, "availability": page["pilot"]["availability"],
         "calendar": {"codes": CAL_CODES, "from": cal[0], "to": cal[-1], "meta": cal_x.get("meta")},
-        "daily": daily_meta, "events": ev_meta, "tencent_check": tx_meta,
+        "daily": daily_meta, "events": ev_meta, "suspensions": {"per_date": susp_meta, "records": len(susp_records)},
+        "suspension_audit": audit, "tencent_check": tx_meta,
         "baskets": versions, "names": dict(sorted(names.items())), "pcf": dict(sorted(pcf_man.items())),
         "stock_issues": issues_by_stock, "no_data": sorted(c for c, s in stocks.items() if s is None),
     }
     res = G.commit_outputs(page_path, prov_path, page, prov_out, failures, allow_regress, log)
     log(f"B{WINDOW}：{counts}；末个有效日 {last}；结果 {res['status']}；失败 {len(failures)}；成员 {len(union)}，"
-        f"未核实事件成员 {sum(1 for s in issues_by_stock.values() if s.get('bad_ev'))}，疑似停牌成员 {sum(1 for s in issues_by_stock.values() if s.get('suspected'))}")
+        f"未核实事件成员 {sum(1 for s in issues_by_stock.values() if s.get('bad_ev'))}，列表停牌成员 {sum(1 for s in issues_by_stock.values() if s.get('listed'))}")
     return {**res, "page": page, "stocks": stocks, "baskets": baskets, "cal": cal, "daily": daily}
 
 

@@ -1530,7 +1530,7 @@ export function renderEquityChart(svg: SVGSVGElement, series: EquityPoint[], nex
       legendX -= sample + spacing;
     }
     const spans = bWindows.join("/");
-    const tag = b20!.pilot ? (b20!.pilot.availability === 'observation' ? ' · 试点观察版' : ' · 试点') : '';
+    const tag = b20!.pilot ? `${b20!.pilot.availability === 'observation' ? ' · 试点观察版' : ' · 试点'} · 自 ${b20!.pilot.pcfFrom}` : '';
     b20Svg = title(b20Top, compact ? `篮子宽度${b20!.pilot ? ' B55' : ''}` : `申赎篮子宽度（收盘，前 ${spans} 日）· 0–100% · 截至 ${b20!.through}${tag}`, '#0f766e', 'b20')
       + `<g class="b-legend">${legend}</g>` + frame(b20Top, panelHeight) + grid + lines;
   }
