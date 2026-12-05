@@ -21,7 +21,7 @@ const etfReviewUrl = href('lab/etf-review');
     <div class="chart-head"><div><h2>资金与收盘价变化曲线</h2><p>当前标的的历史回测数据；上图价格、下图资金，共用同一条时间轴；日K 上可叠加 10 / 20 日均线；勾选 MACD / 波段顶底会在价格图下方加副图（只用于观察，不参与回测）</p></div><div class="legend axis-legend"><div class="legend-row"><b class="axis-tag tag-price">上图 · 价格</b><span class="kline-swatch up"></span>涨 <span class="kline-swatch down"></span>跌 <span class="zone-swatch support"></span>支撑区间 <span class="zone-swatch resistance"></span>压力区间（★ 越多越强） <span class="line fib-sw-retr"></span>斐波那契回撤 <span class="line fib-sw-ext"></span>延长线 <span class="line buy-level"></span>预计买入 <span class="line sell-level"></span>预计卖出</div><div class="legend-row"><b class="axis-tag tag-money">下图 · 资金</b><span class="line position"></span>持仓市值 <span class="line capital"></span>占用本金 <span class="line profit"></span>总盈亏</div></div></div>
     <div class="range-bar" id="range-bar" aria-label="曲线时间区间">
       <div class="range-presets" role="group" aria-label="快捷区间">
-        <button type="button" data-range="3">近三个月</button><button type="button" data-range="6">近半年</button><button type="button" data-range="12">近 1 年</button><button type="button" data-range="36">近 3 年</button><button type="button" data-range="60">近 5 年</button><button type="button" data-range="all" class="active">全部</button><button type="button" data-range="b55" id="range-b55" hidden title="把 K 线与 B55 副图切到 B55 试点有数据的日期（共用日期轴）">B55 区间</button>
+        <button type="button" data-range="3">近三个月</button><button type="button" data-range="6">近半年</button><button type="button" data-range="12">近 1 年</button><button type="button" data-range="36">近 3 年</button><button type="button" data-range="60">近 5 年</button><button type="button" data-range="all" class="active">全部</button>
       </div>
       <label>起 <input id="range-from" type="date"></label><label>止 <input id="range-to" type="date"></label>
       <span id="range-note" class="range-note" hidden></span>
@@ -35,8 +35,6 @@ const etfReviewUrl = href('lab/etf-review');
       <label><input id="view-ma20" type="checkbox" checked> 20 日线</label>
       <label><input id="view-volume" type="checkbox" checked> 成交量</label>
       <label><input id="view-turnover-trend" type="checkbox" checked> 成交额加权趋势</label>
-      <span id="view-b-group" class="view-group" hidden title="当日官方申赎清单股票成员中，后复权收盘严格高于此前 20 / 55 / 120 个交易日均值的占比（收盘观察）；同一副图比较，可分别开关；只对已核验的标的显示，试点标的只有 B55">申赎篮子宽度
-        <label data-b-main><input id="view-b20" type="checkbox" checked> B20</label><label data-b-main><input id="view-b55" type="checkbox"> B55</label><label data-b-main><input id="view-b120" type="checkbox"> B120</label><label data-b-pilot hidden><input id="view-b55-pilot" type="checkbox" checked> B55</label></span>
       <label><input id="view-macd" type="checkbox"> MACD</label>
       <label><input id="view-band" type="checkbox"> 波段顶底</label>
       <label hidden title="创业板 ETF（159915）÷ 红利 ETF（510880）前复权收盘比值，与其 20 日均线比较：上方偏进攻，下方偏防守（金叉不买）；2011 年起"><input id="view-r2" type="checkbox"> 创业板择时</label>
@@ -48,7 +46,6 @@ const etfReviewUrl = href('lab/etf-review');
     </div>
     <div class="chart-stage"><div id="price-estimate" class="price-estimate" hidden></div><div class="chart-scroll"><svg id="equity-chart" viewBox="0 0 920 300" role="img" aria-label="当前标的的资金与收盘价变化曲线"><text x="460" y="150" text-anchor="middle" fill="#94a3b8" font-size="13">读取已保存回测数据后显示曲线</text></svg></div></div>
     <p id="turnover-trend-note" class="turnover-note" role="status" hidden></p>
-    <p id="b20-note" class="turnover-note" role="status" hidden></p>
     <section class="levels-panel" id="levels-panel" aria-label="支撑与压力区间">
       <div class="levels-head"><h3>支撑 / 压力区间</h3><span>数量自己增减（每侧最多 10 个），可设强度（弱 / 中 / 强，越强色带越深、边线越粗），只用于在价格图上显示，不参与回测；全空的行保存时忽略；只有一个价位时，下沿和上沿填同一个价格</span></div>
       <div class="levels-grid">
@@ -152,7 +149,6 @@ const etfReviewUrl = href('lab/etf-review');
   import { bullLookup } from '../../../lib/kd10-signals';
   import { SYNC_ENDPOINT } from '../../../lib/endpoints';
   import { fetchDailyTurnover, turnoverTrend, type TurnoverTrendPoint } from '../../../lib/grid-turnover-trend';
-  import { B20_SNAPSHOTS, B_PILOT_WINDOWS, B_WINDOWS, fetchB20, type B20Series, type BWindow } from '../../../lib/grid-b20';
 
   blockCopy(); // 屏蔽页面内容复制
 
@@ -185,20 +181,7 @@ const etfReviewUrl = href('lab/etf-review');
   const INDICATOR_KEY = 'grid-detail-indicators';
   const readIndicators = (): ChartIndicators => { try { return JSON.parse(localStorage.getItem(INDICATOR_KEY) ?? '{}') ?? {}; } catch { return {}; } };
   // 10 / 20 日均线默认显示（没存过对应设置时）
-  let indicators: ChartIndicators = { ma10: true, ma20: true, volume: true, turnoverTrend: true, b20: true, ...readIndicators() };
-  // 申赎篮子宽度 B20 / B55 / B120：静态快照（scripts/grid_b20.py 收盘后生成），只对 B20_SNAPSHOTS 里已核验的代码显示开关与副图。
-  // 159593：B20 默认显示，B55 / B120 默认不勾（勾选后与 B20 同图比较）。
-  // 试点（B_PILOT_WINDOWS，目前 159845 / 588000）：只有 B55，独立开关 bPilot55 默认开，不动 159593 的三个开关与本地记忆。
-  const b20Note = document.querySelector('#b20-note') as HTMLElement;
-  const b20Label = document.querySelector('#view-b-group') as HTMLElement;
-  const shownBWindows = (code: string): BWindow[] => {
-    const pilot = B_PILOT_WINDOWS[code];
-    if (pilot) return indicators.bPilot55 !== false ? [...pilot] : [];
-    return B_WINDOWS.filter(n => indicators[`b${n}`]);
-  };
-  const anyBreadth = (code: string) => !!B20_SNAPSHOTS[code] && shownBWindows(code).length > 0;
-  type B20State = { code: string; status: 'loading' | 'ready' | 'failed'; series?: B20Series };
-  let b20State: B20State | undefined;
+  let indicators: ChartIndicators = { ma10: true, ma20: true, volume: true, turnoverTrend: true, ...readIndicators() };
   const turnoverNote = document.querySelector('#turnover-trend-note') as HTMLElement;
   type TurnoverHistory = { key: string; status: 'loading' | 'ready' | 'failed'; amounts?: Map<string, number>; candles?: Candle[]; points?: Map<string, TurnoverTrendPoint> };
   let turnoverHistory: TurnoverHistory | undefined;
@@ -392,21 +375,7 @@ const etfReviewUrl = href('lab/etf-review');
       return;
     }
     if (indicators.turnoverTrend && chartCandles?.candles.length) void loadTurnover(input.code, begin);
-    if (anyBreadth(input.code)) void loadB20(input.code);
     renderChart();
-  }
-  async function loadB20(code: string) {
-    if (b20State?.code === code && b20State.status !== 'failed') return;
-    const current: B20State = { code, status: 'loading' };
-    b20State = current;
-    try {
-      current.series = await fetchB20(code);
-      current.status = 'ready';
-    } catch (error) {
-      console.error('B20 快照读取失败', error);
-      current.status = 'failed';
-    }
-    if (b20State === current && chartInput?.code === code) renderChart();
   }
   async function loadTurnover(code: string, begin: string) {
     const today = marketToday();
@@ -454,44 +423,7 @@ const etfReviewUrl = href('lab/etf-review');
         : hasPoints ? '成交额加权采用本标的收盘日线。今日加权值 = 当日成交额 + 前日加权值 × 10/11。首值为当日成交额的 11 倍，缺失时断开，按同一规则重新起算。'
         : '所选区间没有可用的收盘成交额。';
     }
-    const b20Supported = !!B20_SNAPSHOTS[input.code], bPilot = !!B_PILOT_WINDOWS[input.code];
-    const b20 = b20Supported && b20State?.code === input.code ? b20State : undefined;
-    b20Label.hidden = !b20Supported;
-    b20Label.querySelectorAll<HTMLElement>('[data-b-main]').forEach(el => { el.hidden = bPilot; });
-    b20Label.querySelectorAll<HTMLElement>('[data-b-pilot]').forEach(el => { el.hidden = !bPilot; });
-    b20Note.hidden = !anyBreadth(input.code);
-    (document.querySelector('#range-b55') as HTMLButtonElement).hidden = !(bPilot && b20?.series?.pilot);
-    const shownWindows = b20Supported ? shownBWindows(input.code) : [];
-    if (anyBreadth(input.code) && bPilot) {
-      const series = b20?.series, pilot = series?.pilot;
-      const inRange = series && candles.some(bar => bar.date >= from && (!rangeTo || bar.date <= rangeTo) && shownWindows.some(n => series.periods.get(n)?.points.has(bar.date)));
-      const s = series?.periods.get(55)?.summary;
-      b20Note.textContent = b20?.status === 'failed' ? '暂时无法读取申赎篮子宽度快照，可重新勾选重试。'
-        : !series || !pilot || !s ? '正在读取申赎篮子宽度快照…'
-        : `B55 试点（${pilot.availability === 'observation' ? '观察版：清单无可核验发布时间' : '篮子门槛严格版：只指 PCF 09:00 可得性门槛，不代表行情另有逐笔核实'}）：`
-          + `数据 ${pilot.pcfFrom} ~ ${pilot.pcfTo} 共 ${pilot.pcfDays} 个清单日，有值 ${s.value} 日、覆盖不足 ${s.coverage} 日、清单缺失 ${s.pcf} 日${s.lm_late || s.lm_missing ? `、Last-Modified 门槛留空 ${s.lm_late + s.lm_missing} 日` : ''}；${pilot.pcfFrom} 之前未计算（不是缺数），点“B55 区间”只看这段。快照截至 ${series.through}。`
-          + `口径：t 日官方申赎清单股票成员中，后复权收盘严格高于此前 55 个 A 股交易日（不含当天）均值的占比；成员 = 当日清单全部股票（不含现金占位 159900，零股数与必须现金替代仍算），每天只用当天的篮子，不回填；t 与此前 55 日任一缺数据（含停牌）或窗口内有未核实除权的成员不计入有效数，有效数 < 篮子 95% 时留空。`
-          + `清单：${pilot.pcfSource}。行情：${pilot.priceSource}（个股行情自 ${series.calendarFrom ?? '—'} 起）；${pilot.adjustment}；停牌：${pilot.suspension}。`
-          + `局限：${pilot.limits} 只作观察，不参与回测与买卖信号。${inRange ? '' : '所选区间没有 B55 记录。'}`;
-    } else if (anyBreadth(input.code)) {
-      const series = b20?.series;
-      const inRange = series && candles.some(bar => bar.date >= from && (!rangeTo || bar.date <= rangeTo) && shownWindows.some(n => series.periods.get(n)?.points.has(bar.date)));
-      const lm = series?.periods.get(20)?.summary;
-      const periodText = series ? shownWindows.map(n => {
-        const p = series.periods.get(n);
-        if (!p) return `B${n} 快照尚无此周期`;
-        const s = p.summary;
-        return `B${n} 有值 ${s.value} 日（${s.firstValid ?? '—'} ~ ${s.lastValid ?? '—'}）、覆盖不足 ${s.coverage} 日、预热不足 ${s.warmup} 日${s.warmup ? `（${s.warmupFrom} ~ ${s.warmupTo}）` : ''}`;
-      }).join('；') : '';
-      b20Note.textContent = b20?.status === 'failed' ? '暂时无法读取申赎篮子宽度快照，可重新勾选重试。'
-        : !series || !lm ? '正在读取申赎篮子宽度快照…'
-        : `申赎篮子宽度（收盘观察）：B20 / B55 / B120 = t 日深交所 PCF 股票成员中，后复权（不复权 × 两源一致的分红送转事件链）收盘严格高于此前 20 / 55 / 120 个 A 股交易日（不含当天）均值的占比。`
-          + `成员 = 当日 PCF 的全部股票（不含现金占位 159900，零股数与必须现金替代仍算），历史每天用当天的篮子，不用今天的篮子回填；t 与此前 N 日任一缺数据、或窗口内有未核实除权的成员不计入有效数，有效数 < 篮子 95% 时留空（覆盖不足）；此前 N 日不在已取历史内的日子留空（预热不足）。`
-          + `沿用原研究严格版的可得性门槛：PCF 的 Last-Modified 晚于当日 09:00:00（比较到秒）的日子留空（本快照 ${lm.lm_late} 日，缺该字段 ${lm.lm_missing} 日）；Last-Modified 只是服务器元数据，不等于清单的实际发布时间。`
-          + `快照截至 ${series.through}，PCF 覆盖 ${series.summary.days} 个交易日${series.calendarFrom ? `，个股行情与交易日历自 ${series.calendarFrom} 起` : ''}；${periodText}。`
-          + `这是按原口径的再计算，未经过原研究的冻结哈希与独立复核流程；只作观察，不参与回测与买卖信号。${inRange ? '' : '所选区间没有所选周期的记录。'}`;
-    }
-    const plans = renderEquityChart(equitySvg, input.series, input.nextBuy, input.nextSell, input.trades, input.marker, input.gridStep, candles, { from, to: rangeTo }, shown(input).levels ? input.levels : undefined, shown(input).fib ? input.fib : undefined, shown(input).grid, { ...indicators, b20: shownWindows.includes(20), b55: shownWindows.includes(55), b120: shownWindows.includes(120) }, ratioPoints, history?.points, b20?.series);
+    const plans = renderEquityChart(equitySvg, input.series, input.nextBuy, input.nextSell, input.trades, input.marker, input.gridStep, candles, { from, to: rangeTo }, shown(input).levels ? input.levels : undefined, shown(input).fib ? input.fib : undefined, shown(input).grid, indicators, ratioPoints, history?.points);
     void plans; // 图上勾选的方案只用于画买卖点；卡片统计固定算三个方案
     renderPlanStats(allPlans(candles), candles);
   }
@@ -608,9 +540,7 @@ const etfReviewUrl = href('lab/etf-review');
       rangeKey = key;
       rangeTo = undefined;
       const latest = chartCandles?.candles.at(-1)?.date;
-      // B55 区间：试点快照第一个清单日起到最新，K 线与 B55 共用日期轴；不改默认区间
-      const b55From = b20State?.code === chartInput.code ? b20State.series?.pilot?.pcfFrom : undefined;
-      rangeFrom = key === 'all' ? ALL_FROM : key === 'b55' ? b55From : latest ? monthsBefore(latest, Number(key)) : undefined;
+      rangeFrom = key === 'all' ? ALL_FROM : latest ? monthsBefore(latest, Number(key)) : undefined;
       void drawEquity();
     });
     const onDateChange = () => {
@@ -967,11 +897,11 @@ const etfReviewUrl = href('lab/etf-review');
     viewFibBox.addEventListener('change', onView);
     viewGridBox.addEventListener('change', onView);
     const macdBox = document.querySelector('#view-macd') as HTMLInputElement, bandBox = document.querySelector('#view-band') as HTMLInputElement, ma10Box = document.querySelector('#view-ma10') as HTMLInputElement, ma20Box = document.querySelector('#view-ma20') as HTMLInputElement, tradesBox = document.querySelector('#view-macd-trades') as HTMLInputElement, volumeBox = document.querySelector('#view-volume') as HTMLInputElement, r2Box = document.querySelector('#view-r2') as HTMLInputElement, kd10Box = document.querySelector('#view-kd10-trades') as HTMLInputElement, h1Box = document.querySelector('#view-h1') as HTMLInputElement, h1TradesBox = document.querySelector('#view-h1-trades') as HTMLInputElement;
-    const turnoverBox = document.querySelector('#view-turnover-trend') as HTMLInputElement, b20Box = document.querySelector('#view-b20') as HTMLInputElement, b55Box = document.querySelector('#view-b55') as HTMLInputElement, b120Box = document.querySelector('#view-b120') as HTMLInputElement, b55PilotBox = document.querySelector('#view-b55-pilot') as HTMLInputElement;
+    const turnoverBox = document.querySelector('#view-turnover-trend') as HTMLInputElement;
     macdBox.checked = !!indicators.macd; bandBox.checked = !!indicators.band; ma10Box.checked = indicators.ma10 !== false; ma20Box.checked = indicators.ma20 !== false; tradesBox.checked = !!indicators.macdTrades; volumeBox.checked = indicators.volume !== false; r2Box.checked = !!indicators.r2; kd10Box.checked = !!indicators.kd10Trades; h1Box.checked = !!indicators.h1; h1TradesBox.checked = !!indicators.h1Trades;
-    turnoverBox.checked = indicators.turnoverTrend !== false; b20Box.checked = indicators.b20 !== false; b55Box.checked = !!indicators.b55; b120Box.checked = !!indicators.b120; b55PilotBox.checked = indicators.bPilot55 !== false;
+    turnoverBox.checked = indicators.turnoverTrend !== false;
     const onIndicator = () => {
-      indicators = { macd: macdBox.checked, band: bandBox.checked, ma10: ma10Box.checked, ma20: ma20Box.checked, macdTrades: tradesBox.checked, volume: volumeBox.checked, turnoverTrend: turnoverBox.checked, b20: b20Box.checked, b55: b55Box.checked, b120: b120Box.checked, bPilot55: b55PilotBox.checked, r2: r2Box.checked, kd10Trades: kd10Box.checked, h1: h1Box.checked, h1Trades: h1TradesBox.checked };
+      indicators = { macd: macdBox.checked, band: bandBox.checked, ma10: ma10Box.checked, ma20: ma20Box.checked, macdTrades: tradesBox.checked, volume: volumeBox.checked, turnoverTrend: turnoverBox.checked, r2: r2Box.checked, kd10Trades: kd10Box.checked, h1: h1Box.checked, h1Trades: h1TradesBox.checked };
       try { localStorage.setItem(INDICATOR_KEY, JSON.stringify(indicators)); } catch { /* 隐私模式等写不进去时只影响记忆 */ }
       void drawEquity();
     };
@@ -984,10 +914,6 @@ const etfReviewUrl = href('lab/etf-review');
       if (turnoverBox.checked && turnoverHistory?.status === 'failed') turnoverHistory = undefined;
       onIndicator();
     });
-    b20Box.addEventListener('change', onIndicator);
-    b55Box.addEventListener('change', onIndicator);
-    b120Box.addEventListener('change', onIndicator);
-    b55PilotBox.addEventListener('change', onIndicator);
     r2Box.addEventListener('change', onIndicator);
     h1Box.addEventListener('change', onIndicator);
     h1TradesBox.addEventListener('change', onIndicator);
@@ -1797,8 +1723,6 @@ const etfReviewUrl = href('lab/etf-review');
   @media (max-width: 1024px) { .levels-grid { grid-template-columns:1fr; } .level-row { flex-wrap:wrap; } .level-row input[type=number] { width:70px; } .level-row input.level-note { flex:1 1 100%; order:9; } }
   .view-bar { display:flex; flex-wrap:wrap; align-items:center; gap:6px 16px; margin:2px 0 6px; color:#475569; font-size:13px; }
   .view-bar label { display:flex; align-items:center; gap:5px; cursor:pointer; }
-  .view-bar .view-group[hidden] { display:none; }
-  .view-bar .view-group { display:inline-flex; flex-wrap:wrap; align-items:center; gap:4px 10px; }
   .macd-sw.hbuy { color:#0284c7; } .macd-sw.hsell { color:#c026d3; }
   .macd-sw { font-size:11px; line-height:1; } .macd-sw.buy { color:#2563eb; } .macd-sw.sell { color:#9333ea; } .macd-sw.kbuy { color:#0d9488; } .macd-sw.ksell { color:#ea580c; } .k-chip { display:inline-block; margin-left:3px; padding:0 3px; border-radius:3px; color:#fff; font-size:10px; font-weight:700; line-height:13px; } .k-chip.kbuy { background:#0d9488; } .k-chip.ksell { background:#ea580c; } .k-hold { color:#94a3b8; font-size:11px; }
   .fib-sets { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin-bottom:8px; font-size:12px; color:#475569; }
