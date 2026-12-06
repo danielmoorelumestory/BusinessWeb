@@ -38,6 +38,7 @@ export const PUBLIC_FILES = [
   'position.js',
   'chart-edge.js',
   'etf-view.js',
+  'timing.js',
   'detail.js',
   'home.js',
   'app.js',

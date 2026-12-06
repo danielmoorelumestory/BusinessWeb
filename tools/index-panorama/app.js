@@ -660,7 +660,7 @@
     try {
       root.PanoDetail.render(host, s, {
         range: state.range, metric: route.metric || 'position', anchor: state.anchor || undefined,
-        onOpenNotes: openNotes,
+        marketSeries: state.indices, onOpenNotes: openNotes,
         onChange: function (o) {
           if (!o) return;
           if (RANGES.indexOf(o.range) >= 0) state.range = o.range;
