@@ -11,6 +11,7 @@ const etfReviewUrl = href('lab/etf-review');
   <div class="back-row">
     <a class="back" id="back-link" href={savedUrl}>← 网格列表</a>
     <a class="back" href={etfReviewUrl}>ETF 复盘</a>
+    <span id="index-link" class="index-link" hidden></span>
   </div>
   <section class="plan-card" aria-label="回测分组、对应方案与波段交易统计">
     <div id="plan-tags" class="plan-tags" hidden></div>
@@ -1548,6 +1549,25 @@ const etfReviewUrl = href('lab/etf-review');
     drawCompare();
   }));
 
+  // 关联指数的位置全景（指数全景是站点里另一个独立页面，新窗口打开）。关联表约 70 KB，按需加载，不拖慢首屏。
+  async function showIndexLink(code: string) {
+    const { etfIndexLink, indexPositionUrl } = await import('../../../lib/etf-index-link');
+    const box = document.querySelector('#index-link') as HTMLElement;
+    const link = etfIndexLink(code);
+    if (!link) {
+      box.replaceChildren(Object.assign(document.createElement('span'), { className: 'index-link-note', textContent: '指数全景暂无本 ETF 的关联指数' }));
+    } else {
+      const anchor = Object.assign(document.createElement('a'), {
+        className: 'back', href: indexPositionUrl(link.index), target: '_blank', rel: 'noopener',
+        textContent: `${link.relation === 'tracks' ? '指数位置全景' : '相近指数位置全景'}：${link.name} ↗`,
+      });
+      box.replaceChildren(anchor);
+      if (link.relation === 'related') box.append(Object.assign(document.createElement('span'), { className: 'index-link-note', textContent: `本 ETF 跟踪 ${link.tracked}，指数全景未收录` }));
+    }
+    box.hidden = false;
+  }
+  if (record) void showIndexLink(record.row.code);
+
   if (!record) {
     document.querySelector('#title')!.textContent = '未找到保存记录';
     subtitle.textContent = '该记录可能已被删除，或来自另一台浏览器。';
@@ -1598,6 +1618,11 @@ const etfReviewUrl = href('lab/etf-review');
   .back-row { display:flex; flex-wrap:wrap; gap:12px 16px; margin-bottom:16px; }
   .back { display:inline-block; color:#0369a1; font-size:13px; text-decoration:none; }
   .back:hover { text-decoration:underline; }
+  /* 链接由脚本生成，不带 Astro 作用域属性，要用 :global 才套得上样式 */
+  .index-link { display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px; }
+  .index-link :global(.back) { color:#0369a1; font-size:13px; text-decoration:none; }
+  .index-link :global(.back:hover) { text-decoration:underline; }
+  .index-link :global(.index-link-note) { color:#94a3b8; font-size:12px; }
   .stats { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:minmax(96px,auto); gap:1px; overflow:hidden; margin-bottom:28px; border:1px solid #e2e8f0; border-radius:10px; background:#e2e8f0; }
   .history h2 { margin:0 0 4px; font-size:18px; }
   .history > p { margin:0 0 12px; color:#64748b; font-size:12px; }
