@@ -35,7 +35,7 @@ const etfReviewUrl = href('lab/etf-review');
       <label><input id="view-ma20" type="checkbox" checked> 20 日线</label>
       <label><input id="view-volume" type="checkbox" checked> 成交量</label>
       <label><input id="view-volume-trend" type="checkbox" checked> 成交量加权趋势</label>
-      <label><input id="view-turnover-rate" type="checkbox" checked> 换手率加权趋势</label>
+      <label><input id="view-turnover-rate" type="checkbox" checked> 单日换手率</label>
       <label><input id="view-macd" type="checkbox"> MACD</label>
       <label><input id="view-band" type="checkbox"> 波段顶底</label>
       <label hidden title="创业板 ETF（159915）÷ 红利 ETF（510880）前复权收盘比值，与其 20 日均线比较：上方偏进攻，下方偏防守（金叉不买）；2011 年起"><input id="view-r2" type="checkbox"> 创业板择时</label>
@@ -184,11 +184,11 @@ const etfReviewUrl = href('lab/etf-review');
   const readIndicators = (): ChartIndicators => { try { return JSON.parse(localStorage.getItem(INDICATOR_KEY) ?? '{}') ?? {}; } catch { return {}; } };
   // 10 / 20 日均线默认显示（没存过对应设置时）
   let indicators: ChartIndicators = { ma10: true, ma20: true, volume: true, volumeTrend: true, turnoverRate: true, ...readIndicators() };
-  type TurnoverHistory = { key: string; status: 'loading' | 'ready' | 'failed'; rates?: Map<string, number>; candles?: Candle[]; ratePoints?: Map<string, TurnoverTrendPoint> };
+  type TurnoverHistory = { key: string; status: 'loading' | 'ready' | 'failed'; rates?: Map<string, number> };
   let turnoverHistory: TurnoverHistory | undefined;
   // 成交量加权趋势：直接用已取日线的成交量（手），不另发请求；盘中未收盘的当天不计。按日线数组缓存，拖动缩放不重算。
   const volumeTrendNote = document.querySelector('#volume-trend-note') as HTMLElement;
-  // 换手率加权趋势：腾讯日线自带的收盘换手率（成交量 ÷ 流通份额），单独一次请求取回。
+  // 单日换手率：腾讯日线自带的收盘换手率（成交量 ÷ 流通份额），单独一次请求取回，直接逐日画线。
   const turnoverRateNote = document.querySelector('#turnover-rate-note') as HTMLElement;
   let volumeTrendCache: { candles: Candle[]; live: boolean; points: Map<string, TurnoverTrendPoint> } | undefined;
   const shown = (input: ChartInput) => ({ levels: input.view?.levels !== false, fib: input.view?.fib ?? !!input.fib, grid: !input.watch && input.view?.grid !== false });
@@ -416,17 +416,13 @@ const etfReviewUrl = href('lab/etf-review');
     rangeFromInput.max = rangeToInput.max = latest > today ? latest : today; rangeFromInput.min = rangeToInput.min = '2000-01-01'; // 不能用已加载日线的首日：那样只能选到建仓日，选更早的日期才会补拉行情；早于上市日的由上面夹到首日
     document.querySelectorAll<HTMLButtonElement>('.range-presets button').forEach(button => button.classList.toggle('active', button.dataset.range === rangeKey));
     const history = turnoverHistory?.key.startsWith(`${input.code}|`) ? turnoverHistory : undefined;
-    if (history?.rates && history.candles !== candles) {
-      history.candles = candles;
-      history.ratePoints = turnoverTrend(candles, history.rates);
-    }
     turnoverRateNote.hidden = !indicators.turnoverRate;
     if (indicators.turnoverRate) {
-      const points = history?.ratePoints;
+      const points = history?.rates;
       const hasPoints = points && candles.some(bar => bar.date >= from && (!rangeTo || bar.date <= rangeTo) && points.has(bar.date));
       turnoverRateNote.textContent = history?.status === 'failed' ? '暂时无法获取收盘换手率，可重新勾选重试。'
         : history?.status !== 'ready' ? '正在读取收盘换手率…'
-        : hasPoints ? '换手率 = 成交额 ÷ 流通市值（等于成交量 ÷ 场内流通份额），取腾讯日线自带的收盘换手率（%），份额拆分或合并不影响；今日加权值 = 当日换手率 + 前日加权值 × 10/11，首值为当日的 11 倍，缺失时断开、重新起算。份额短期大幅申赎时腾讯的流通份额会滞后，换手率可能偏差一到两成。'
+        : hasPoints ? '换手率 = 成交额 ÷ 流通市值（等于成交量 ÷ 场内流通份额），取腾讯日线自带的收盘换手率（%），份额拆分或合并不影响；逐日画当天的值，不做加权，缺失时断开。份额短期大幅申赎时腾讯的流通份额会滞后，换手率可能偏差一到两成。'
         : '所选区间没有可用的收盘换手率。';
     }
     let volumePoints: Map<string, TurnoverTrendPoint> | undefined;
@@ -441,7 +437,7 @@ const etfReviewUrl = href('lab/etf-review');
       volumeTrendNote.textContent = hasPoints ? '成交量加权采用本标的收盘日线成交量（手），今日加权值 = 当日成交量 + 前日加权值 × 10/11，首值为当日量的 11 倍，缺失时断开、重新起算；盘中未收盘的当天不计。份额拆分或折算会让成交量整体跳一个台阶（换手率不受影响），跨拆分日的高低不能直接比。'
         : '所选区间没有可用的收盘成交量。';
     }
-    const plans = renderEquityChart(equitySvg, input.series, input.nextBuy, input.nextSell, input.trades, input.marker, input.gridStep, candles, { from, to: rangeTo }, shown(input).levels ? input.levels : undefined, shown(input).fib ? input.fib : undefined, shown(input).grid, indicators, ratioPoints, volumePoints, history?.ratePoints);
+    const plans = renderEquityChart(equitySvg, input.series, input.nextBuy, input.nextSell, input.trades, input.marker, input.gridStep, candles, { from, to: rangeTo }, shown(input).levels ? input.levels : undefined, shown(input).fib ? input.fib : undefined, shown(input).grid, indicators, ratioPoints, volumePoints, history?.rates);
     void plans; // 图上勾选的方案只用于画买卖点；卡片统计固定算三个方案
     renderPlanStats(allPlans(candles), candles);
   }
