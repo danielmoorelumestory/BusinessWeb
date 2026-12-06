@@ -102,22 +102,31 @@
     function currentRange() {
       return view.span === 'custom' ? view.custom : M.presetRange(lastDate, view.span);
     }
-    function segStatusText(i) {
-      var status = M.segmentStatus(view.segments[i]);
-      if (status === 'reversed') return '起日晚于止日';
-      if (status === 'incomplete') return '请填写起止日期';
-      return segCounts[i] === 0 ? '当前总时段内无数据' : '';
+    // 段的状态：{ text, note }。note 为真是提示性说明（说明灰），否则是需要改正的错误（红）
+    function segStatus(i) {
+      var seg = view.segments[i];
+      var status = M.segmentStatus(seg);
+      if (status === 'reversed') return { text: '起日晚于止日', note: false };
+      if (status === 'incomplete') return { text: '请填写起止日期', note: false };
+      if (segCounts[i] !== 0) return { text: '', note: false };
+      // 象限里没有该段的点：与总时段按日期无交集是总时段没覆盖到，有交集则是象限本身此段无数据（如无估值的指数）
+      var range = currentRange();
+      var outside = M.segmentStatus(range) === 'reversed' ||
+        (range.from && seg.to < range.from) || (range.to && seg.from > range.to);
+      return { text: outside ? '不在位置象限的总时段内' : '位置象限此段无数据', note: true };
     }
+    function statusClass(st) { return 'pp-seg-status' + (st.note ? ' is-note' : ''); }
     function dateInput(attr, value) {
       return '<input type="date" ' + attr + ' value="' + escape(value || '') + '" min="' + escape(firstDate) + '" max="' + escape(lastDate || '') + '">';
     }
     function segPanelHtml() {
       var rows = view.segments.map(function (seg, i) {
         var label = '时间段' + (seg.c + 1);
+        var st = segStatus(i);
         return '<div class="pp-seg" data-pp-seg-row="' + i + '">' + swatch(seg.c) + '<span class="pp-seg-name">' + label + '</span>' +
           '<label>起 ' + dateInput('data-pp-seg-from data-seg="' + i + '" aria-label="' + label + '起日"', seg.from) + '</label>' +
           '<label>止 ' + dateInput('data-pp-seg-to data-seg="' + i + '" aria-label="' + label + '止日"', seg.to) + '</label>' +
-          '<span class="pp-seg-status" data-pp-seg-status="' + i + '" aria-live="polite">' + escape(segStatusText(i)) + '</span>' +
+          '<span class="' + statusClass(st) + '" data-pp-seg-status="' + i + '" aria-live="polite">' + escape(st.text) + '</span>' +
           '<button type="button" class="pp-seg-del" data-pp-seg-del="' + i + '" aria-label="删除' + label + '">删除</button></div>';
       }).join('');
       return rows + '<button type="button" class="pp-seg-add" data-pp-seg-add' + (view.segments.length >= M.MAX_SEGMENTS ? ' disabled' : '') + '>+ 添加时间段</button>';
@@ -135,48 +144,71 @@
         '<button type="button" data-pp-zoom-reset="' + i + '" aria-label="' + escape('还原：' + title) + '" disabled>还原</button></div></div><div class="pp-pair-plot" data-pair="' + i +
         '" role="img" aria-label="' + escape(title + '滚动分位轨迹') + '"></div><p class="pp-pair-read" data-read="' + i + '" aria-live="polite"></p></article>';
     }).join('');
-    var tableRows = fieldList.map(function (field) {
-      var key = field[0], item = data.metrics[key], i = item.latestIndex;
-      var p3 = item.p3[i], p5 = item.p5[i], p10 = item.p10[i];
-      var source = key === 'profitExp' ? '本地计算' : (options.sources[key] || {}).label;
-      var observed = escape(data.dates[i] || '—') + (i >= 0 && source ? '<small class="pp-source">' + escape(source) + '</small>' : '');
-      var markers = (p3 == null ? '' : '<i class="pp-mark-3" style="left:' + p3 + '%"></i>') +
-        (p5 == null ? '' : '<i class="pp-mark-5" style="left:' + p5 + '%"></i>') +
-        (p10 == null ? '' : '<i class="pp-mark-10" style="left:' + p10 + '%"></i>');
-      return '<tr><th scope="row">' + escape(field[1]) + '</th><td>' + escape(options.formatValue(item.values[i], key)) +
-        '<span class="pp-mobile-observation">' + observed + '</span></td><td>' + observed +
-        '</td><td><span class="pp-scale" aria-hidden="true">' + markers +
-        '</span></td><td>' + pct(p3) + '</td><td>' + pct(p5) + '</td><td>' + pct(p10) + '</td></tr>';
-    }).join('');
+    function tableHtml() {
+      var okSegs = view.segments.filter(function (seg) { return M.segmentStatus(seg) === 'ok'; });
+      var segHead = okSegs.map(function (seg) {
+        return '<th scope="col" class="pp-seg-col">' + swatch(seg.c) + '时间段' + (seg.c + 1) +
+          '<small class="pp-seg-dates">' + escape(seg.from) + '~' + escape(seg.to) + '</small></th>';
+      }).join('');
+      var rows = fieldList.map(function (field) {
+        var key = field[0], item = data.metrics[key], i = item.latestIndex;
+        var p3 = item.p3[i], p5 = item.p5[i], p10 = item.p10[i];
+        var source = key === 'profitExp' ? '本地计算' : (options.sources[key] || {}).label;
+        var observed = escape(data.dates[i] || '—') + (i >= 0 && source ? '<small class="pp-source">' + escape(source) + '</small>' : '');
+        var markers = (p3 == null ? '' : '<i class="pp-mark-3" style="left:' + p3 + '%"></i>') +
+          (p5 == null ? '' : '<i class="pp-mark-5" style="left:' + p5 + '%"></i>') +
+          (p10 == null ? '' : '<i class="pp-mark-10" style="left:' + p10 + '%"></i>');
+        var segCells = okSegs.map(function (seg) {
+          var st = M.segmentStat(data.dates, item.p3, seg.from, seg.to);
+          return '<td class="pp-seg-col"' + (st ? ' title="' + escape('段末 ' + st.endDate) + '"' : '') + '>' +
+            escape(M.segmentCellText(st)) + '</td>';
+        }).join('');
+        return '<tr><th scope="row">' + escape(field[1]) + '</th><td>' + escape(options.formatValue(item.values[i], key)) +
+          '<span class="pp-mobile-observation">' + observed + '</span></td><td>' + observed +
+          '</td><td><span class="pp-scale" aria-hidden="true">' + markers +
+          '</span></td><td>' + pct(p3) + '</td><td>' + pct(p5) + '</td><td>' + pct(p10) + '</td>' + segCells + '</tr>';
+      }).join('');
+      // --pp-seg-n：段列数，手机上表格按它加宽，原有列保持无段时的宽度，段列向右滑出
+      return '<div class="pp-table-wrap" tabindex="0" role="region" aria-label="分位一览"><table class="pp-table"' +
+        (okSegs.length ? ' style="--pp-seg-n:' + okSegs.length + '"' : '') + '><thead><tr>' +
+        '<th scope="col">指标</th><th scope="col">最新值</th><th scope="col">观测日期</th><th scope="col">0–100%</th>' +
+        '<th scope="col"><span class="pp-key pp-key-3"></span>3年分位</th><th scope="col"><span class="pp-key pp-key-5"></span>5年分位</th>' +
+        '<th scope="col"><span class="pp-key pp-key-10"></span>10年分位</th>' + segHead +
+        '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+        '<p class="pp-note">分位按窗口内小于等于当前值的实际观测占比计算。至少需20个观测且首末相隔45天，数据不足窗口长度时按已有观测计算。价格/PE使用同日收盘点位除以非零 PE。' +
+        (okSegs.length ? '时间段列为段末的3年分位，括号内为段内最低–最高。' : '') + '</p>';
+    }
 
-    // 版面顺序：位置象限 → 分位走势 → 统一分位
+    // 版面顺序：时间段 → 位置象限 → 分位走势 → 统一分位
+    var segSection = '<section class="pd-card pp-section"><div class="pp-head"><div><h3>时间段</h3>' +
+      '<p>可在位置象限点击任一点、在分位走势拖选一段来添加</p></div></div>' +
+      '<div class="pp-segs" data-pp-segs role="group" aria-label="高亮时间段">' + segPanelHtml() + '</div>' +
+      '<p class="pp-seg-hint" data-pp-seg-hint aria-live="polite"></p></section>';
     var tableSection = '<section class="pd-card pp-section"><div class="pp-head"><div><h3>统一分位</h3>' +
       '<p>截至 ' + escape(lastDate || '—') + ' · 最近10年内的实际观测</p></div></div>' +
-      '<div class="pp-table-wrap" tabindex="0" role="region" aria-label="分位一览"><table class="pp-table"><thead><tr>' +
-      '<th scope="col">指标</th><th scope="col">最新值</th><th scope="col">观测日期</th><th scope="col">0–100%</th>' +
-      '<th scope="col"><span class="pp-key pp-key-3"></span>3年分位</th><th scope="col"><span class="pp-key pp-key-5"></span>5年分位</th>' +
-      '<th scope="col"><span class="pp-key pp-key-10"></span>10年分位</th>' +
-      '</tr></thead><tbody>' + tableRows + '</tbody></table></div>' +
-      '<p class="pp-note">分位按窗口内小于等于当前值的实际观测占比计算。至少需20个观测且首末相隔45天，数据不足窗口长度时按已有观测计算。价格/PE使用同日收盘点位除以非零 PE。</p></section>';
-    var trendSection = '<section class="pd-card pp-section"><div class="pp-head"><h3>分位走势</h3><div class="pd-ranges pp-controls" role="group" aria-label="滚动分位窗口">' +
-      buttons(windows, 'pp-window', function (year) { return year === windowYears; }) + '</div></div>' +
+      '<div data-pp-table></div></section>';
+    var trendSection = '<section class="pd-card pp-section"><div class="pp-head"><h3>分位走势</h3><div class="pp-trend-tools"><div class="pd-ranges pp-controls" role="group" aria-label="滚动分位窗口">' +
+      buttons(windows, 'pp-window', function (year) { return year === windowYears; }) + '</div>' +
+      '<div class="pp-zoom-tools"><button type="button" data-pp-trend-brush aria-pressed="false">拖选加时间段</button></div></div></div>' +
       '<div class="pd-ranges pp-controls" role="group" aria-label="分位走势指标">' + buttons(trendFields, 'pp-series', function (key) { return selected.has(key); }) + '</div>' +
-      '<div class="pp-trend-plot" data-trend role="img" aria-label="所选指标的滚动分位走势"></div><p class="pp-note" data-trend-note aria-live="polite"></p></section>';
-    container.innerHTML =
+      '<div class="pp-trend-plot" data-trend role="img" aria-label="所选指标的滚动分位走势"></div><p class="pp-note" data-trend-note aria-live="polite"></p>' +
+      '<p class="pp-seg-hint" data-pp-trend-hint aria-live="polite"></p></section>';
+    container.innerHTML = segSection +
       '<section class="pd-card pp-section"><div class="pp-head"><div><h3>位置象限</h3><p>横纵轴均为3年滚动分位 · 仅配对有同日观测的数据</p></div>' +
       '<div class="pd-ranges pp-controls" role="group" aria-label="总时段">' + buttons(spans, 'pp-span', function (days) { return days === view.span; }) +
       '</div></div><div class="pp-custom" data-pp-custom-row' + (view.span === 'custom' ? '' : ' hidden') + '><span class="pp-seg-name">总时段</span>' +
       '<label>起 ' + dateInput('data-pp-custom="from" aria-label="自定义总时段起日"', view.custom.from) + '</label>' +
       '<label>止 ' + dateInput('data-pp-custom="to" aria-label="自定义总时段止日"', view.custom.to) + '</label>' +
       '<span class="pp-seg-status" data-pp-custom-note aria-live="polite"></span></div>' +
-      '<div class="pp-segs" data-pp-segs role="group" aria-label="高亮时间段">' + segPanelHtml() + '</div>' +
-      '<p class="pp-seg-hint" data-pp-seg-hint aria-live="polite"></p>' +
+      '<p class="pp-seg-hint" data-pp-quad-hint aria-live="polite"></p>' +
       '<div class="pp-note pp-pair-key" data-pp-key><span><i class="pp-key pp-key-past"></i><span data-pp-past-text>过去位置</span></span>' +
       '<span><i class="pp-key pp-key-5"></i>总时段内最后一次同日观测</span></div><div class="pp-pairs">' + chartCards + '</div></section>' +
       trendSection + tableSection;
 
     var trendElement = container.querySelector('[data-trend]');
     var trendChart;
+    var trendBrushOn = false;   // 走势图是否处于「拖选加时间段」模式
+    var tradingTimes = null;    // data.dates 按时间轴同一解析得到的毫秒值，首次拖选时计算
     function drawTrend() {
       var hasRaw = selected.has(RAW_PRICE);
       var lines = trendFields.filter(function (field) { return selected.has(field[0]); }).map(function (field) {
@@ -202,12 +234,31 @@
         yAxes.push({ type: 'value', position: 'right', scale: true, splitLine: { show: false },
           axisLabel: { hideOverlap: true, formatter: function (value) { return Math.round(value).toLocaleString('zh-CN'); } } });
       }
+      // 每个有效段一块同色竖条，挂在无数据的专用系列上（不进坐标轴提示）；按列表顺序画，后加的在上层。
+      // 竖条连同标签画在指标线之上（见下方顶层 markArea.z），标签加白底，按色槽错开一行，相邻段在全貌下不叠字
+      var bands = view.segments.filter(function (seg) { return M.segmentStatus(seg) === 'ok'; }).map(function (seg) {
+        return [{ name: '时间段' + (seg.c + 1), xAxis: seg.from, itemStyle: { color: segColors[seg.c], opacity: 0.12 },
+          label: { offset: [0, seg.c * 13] } }, { xAxis: seg.to }];
+      });
+      var bandSeries = { name: '时间段', type: 'line', data: [], silent: true, yAxisIndex: 0,
+        markArea: { silent: true, label: { position: 'insideTop', color: '#475569', fontSize: 11,
+          backgroundColor: 'rgba(255,255,255,0.8)', padding: [1, 3] }, data: bands } };
       var graph = {
         animation: false, grid: { left: 48, right: hasRaw ? 60 : 20, top: 26, bottom: 44 },
-        xAxis: { type: 'time', axisLabel: { hideOverlap: true } }, yAxis: yAxes,
+        // 提示框表头取坐标轴指示器的标签：只显示日期（放大后 ECharts 默认会带上 00:00:00）
+        xAxis: { type: 'time', axisLabel: { hideOverlap: true },
+          axisPointer: { label: { formatter: function (p) { return root.echarts.time.format(p.value, '{yyyy}-{MM}-{dd}', false); } } } },
+        yAxis: yAxes,
         tooltip: { trigger: 'axis', confine: true, valueFormatter: function (value) { return pct(value); } },
-        dataZoom: [{ type: 'inside', zoomOnMouseWheel: 'ctrl', moveOnMouseWheel: false }, { type: 'slider', height: 14, bottom: 2 }],
-        series: lines
+        dataZoom: [Object.assign({ type: 'inside', zoomOnMouseWheel: 'ctrl', moveOnMouseWheel: false }, trendPanOption()),
+          { type: 'slider', height: 14, bottom: 2 }],
+        // 拖选加段：隐藏工具栏 + takeGlobalCursor 触发横向刷选（同象限「框选」，选区框同色）；选区外系列不变暗
+        brush: { xAxisIndex: 0, outOfBrush: { colorAlpha: 1 },
+          brushStyle: { color: 'rgba(37, 103, 168, 0.2)', borderColor: '#2567a8', borderWidth: 1 } },
+        toolbox: { show: true, itemSize: 0, left: -9999, top: -9999, feature: { brush: { type: ['lineX'] } } },
+        // markArea 的层级只认顶层组件的 z（系列级 z 无效，且只在图表初始化时读取）：放到指标线（z 3）之上
+        markArea: { z: 4 },
+        series: lines.concat(bandSeries)
       };
       if (trendChart) {
         // 提示框显示时移除系列会让 ECharts 坐标轴提示报错（getDataParams），先收起提示框
@@ -216,7 +267,42 @@
         trendChart.resize();
       } else {
         trendChart = options.mountChart(trendElement, graph);
+        if (trendChart) trendChart.on('brushEnd', onTrendBrushEnd);   // 只在首次挂载时绑定一次
       }
+      if (trendChart && trendBrushOn) applyTrendBrush();   // 重绘后仍在拖选模式：重新应用
+    }
+    // 拖选模式：刷选 lineX（单选区）。期间只关掉 inside 的拖动平移（及其 preventDefault），
+    // Ctrl 滚轮/触控板捏合仍缩放图表，不落到浏览器缩放整页；退出后恢复
+    function trendPanOption() {
+      return { moveOnMouseMove: !trendBrushOn, preventDefaultMouseMove: !trendBrushOn };
+    }
+    function applyTrendBrush() {
+      trendChart.dispatchAction({ type: 'takeGlobalCursor', key: 'brush',
+        brushOption: trendBrushOn ? { brushType: 'lineX', brushMode: 'single' } : { brushType: false } });
+    }
+    function setTrendBrush(on) {
+      trendBrushOn = on;
+      container.querySelector('[data-pp-trend-brush]').setAttribute('aria-pressed', String(on));
+      if (on) container.querySelector('[data-pp-trend-hint]').textContent = '';   // 新一轮拖选，上次的提示作废
+      if (!trendChart) return;
+      trendChart.setOption({ dataZoom: [trendPanOption()] });
+      applyTrendBrush();
+    }
+    var MIN_BRUSH_PX = 10;   // 选区窄于此视同没有选区（手机竖滑时手指的横向抖动）
+    function onTrendBrushEnd(params) {
+      var area = params && params.areas && params.areas[0];
+      var range = area && area.coordRange;
+      if (!range || range.length < 2) return;   // 单击没有选区：保持拖选模式
+      var width = Math.abs(trendChart.convertToPixel({ xAxisIndex: 0 }, range[1]) - trendChart.convertToPixel({ xAxisIndex: 0 }, range[0]));
+      trendChart.dispatchAction({ type: 'brush', areas: [] });
+      if (width < MIN_BRUSH_PX) return;   // 太窄当作没有选区：已清掉选区，保持拖选模式，不加段
+      setTrendBrush(false);
+      // 与时间轴同一解析（YYYY-MM-DD 按本地零点），避免时区差一天
+      if (!tradingTimes) tradingTimes = data.dates.map(function (d) { return +root.echarts.time.parse(d); });
+      var hint = container.querySelector('[data-pp-trend-hint]');
+      var hit = M.indexRange(tradingTimes, range[0], range[1]);
+      if (!hit) { hint.textContent = '选区内没有交易日'; return; }
+      addSegmentKeepingPlace(data.dates[hit.from], data.dates[hit.to], trendElement, hint);
     }
 
     var pairCharts = [];
@@ -281,28 +367,52 @@
       });
       if (hit) chart.dispatchAction({ type: 'showTip', seriesIndex: hit.si, dataIndex: hit.k });
     }
+    function tryAddSegment(from, to) {
+      if (view.segments.length >= M.MAX_SEGMENTS) return { status: 'full' };
+      var dup = view.segments.some(function (g) { return g.from === from && g.to === to; });
+      if (dup) return { status: 'dup' };
+      var c = M.freeColorSlot(view.segments);
+      view.segments.push({ from: from, to: to, c: c });
+      save(); rebuildSegs(); redrawSegmentViews();
+      return { status: 'added', c: c };
+    }
+    function addHintText(result, from, to) {
+      if (result.status === 'full') return '最多 6 个时间段，请先删除一个';
+      if (result.status === 'dup') return '该时间段已存在';
+      return '已加入时间段' + (result.c + 1) + '：' + from + ' 至 ' + to;
+    }
+    // 象限点点、走势拖选共用：记下被操作图的位置 → 加段 → 在操作处写提示 → 补偿滚动。
+    // 顶部时间段面板多了一行会把下面的图整体下推：补回滚动，被操作的图留在原处，连续操作不会点偏
+    function addSegmentKeepingPlace(from, to, anchor, hint) {
+      var top = anchor.getBoundingClientRect().top;
+      var result = tryAddSegment(from, to);
+      hint.textContent = addHintText(result, from, to);
+      if (result.status === 'added') {
+        var shift = anchor.getBoundingClientRect().top - top;
+        if (shift) root.scrollBy(0, shift);
+      }
+      return result;
+    }
     function addSegmentAt(date, i) {
-      var hint = container.querySelector('[data-pp-seg-hint]');
       var win = M.tradingWindow(data.dates, date, 15);
       if (!win) return;
-      if (view.segments.length >= M.MAX_SEGMENTS) { hint.textContent = '最多 6 个时间段，请先删除一个'; return; }
-      var dup = view.segments.some(function (g) { return g.from === win.from && g.to === win.to; });
-      if (dup) { hint.textContent = '该时间段已存在'; return; }
-      var c = M.freeColorSlot(view.segments);
       var plot = container.querySelector('[data-pair="' + i + '"]');
-      var top = plot.getBoundingClientRect().top;
-      view.segments.push({ from: win.from, to: win.to, c: c });
-      save(); rebuildSegs(); drawQuadrants();
-      hint.textContent = '已加入时间段' + (c + 1) + '：' + win.from + ' 至 ' + win.to;
-      // 面板多了一行会把图整体下推：补回滚动，被点的图留在原处，连续点点不会点偏
-      var shift = plot.getBoundingClientRect().top - top;
-      if (shift) root.scrollBy(0, shift);
-      showTipAt(i, date, '时间段' + (c + 1));
+      var result = addSegmentKeepingPlace(win.from, win.to, plot, container.querySelector('[data-pp-quad-hint]'));
+      if (result.status === 'added') showTipAt(i, date, '时间段' + (result.c + 1));
+    }
+    function drawTable() {
+      container.querySelector('[data-pp-table]').innerHTML = tableHtml();
+    }
+    function redrawSegmentViews() {
+      drawQuadrants(); drawTrend(); drawTable();
     }
     function refreshStatuses() {
       view.segments.forEach(function (seg, i) {
         var el = container.querySelector('[data-pp-seg-status="' + i + '"]');
-        if (el) el.textContent = segStatusText(i);
+        if (!el) return;
+        var st = segStatus(i);
+        el.textContent = st.text;
+        el.className = statusClass(st);
       });
     }
     function segsAt(date) {
@@ -397,9 +507,19 @@
 
     function rebuildSegs() {
       container.querySelector('[data-pp-segs]').innerHTML = segPanelHtml();
-      container.querySelector('[data-pp-seg-hint]').textContent = '';   // 段落已变，上一次的提示作废
+      clearHints();   // 段落已变，上一次的提示作废
+    }
+    function clearHints() {
+      ['seg', 'quad', 'trend'].forEach(function (name) {
+        var el = container.querySelector('[data-pp-' + name + '-hint]');
+        if (el) el.textContent = '';
+      });
     }
     container.addEventListener('click', function (event) {
+      if (event.target.closest('button[data-pp-trend-brush]')) {
+        setTrendBrush(!trendBrushOn);
+        return;
+      }
       var zb = event.target.closest('button[data-pp-zoom-box],button[data-pp-zoom-reset]');
       if (zb) {
         if (zb.disabled) return;
@@ -419,8 +539,10 @@
       if (target.hasAttribute('data-pp-seg-add')) {
         if (view.segments.length >= M.MAX_SEGMENTS) return;
         var def = M.defaultSegment(currentRange(), firstDate, lastDate);
-        view.segments.push({ from: def.from, to: def.to, c: M.freeColorSlot(view.segments) });
-        save(); rebuildSegs(); drawQuadrants();
+        var slot = M.freeColorSlot(view.segments);
+        view.segments.push({ from: def.from, to: def.to, c: slot });
+        save(); rebuildSegs(); redrawSegmentViews();
+        container.querySelector('[data-pp-seg-hint]').textContent = addHintText({ status: 'added', c: slot }, def.from, def.to);
         var fresh = container.querySelector('[data-pp-seg-from][data-seg="' + (view.segments.length - 1) + '"]');
         if (fresh) fresh.focus();
         return;
@@ -428,7 +550,7 @@
       if (target.dataset.ppSegDel != null) {
         var at = Number(target.dataset.ppSegDel);
         view.segments.splice(at, 1);
-        save(); rebuildSegs(); drawQuadrants();
+        save(); rebuildSegs(); redrawSegmentViews();
         var nextBtn = container.querySelector('[data-pp-seg-del="' + at + '"]') || container.querySelector('[data-pp-seg-add]');
         if (nextBtn) nextBtn.focus();
         return;
@@ -472,12 +594,11 @@
       } else {
         return;
       }
-      container.querySelector('[data-pp-seg-hint]').textContent = '';
+      clearHints();
       save();
-      drawQuadrants();
+      redrawSegmentViews();
     });
-    drawTrend();
-    drawQuadrants();
+    redrawSegmentViews();
   }
 
   root.PanoPosition = { render: render };

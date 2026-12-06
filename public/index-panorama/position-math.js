@@ -335,6 +335,47 @@
     return { from: dates[Math.max(0, i - n)], to: dates[Math.min(dates.length - 1, i + n)] };
   }
 
+  /** 闭区间 [from, to] 内的分位统计：末个非空分位及日期、区间最小/最大；段无效或区间内无数据返回 null。dates 升序。 */
+  function segmentStat(dates, pcts, from, to) {
+    if (!Array.isArray(dates) || !Array.isArray(pcts)) return null;
+    if (segmentStatus({ from: from, to: to }) !== 'ok') return null;
+    var end = null, endDate = null, min = Infinity, max = -Infinity;
+    for (var i = 0; i < dates.length; i++) {
+      if (dates[i] < from) continue;
+      if (dates[i] > to) break;
+      var v = pcts[i];
+      if (typeof v !== 'number' || !isFinite(v)) continue;
+      end = v; endDate = dates[i];
+      if (v < min) min = v;
+      if (v > max) max = v;
+    }
+    return end === null ? null : { end: end, endDate: endDate, min: min, max: max };
+  }
+
+  /**
+   * 统一分位段列格子文字：段末分位保留 1 位小数，括号内为段内最低–最高，向外取整（最低向下、最高向上），
+   * 保证段末值落在括号范围内；段内只有一个值（最低=最高）不加括号；stat 为 null 显示「—」。
+   */
+  function segmentCellText(stat) {
+    if (!stat) return '—';
+    var text = stat.end.toFixed(1) + '%';
+    var lo = Math.floor(stat.min), hi = Math.ceil(stat.max);
+    // 取整后相等（只在最低=最高且为整数时出现）或段内最低=最高（如段内只有一个值）都不加括号
+    if (lo === hi || stat.min === stat.max) return text;
+    return text + ' (' + lo + '–' + hi + ')';
+  }
+
+  /** 把两个时间戳（顺序不限）换成升序 times 中的首末下标；范围内没有点返回 null。 */
+  function indexRange(times, a, b) {
+    if (!Array.isArray(times) || !times.length) return null;
+    var lo = Math.min(a, b), hi = Math.max(a, b), from = -1, to = -1;
+    for (var i = 0; i < times.length; i++) {
+      if (from < 0 && times[i] >= lo) from = i;
+      if (times[i] <= hi) to = i;
+    }
+    return from < 0 || to < 0 || from > to ? null : { from: from, to: to };
+  }
+
   /** 校验本地存储里读出的视图状态，非法部分回落默认值。 */
   function normalizeView(raw) {
     var o = raw && typeof raw === 'object' ? raw : {};
@@ -371,6 +412,9 @@
     clipPoints: clipPoints,
     segmentStatus: segmentStatus,
     normalizeView: normalizeView,
-    tradingWindow: tradingWindow
+    tradingWindow: tradingWindow,
+    segmentStat: segmentStat,
+    segmentCellText: segmentCellText,
+    indexRange: indexRange
   };
 });

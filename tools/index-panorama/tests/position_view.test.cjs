@@ -85,3 +85,47 @@ test('tradingWindow', () => {
   assert.equal(M.tradingWindow([], '2024-02-01', 15), null);
   assert.equal(M.tradingWindow(days, 'bad', 15), null);
 });
+
+test('segmentStat', () => {
+  const dates = ['2024-01-02', '2024-01-03', '2024-01-04', '2024-01-05', '2024-01-08'];
+  const pcts = [10, null, 30.5, 20, 50];
+  assert.deepEqual(M.segmentStat(dates, pcts, '2024-01-03', '2024-01-05'), { end: 20, endDate: '2024-01-05', min: 20, max: 30.5 });
+  assert.deepEqual(M.segmentStat(dates, pcts, '2024-01-01', '2024-12-31'), { end: 50, endDate: '2024-01-08', min: 10, max: 50 });
+  assert.deepEqual(M.segmentStat(dates, pcts, '2024-01-02', '2024-01-03'), { end: 10, endDate: '2024-01-02', min: 10, max: 10 });
+  assert.equal(M.segmentStat(dates, pcts, '2024-01-03', '2024-01-03'), null);
+  assert.equal(M.segmentStat(dates, pcts, '2024-01-06', '2024-01-07'), null);
+  assert.equal(M.segmentStat(dates, pcts, '2024-01-05', '2024-01-03'), null);
+  assert.equal(M.segmentStat(dates, pcts, '', '2024-01-05'), null);
+  assert.equal(M.segmentStat([], [], '2024-01-01', '2024-12-31'), null);
+});
+
+test('segmentStat 跳过 NaN 与 Infinity', () => {
+  const dates = ['2024-01-02', '2024-01-03', '2024-01-04', '2024-01-05'];
+  assert.deepEqual(M.segmentStat(dates, [40, NaN, 20, Infinity], '2024-01-02', '2024-01-05'), { end: 20, endDate: '2024-01-04', min: 20, max: 40 });
+  assert.deepEqual(M.segmentStat(dates, [-Infinity, 35, NaN, NaN], '2024-01-02', '2024-01-05'), { end: 35, endDate: '2024-01-03', min: 35, max: 35 });
+  assert.equal(M.segmentStat(dates, [NaN, Infinity, -Infinity, NaN], '2024-01-02', '2024-01-05'), null);
+});
+
+test('segmentCellText 段末分位与段内取整范围', () => {
+  assert.equal(M.segmentCellText(null), '—');
+  // 范围向外取整（最低向下、最高向上），段末值总在括号范围内
+  assert.equal(M.segmentCellText({ end: 49.7, endDate: '2021-03-31', min: 49.7, max: 68.2 }), '49.7% (49–69)');
+  assert.equal(M.segmentCellText({ end: 45.6, endDate: '2024-01-05', min: 12.3, max: 45.6 }), '45.6% (12–46)');
+  assert.equal(M.segmentCellText({ end: 50, endDate: '2024-01-05', min: 50, max: 50 }), '50.0%');
+  assert.equal(M.segmentCellText({ end: 50.2, endDate: '2024-01-05', min: 50.1, max: 50.4 }), '50.2% (50–51)');
+  // 段内只有一个值（最低=最高）不加括号，即使不是整数
+  assert.equal(M.segmentCellText({ end: 59.8, endDate: '2024-01-05', min: 59.8, max: 59.8 }), '59.8%');
+  assert.equal(M.segmentCellText({ end: 100, endDate: '2024-01-05', min: 0, max: 100 }), '100.0% (0–100)');
+});
+
+test('indexRange', () => {
+  const t = [100, 200, 300, 400];
+  assert.deepEqual(M.indexRange(t, 150, 350), { from: 1, to: 2 });
+  assert.deepEqual(M.indexRange(t, 100, 400), { from: 0, to: 3 });
+  assert.deepEqual(M.indexRange(t, 350, 150), { from: 1, to: 2 });
+  assert.deepEqual(M.indexRange(t, 200, 200), { from: 1, to: 1 });
+  assert.equal(M.indexRange(t, 210, 290), null);
+  assert.equal(M.indexRange(t, 0, 50), null);
+  assert.equal(M.indexRange(t, 450, 500), null);
+  assert.equal(M.indexRange([], 0, 10), null);
+});
