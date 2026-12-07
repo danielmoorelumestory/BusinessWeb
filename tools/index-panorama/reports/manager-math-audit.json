@@ -1,6 +1,6 @@
 {
   "outcome": "passed",
-  "bundleSha256": "ec3226667b5648811770954d1d632477516205cd218ee0c4de44bfe19a9a30a8",
+  "bundleSha256": "f660c701eb4ae9711c2b9efc891340fced951c6b8cffa941a724c84a957c212c",
   "asOf": "2026-12-04",
   "indices": 103,
   "statsAndDrawdownCases": 6695,
@@ -13,7 +13,7 @@
     "pb": 136974,
     "dy": 125337,
     "mcap": 119279,
-    "turn": 212921,
+    "turn": 214399,
     "eps": 12408,
     "roe": 10140,
     "bps": 0

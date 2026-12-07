@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T14:56:21Z",
+ "generatedAt": "2026-12-05T15:39:53Z",
  "asOf": "2026-12-04",
  "mode": "offline",
  "before": {
   "baseline": "reports/round2-baseline.json",
   "baselineAsOf": "2026-11-13",
-  "previousBundleGeneratedAt": "2026-12-05T13:09:31Z"
+  "previousBundleGeneratedAt": "2026-12-05T14:56:21Z"
  },
  "providers": {
   "domestic": {
@@ -902,9 +902,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1690,
+      "first": "2019-12-16",
+      "last": "2026-12-04"
      },
      "after": {
       "status": "ok",
@@ -912,13 +912,13 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 1690,
-      "first": "2019-12-16",
+      "count": 2429,
+      "first": "2016-12-05",
       "last": "2026-12-04"
      },
      "filled": true,
      "lost": false,
-     "delta": 1690
+     "delta": 2429
     },
     "eps": {
      "before": {
@@ -1247,9 +1247,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1690,
+      "first": "2019-12-16",
+      "last": "2026-12-04"
      },
      "after": {
       "status": "ok",
@@ -1257,13 +1257,13 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 1690,
-      "first": "2019-12-16",
+      "count": 2429,
+      "first": "2016-12-05",
       "last": "2026-12-04"
      },
      "filled": true,
      "lost": false,
-     "delta": 1690
+     "delta": 2429
     },
     "eps": {
      "before": {
