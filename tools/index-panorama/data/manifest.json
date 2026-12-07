@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-05T15:39:53Z",
- "mode": "offline",
+ "generatedAt": "2026-12-07T13:05:49Z",
+ "mode": "enrich-only",
  "networkAllowed": false,
  "args": {
   "since": "2005-01-01",
   "only": "",
-  "offline": true,
-  "enrich_only": false,
+  "offline": false,
+  "enrich_only": true,
   "collect_providers": false,
   "providers": "domestic,supplemental,original_eps,constituent_fin",
   "no_csi": false,
   "workers": 4,
-  "coverage_report": "/Users/train/work/gupiaoWS/BusinessWeb/.worktrees/panorama-merge/tools/index-panorama/reports/round2-coverage.json"
+  "coverage_report": "/Users/train/work/gupiaoWS/BusinessWeb/.worktrees/panorama-dispatch/tools/index-panorama/reports/round2-coverage.json"
  },
  "indices": {
   "000001.SH": {
@@ -3069,7 +3069,7 @@
      "last": "2026-12-04"
     },
     "pe": {
-     "count": 3684,
+     "count": 3685,
      "first": "2011-06-28",
      "last": "2026-12-04"
     },
@@ -3127,11 +3127,11 @@
    "availability": {
     "pe": {
      "status": "ok",
-     "provider": "csi",
+     "provider": "domestic",
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3684,
+     "count": 3685,
      "first": "2011-06-28",
      "last": "2026-12-04"
     },
@@ -22129,8 +22129,8 @@
    "status": "ok",
    "path": "data/providers/domestic.json",
    "retrievedAt": "2026-12-04T21:14:16Z",
-   "codes": 63,
-   "okFields": 171,
+   "codes": 64,
+   "okFields": 172,
    "errors": [],
    "rejected": [],
    "unknownCodes": []
@@ -22170,7 +22170,7 @@
   }
  },
  "asOf": "2026-12-04",
- "bundleBytes": 40696679,
+ "bundleBytes": 40696983,
  "globalWarnings": [
   "点位最新 2026-12-04（腾讯证券）；估值最新 PE 2026-12-04，PB 2026-12-04，DY 2026-12-04；各字段日期独立，不视为同日",
   "bps 尚无任何指数有可靠数据，为 null，可用 CSV 导入补充",

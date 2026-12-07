@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-05T15:39:53Z",
+ "generatedAt": "2026-12-07T13:05:49Z",
  "asOf": "2026-12-04",
- "mode": "offline",
+ "mode": "enrich-only",
  "before": {
   "baseline": "reports/round2-baseline.json",
   "baselineAsOf": "2026-11-13",
-  "previousBundleGeneratedAt": "2026-12-05T14:56:21Z"
+  "previousBundleGeneratedAt": "2026-12-07T13:05:20Z"
  },
  "providers": {
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
    "retrievedAt": "2026-12-04T21:14:16Z",
-   "codes": 63,
-   "okFields": 171,
+   "codes": 64,
+   "okFields": 172,
    "errors": [],
    "rejected": [],
    "unknownCodes": []
@@ -902,8 +902,8 @@
       "last": null
      },
      "previousBundle": {
-      "count": 1690,
-      "first": "2019-12-16",
+      "count": 2429,
+      "first": "2016-12-05",
       "last": "2026-12-04"
      },
      "after": {
@@ -1247,8 +1247,8 @@
       "last": null
      },
      "previousBundle": {
-      "count": 1690,
-      "first": "2019-12-16",
+      "count": 2429,
+      "first": "2016-12-05",
       "last": "2026-12-04"
      },
      "after": {
@@ -5257,28 +5257,28 @@
     },
     "pe": {
      "before": {
-      "count": 3684,
+      "count": 3686,
       "first": "2011-06-28",
-      "last": "2026-12-04"
+      "last": "2026-12-07"
      },
      "previousBundle": {
-      "count": 3684,
+      "count": 3686,
       "first": "2011-06-28",
-      "last": "2026-12-04"
+      "last": "2026-12-07"
      },
      "after": {
       "status": "ok",
-      "provider": "csi",
+      "provider": "domestic",
       "frequency": "daily",
       "unit": "倍",
       "reason": "",
-      "count": 3684,
+      "count": 3685,
       "first": "2011-06-28",
       "last": "2026-12-04"
      },
      "filled": false,
      "lost": false,
-     "delta": 0
+     "delta": -1
     },
     "pb": {
      "before": {
