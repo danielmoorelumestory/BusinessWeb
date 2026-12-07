@@ -248,7 +248,11 @@ async function refreshReviewCode(env: Env, code: string, budget = new Budget(FET
   });
 }
 
-const DAILY_ANALYSIS_DISPATCH = 'https://api.github.com/repos/danielmoorelumestory/BusinessWeb/actions/workflows/daily-analysis-snapshot.yml/dispatches';
+const WORKFLOW_DISPATCH = (file: string) => `https://api.github.com/repos/danielmoorelumestory/BusinessWeb/actions/workflows/${file}/dispatches`;
+const utcMinutes = (scheduledTime: number) => {
+  const time = new Date(scheduledTime);
+  return time.getUTCHours() * 60 + time.getUTCMinutes();
+};
 
 /** GitHub 的定时任务可能延迟数小时，由盘中 15 分钟任务在北京时间 15:45（UTC 07:45）这一轮准点触发。 */
 export const shouldTriggerDailyAnalysis = (scheduledTime: number) => {
@@ -256,11 +260,11 @@ export const shouldTriggerDailyAnalysis = (scheduledTime: number) => {
   return time.getUTCHours() === 7 && time.getUTCMinutes() === 45;
 };
 
-/** 需要 GITHUB_DISPATCH_TOKEN（仅含本仓库 Actions 写权限）；未配置时跳过，失败不影响指标更新。 */
-export async function triggerDailyAnalysis(env: Env) {
+/** 在 main 上触发本仓库的工作流。需要 GITHUB_DISPATCH_TOKEN（仅含本仓库 Actions 写权限）；未配置时跳过，失败只记日志。 */
+async function dispatchWorkflow(env: Env, file: string, label: string) {
   if (!env.GITHUB_DISPATCH_TOKEN) return;
   try {
-    const response = await fetch(DAILY_ANALYSIS_DISPATCH, {
+    const response = await fetch(WORKFLOW_DISPATCH(file), {
       method: 'POST',
       headers: {
         authorization: `Bearer ${env.GITHUB_DISPATCH_TOKEN}`,
@@ -272,11 +276,22 @@ export async function triggerDailyAnalysis(env: Env) {
       body: JSON.stringify({ ref: 'main' }),
       signal: AbortSignal.timeout(15000),
     });
-    if (!response.ok) console.error('每日分析触发失败', response.status, await response.text());
+    if (!response.ok) console.error(`${label}触发失败`, response.status, await response.text());
   } catch (error) {
-    console.error('每日分析触发异常', error);
+    console.error(`${label}触发异常`, error);
   }
 }
+
+/** 失败不影响指标更新。 */
+export const triggerDailyAnalysis = (env: Env) => dispatchWorkflow(env, 'daily-analysis-snapshot.yml', '每日分析');
+
+/**
+ * 指数全景收盘刷新（index-panorama.yml）：北京时间 20:30（UTC 12:30）中证当日指标、港股日报已出。
+ * GitHub 自己的定时常延迟数小时（曾到次日 05:00–11:00 才跑），由这一轮准点触发；工作流里的定时保留作兜底，
+ * 兜底那次没有新数据时不提交、不部署。
+ */
+export const isIndexPanoramaTime = (scheduledTime: number) => utcMinutes(scheduledTime) === 12 * 60 + 30;
+export const triggerIndexPanorama = (env: Env) => dispatchWorkflow(env, 'index-panorama.yml', '指数全景刷新');
 
 /** 择时提醒用的日线：约 900 个自然日（腾讯单页 640 根内），足够 MACD/KDJ 收敛与持仓状态同步。 */
 const planBars = (budget: Budget) => async (symbol: string, fq: 'qfq' | 'hfq' = 'qfq') => {
@@ -874,6 +889,11 @@ export default {
   async scheduled(controller, env) {
     // 只按「分 时」识别三次行情同步，不依赖星期字段的写法（Cloudflare 可能改写它）
     if (!/^(10 7|0 8|0 1) /.test(controller.cron)) {
+      // 夜间（UTC 12 点，与 09:30/09:45 共用一条 cron 带出的两轮）只负责触发指数全景刷新，不跑盘中的复盘指标更新
+      if (new Date(controller.scheduledTime).getUTCHours() === 12) {
+        if (isIndexPanoramaTime(controller.scheduledTime)) await triggerIndexPanorama(env);
+        return;
+      }
       if (shouldTriggerDailyAnalysis(controller.scheduledTime)) await triggerDailyAnalysis(env);
       // 北京 14:45 / 15:15 这两轮改发择时买卖提醒（单次调用子请求有限，这两轮不再更新复盘指标，下一轮补上）。
       const phase = alertPhaseOf(controller.scheduledTime);

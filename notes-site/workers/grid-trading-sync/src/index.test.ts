@@ -1,5 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { clsDayLimit, dailyFetchBudget, type Env, minuteFetchBudget, pickMinuteCodes, readPremiums, runSync, shouldTriggerDailyAnalysis, syncPremiums, triggerDailyAnalysis } from './index';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import worker, { clsDayLimit, dailyFetchBudget, type Env, isIndexPanoramaTime, minuteFetchBudget, pickMinuteCodes, readPremiums, runSync, shouldTriggerDailyAnalysis, syncPremiums, triggerDailyAnalysis, triggerIndexPanorama } from './index';
 
 type Call = { sql: string; bindings: unknown[] };
 
@@ -76,6 +78,67 @@ describe('每日分析触发', () => {
     expect(init.method).toBe('POST');
     expect(init.body).toBe(JSON.stringify({ ref: 'main' }));
     expect((init.headers as Record<string, string>).authorization).toBe('Bearer token');
+  });
+});
+
+describe('指数全景收盘刷新触发', () => {
+  const at = (iso: string) => Date.parse(iso);
+  const controller = (iso: string) => ({ cron: '30,45 1,12 * * MON-FRI', scheduledTime: at(iso), noRetry() {} }) as unknown as ScheduledController;
+  const ctx = { waitUntil() {}, passThroughOnException() {} } as unknown as ExecutionContext;
+  it('只在北京时间 20:30（UTC 12:30）这一轮触发', () => {
+    expect(isIndexPanoramaTime(at('2026-12-07T12:30:00Z'))).toBe(true);
+    expect(isIndexPanoramaTime(at('2026-12-07T12:45:00Z'))).toBe(false);
+    expect(isIndexPanoramaTime(at('2026-12-07T01:30:00Z'))).toBe(false);
+    expect(isIndexPanoramaTime(at('2026-12-07T07:45:00Z'))).toBe(false);
+  });
+  it('没有配置密钥时不发请求', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+    await triggerIndexPanorama(fakeEnv().env);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+  it('配置密钥后触发 main 上的指数全景工作流，失败不抛错', async () => {
+    const fetchMock = vi.fn(async (_url: string, _init: RequestInit) => new Response('nope', { status: 403 }));
+    vi.stubGlobal('fetch', fetchMock);
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    await triggerIndexPanorama({ ...fakeEnv().env, GITHUB_DISPATCH_TOKEN: 'token' });
+    const [url, init] = fetchMock.mock.calls[0];
+    expect(url).toContain('/actions/workflows/index-panorama.yml/dispatches');
+    expect(init.method).toBe('POST');
+    expect(init.body).toBe(JSON.stringify({ ref: 'main' }));
+    expect((init.headers as Record<string, string>).authorization).toBe('Bearer token');
+  });
+  it('夜间两轮只做触发，不跑盘中复盘指标更新', async () => {
+    const fetchMock = vi.fn(async (_url: string, _init: RequestInit) => new Response(null, { status: 204 }));
+    vi.stubGlobal('fetch', fetchMock);
+    const { env, calls } = fakeEnv();
+    const withToken = { ...env, GITHUB_DISPATCH_TOKEN: 'token' };
+    await worker.scheduled!(controller('2026-12-07T12:30:00Z'), withToken, ctx);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(fetchMock.mock.calls[0][0]).toContain('/index-panorama.yml/dispatches');
+    await worker.scheduled!(controller('2026-12-07T12:45:00Z'), withToken, ctx);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(calls).toEqual([]);
+  });
+});
+
+describe('定时触发配置', () => {
+  // 测试可能在仓库根目录或 Worker 目录下运行（jsdom 环境里 import.meta.url 不是 file: 地址）
+  const file = ['notes-site/workers/grid-trading-sync/wrangler.jsonc', 'wrangler.jsonc'].map(p => resolve(process.cwd(), p)).find(existsSync)!;
+  const config = JSON.parse(readFileSync(file, 'utf8')
+    .split('\n').filter(line => !line.trim().startsWith('//')).join('\n')) as { triggers: { crons: string[] } };
+  const fires = (cron: string, minute: number, hour: number) => {
+    const [m, h, , , dow] = cron.split(' ');
+    const has = (field: string, v: number) => field === '*' || field.split(',').some(part => {
+      const [range, step] = part.split('/');
+      const [lo, hi] = range === '*' ? [0, 59] : range.split('-').map(Number);
+      return v >= lo && v <= (hi ?? lo) && (!step || (v - lo) % Number(step) === 0);
+    });
+    return has(m, minute) && has(h, hour) && dow === 'MON-FRI';
+  };
+  it('免费版最多 5 条 cron，工作日 UTC 12:30 有一轮', () => {
+    expect(config.triggers.crons).toHaveLength(5);
+    expect(config.triggers.crons.filter(cron => fires(cron, 30, 12))).toHaveLength(1);
   });
 });
 

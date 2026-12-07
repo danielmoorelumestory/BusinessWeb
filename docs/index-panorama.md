@@ -54,6 +54,9 @@ runner 在隔离目录里跑完整流程（腾讯/中证行情 → domestic → 
 ## 定时任务
 
 `.github/workflows/index-panorama.yml`：周一至周五 UTC 12:30（北京时间 20:30），也可手动运行（可选跳过 EPS）。
+GitHub 的定时触发常延迟数小时，所以由 `grid-trading-sync` Worker 在北京时间 20:30 准点调用 `workflow_dispatch` 启动
+（复用 Worker 的 `GITHUB_DISPATCH_TOKEN`，与每日分析同一做法）；工作流自带的定时保留作兜底，兜底那次没有新数据时不提交。
+一次刷新约 15 分钟，之后 Cloudflare Pages 部署几分钟，收盘数据一般北京时间 21:00 前后上线。
 
 - 运行环境固定 `ubuntu-24.04` + Python 3.12：`ubuntu-latest` 已指向 26.04，而 `playwright==1.55.0` 的 `install --with-deps` 不支持该系统（首次手动运行 43836609715 在安装依赖步骤失败）。以后要换系统，先确认 Playwright 版本支持再一起改。
 - 同组 `concurrency` 不并行；`permissions: contents: write`；超时 45 分钟。
