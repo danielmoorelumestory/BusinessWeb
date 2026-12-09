@@ -64,6 +64,7 @@ jobs:
       - name: Test pipeline and page scripts
         run: |
           # 源目录的 data-bundle.js 不入库（只提交 public 那份），部分测试与 runner 门禁需要它作为“上一版”
+          # 固定耗时门槛在 index-panorama-performance.yml 独立执行。
           node scripts/index-panorama-sync.mjs restore
           (cd "$APP" && python -m unittest discover -s tests -p 'test_*.py' && node --test tests/*.cjs)
           node --test scripts/index-panorama-sync.test.mjs

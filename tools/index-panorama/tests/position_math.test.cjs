@@ -649,10 +649,15 @@ test('随机对拍：稀疏、缺口、大量重复值下 p3/p5/p10 与朴素实
   }
 });
 
-// ---------- 真实数据冒烟与效率 ----------
-test('真实 bundle：全部指数对齐、分位在 [0,100] 且 1 位小数、截取在 10 年内，耗时可控', () => {
+// 真实数据校验总是执行；固定耗时门槛由独立性能检查启用。
+test('真实 bundle：全部指数对齐、分位在 [0,100] 且为 1 位小数、截取在 10 年内', (t) => {
+  const checkPerformance = process.env.PANO_CHECK_PERFORMANCE === '1';
   const bundlePath = path.join(__dirname, '..', 'data-bundle.js');
-  if (!fs.existsSync(bundlePath)) return;
+  if (!fs.existsSync(bundlePath)) {
+    assert.ok(!checkPerformance, '性能检查需要 data-bundle.js');
+    t.skip('缺少 data-bundle.js');
+    return;
+  }
   const ctx = { window: {} };
   vm.runInNewContext(fs.readFileSync(bundlePath, 'utf8'), ctx);
   const data = ctx.window.PANO_DATA;
@@ -694,5 +699,6 @@ test('真实 bundle：全部指数对齐、分位在 [0,100] 且 1 位小数、�
     }
   }
   const ms = Date.now() - t0;
-  assert.ok(ms < 3000, `全部指数 build 耗时 ${ms}ms`);
+  t.diagnostic(`${data.indices.length} 只指数构建与校验耗时 ${ms}ms`);
+  if (checkPerformance) assert.ok(ms < 3000, `全部指数构建与校验应低于 3000ms，实际 ${ms}ms`);
 });

@@ -1,0 +1,34 @@
+name: Index panorama performance
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/index-panorama-performance.yml
+      - tools/index-panorama/position-math.js
+      - tools/index-panorama/tests/position_math.test.cjs
+      - tools/index-panorama/bundle-pack.js
+      - public/index-panorama/data-bundle.js
+      - scripts/index-panorama-sync.mjs
+  schedule:
+    # 刷新 bot 使用 GITHUB_TOKEN 推送，不会触发其他工作流。每周用最新数据包跑一次。
+    - cron: '15 14 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  performance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Restore the published data bundle
+        run: node scripts/index-panorama-sync.mjs restore
+      - name: Check the 3-second position calculation budget
+        env:
+          PANO_CHECK_PERFORMANCE: '1'
+        run: node --test --test-name-pattern='^真实 bundle：' tools/index-panorama/tests/position_math.test.cjs
