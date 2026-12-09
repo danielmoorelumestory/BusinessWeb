@@ -196,14 +196,17 @@ test('详情：availability.frequency 在 sources 无声明时生效；sources �
 });
 
 // ---------- 首页 ----------
-test('首页四大盘：count0 暂无、count1 显示最新值+单期、count>=2 显示分位与频率', () => {
+test('首页主要指数：估值格显示观测日，一年分位格区分无观测、单期与有效样本', () => {
   const html = renderHome([S0, S1, S2, S2b, REF, HK]);
   const cards = html.slice(html.indexOf('id="hMain"'), html.indexOf('id="hRank"'));
-  assert.match(cards, /PE 暂无数据/);
-  assert.match(cards, new RegExp('PE 23\\.40（' + LAST + '）· 仅单期·历史样本不足'));
-  assert.doesNotMatch(cards, /（n=1）/);
-  assert.match(cards, /近10年分位 100\.0%（n=1[23] 月频）/);
-  assert.match(cards, /近10年分位 100\.0%（n=260）/);
+  const metric = (label, value, note) =>
+    '<span class="lc-mk">' + label + '</span><span class="lc-mv">' + value +
+    '</span><span class="lc-md">' + note + '</span>';
+  assert.ok(cards.includes(metric('市盈率', '—', '无观测')));
+  assert.ok(cards.includes(metric('市盈率', '23.40<small>倍</small>', LAST)));
+  assert.ok(cards.includes(metric('PE 一年分位', '样本不足', 'n=1 单期')));
+  assert.ok(cards.includes(metric('PE 一年分位', '100.0%', 'n=12 月频')));
+  assert.ok(cards.includes(metric('PE 一年分位', '100.0%', 'n=260')));
 });
 
 test('首页榜单：单期不画分位条/冷热色、排序置后；多样本保持', () => {

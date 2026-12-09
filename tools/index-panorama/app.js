@@ -734,7 +734,8 @@
     $('scrim').hidden = true;
     if (returnFocus) $('navToggle').focus();
   }
-  function isNarrow() { return root.matchMedia ? root.matchMedia('(max-width: 900px)').matches : false; }
+  var narrowNavQuery = root.matchMedia && root.matchMedia('(max-width: 1024px)');
+  function isNarrow() { return !!(narrowNavQuery && narrowNavQuery.matches); }
 
   // ---------- 导入对话框 ----------
   var dialogOpener = null;
@@ -886,8 +887,8 @@
         if (isNarrow() && !state.navOpen) openNav(); else search.focus();
       }
     });
-    if (root.matchMedia) {
-      var mq = root.matchMedia('(max-width: 900px)');
+    if (narrowNavQuery) {
+      var mq = narrowNavQuery;
       var onMq = function () { if (!mq.matches) closeNav(false); };
       if (mq.addEventListener) mq.addEventListener('change', onMq); else if (mq.addListener) mq.addListener(onMq);
     }
