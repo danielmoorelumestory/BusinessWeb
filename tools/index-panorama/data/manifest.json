@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T12:47:56Z",
+ "generatedAt": "2026-12-11T06:34:23Z",
  "mode": "enrich-only",
  "networkAllowed": false,
  "args": {
@@ -11,27 +11,28 @@
   "providers": "domestic,supplemental,original_eps,constituent_fin",
   "no_csi": false,
   "workers": 4,
-  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261210T123318Z/app/reports/round2-coverage.json"
+  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261211T060717Z/app/reports/round2-coverage.json"
  },
  "indices": {
   "000001.SH": {
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 仅单期观测（2026-12-10，中证指数官网 每日指数信息-指数估值），不能生成历史分位",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，1066 个观测（2005-01-06~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3687,
@@ -54,14 +55,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 1066,
@@ -79,9 +80,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -136,9 +137,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -146,9 +147,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -186,9 +187,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -206,9 +207,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -216,9 +217,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -234,23 +235,24 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（蛋卷基金指数估值）日期不同，不视为同日",
     "pe 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "dy 仅单期观测（2026-12-10，蛋卷基金指数估值），不能生成历史分位",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位",
     "eps 为周频数据，1066 个观测（2005-01-06~2026-12-10），分位只按实际观测",
     "roe 为周频数据，368 个观测（2019-11-05~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 516,
@@ -268,19 +270,19 @@
      "last": "2026-12-10"
     },
     "mcap": {
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "eps": {
      "count": 1066,
@@ -298,9 +300,9 @@
      "last": null
     },
     "volume": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "np": {
      "count": 0,
@@ -345,9 +347,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -355,9 +357,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "status": "ok",
@@ -365,9 +367,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "eps": {
      "status": "ok",
@@ -405,9 +407,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "np": {
      "status": "unavailable",
@@ -425,9 +427,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -435,14 +437,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "value": 500,
      "reason": "",
      "rejected": []
@@ -453,23 +455,24 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（蛋卷基金指数估值）日期不同，不视为同日",
     "pe 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "dy 仅单期观测（2026-12-10，蛋卷基金指数估值），不能生成历史分位",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位",
     "eps 为周频数据，803 个观测（2010-06-04~2026-12-10），分位只按实际观测",
     "roe 为周频数据，368 个观测（2019-11-05~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 4014,
+     "count": 4015,
      "first": "2010-06-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4013,
+     "count": 4014,
      "first": "2010-06-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 516,
@@ -487,19 +490,19 @@
      "last": "2026-12-10"
     },
     "mcap": {
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 4013,
+     "count": 4014,
      "first": "2010-06-01",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "eps": {
      "count": 803,
@@ -517,9 +520,9 @@
      "last": null
     },
     "volume": {
-     "count": 4013,
+     "count": 4014,
      "first": "2010-06-01",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "np": {
      "count": 0,
@@ -564,9 +567,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -574,9 +577,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4013,
+     "count": 4014,
      "first": "2010-06-01",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "status": "ok",
@@ -584,9 +587,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "eps": {
      "status": "ok",
@@ -624,9 +627,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 4013,
+     "count": 4014,
      "first": "2010-06-01",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "np": {
      "status": "unavailable",
@@ -644,9 +647,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4014,
+     "count": 4015,
      "first": "2010-06-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -654,14 +657,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4013,
+     "count": 4014,
      "first": "2010-06-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -672,6 +675,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，359 个观测（2019-12-31~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，310 个观测（2020-07-28~2026-12-10），分位只按实际观测",
@@ -679,14 +683,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 1682,
+     "count": 1683,
      "first": "2020-01-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 1681,
+     "count": 1682,
      "first": "2020-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 1562,
@@ -709,14 +713,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 1682,
+     "count": 1683,
      "first": "2020-01-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 1138,
+     "count": 1139,
      "first": "2022-04-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 310,
@@ -734,9 +738,9 @@
      "last": null
     },
     "volume": {
-     "count": 1682,
+     "count": 1683,
      "first": "2020-01-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -791,9 +795,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1682,
+     "count": 1683,
      "first": "2020-01-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -801,9 +805,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1138,
+     "count": 1139,
      "first": "2022-04-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -841,9 +845,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 1682,
+     "count": 1683,
      "first": "2020-01-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -861,9 +865,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 1682,
+     "count": 1683,
      "first": "2020-01-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -871,9 +875,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1681,
+     "count": 1682,
      "first": "2020-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -889,6 +893,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，1066 个观测（2005-01-06~2026-12-10），分位只按实际观测",
@@ -896,14 +901,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -926,14 +931,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 1066,
@@ -951,9 +956,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -1008,9 +1013,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -1018,9 +1023,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -1058,9 +1063,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -1078,9 +1083,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -1088,9 +1093,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -1106,6 +1111,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，1054 个观测（2005-04-11~2026-12-10），分位只按实际观测",
@@ -1113,14 +1119,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -1143,14 +1149,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 1054,
@@ -1168,9 +1174,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -1225,9 +1231,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -1235,9 +1241,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -1275,9 +1281,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -1295,9 +1301,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -1305,9 +1311,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -1323,6 +1329,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，968 个观测（2007-01-17~2026-12-10），分位只按实际观测",
@@ -1330,14 +1337,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -1360,14 +1367,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 968,
@@ -1385,9 +1392,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -1442,9 +1449,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -1452,9 +1459,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -1492,9 +1499,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -1512,9 +1519,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -1522,9 +1529,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -1540,6 +1547,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，591 个观测（2014-10-23~2026-12-10），分位只按实际观测",
@@ -1547,14 +1555,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3509,
@@ -1577,14 +1585,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 591,
@@ -1602,9 +1610,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -1659,9 +1667,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -1669,9 +1677,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -1709,9 +1717,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -1729,9 +1737,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -1739,9 +1747,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -1757,6 +1765,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，999 个观测（2006-06-02~2026-12-10），分位只按实际观测",
@@ -1764,14 +1773,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -1794,14 +1803,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5086,
+     "count": 5087,
      "first": "2006-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 999,
@@ -1819,9 +1828,9 @@
      "last": null
     },
     "volume": {
-     "count": 5085,
+     "count": 5086,
      "first": "2006-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -1876,9 +1885,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5086,
+     "count": 5087,
      "first": "2006-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -1886,9 +1895,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -1926,9 +1935,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5085,
+     "count": 5086,
      "first": "2006-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -1946,9 +1955,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -1956,9 +1965,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -1975,19 +1984,20 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，968 个观测（2007-01-17~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -2010,14 +2020,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 968,
@@ -2035,9 +2045,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -2092,9 +2102,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -2102,9 +2112,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -2142,9 +2152,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -2162,9 +2172,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -2172,9 +2182,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -2192,18 +2202,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2005-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -2226,14 +2237,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -2251,9 +2262,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -2308,9 +2319,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -2318,9 +2329,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -2358,9 +2369,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -2378,9 +2389,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -2388,9 +2399,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -2407,31 +2418,31 @@
    "csiDroppedRows": 0,
    "warnings": [
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "PE 最新 2026-12-09，点位最新 2026-12-10：估值来源（国证指数官网）日期不同，不视为同日",
-    "pe 仅单期观测（2026-12-09，国证指数官网），不能生成历史分位",
-    "pb 仅单期观测（2026-12-09，国证指数官网），不能生成历史分位",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位"
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（国证指数官网）日期不同，不视为同日",
+    "pe 仅单期观测（2026-12-10，国证指数官网），不能生成历史分位",
+    "pb 仅单期观测（2026-12-10，国证指数官网），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 3089,
+     "count": 3090,
      "first": "2014-03-31",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3088,
+     "count": 3089,
      "first": "2014-04-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pb": {
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "dy": {
      "count": 0,
@@ -2439,19 +2450,19 @@
      "last": null
     },
     "mcap": {
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 3089,
+     "count": 3090,
      "first": "2014-03-31",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -2469,9 +2480,9 @@
      "last": null
     },
     "volume": {
-     "count": 3089,
+     "count": 3090,
      "first": "2014-03-31",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -2486,9 +2497,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pb": {
      "status": "ok",
@@ -2496,9 +2507,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "dy": {
      "status": "unavailable",
@@ -2516,9 +2527,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 13,
+     "count": 14,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -2526,9 +2537,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3089,
+     "count": 3090,
      "first": "2014-03-31",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -2536,9 +2547,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -2576,9 +2587,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3089,
+     "count": 3090,
      "first": "2014-03-31",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -2596,9 +2607,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3089,
+     "count": 3090,
      "first": "2014-03-31",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -2606,14 +2617,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3088,
+     "count": 3089,
      "first": "2014-04-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "value": 2000,
      "reason": "",
      "rejected": []
@@ -2840,19 +2851,20 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数）日期不同，不视为同日",
     "股息率仅 24 个近期观测（2026-11-09~2026-12-10），分位不具长期意义",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -2875,14 +2887,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -2900,9 +2912,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -2957,9 +2969,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -2967,9 +2979,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -3007,9 +3019,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -3027,9 +3039,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -3037,9 +3049,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -3056,19 +3068,20 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "股息率仅 24 个近期观测（2026-11-09~2026-12-10），分位不具长期意义",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 3896,
+     "count": 3897,
      "first": "2010-11-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3895,
+     "count": 3896,
      "first": "2010-11-30",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -3091,14 +3104,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3896,
+     "count": 3897,
      "first": "2010-11-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -3116,9 +3129,9 @@
      "last": null
     },
     "volume": {
-     "count": 3896,
+     "count": 3897,
      "first": "2010-11-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -3173,9 +3186,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3896,
+     "count": 3897,
      "first": "2010-11-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -3183,9 +3196,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -3223,9 +3236,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3896,
+     "count": 3897,
      "first": "2010-11-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -3243,9 +3256,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3896,
+     "count": 3897,
      "first": "2010-11-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -3253,9 +3266,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3895,
+     "count": 3896,
      "first": "2010-11-30",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -3274,18 +3287,18 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 0,
@@ -3303,19 +3316,19 @@
      "last": null
     },
     "mcap": {
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -3333,9 +3346,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -3380,9 +3393,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -3390,9 +3403,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -3400,9 +3413,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -3440,9 +3453,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -3460,9 +3473,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -3470,14 +3483,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -3491,18 +3504,18 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 4952,
+     "count": 4953,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4951,
+     "count": 4952,
      "first": "2006-01-25",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 0,
@@ -3520,19 +3533,19 @@
      "last": null
     },
     "mcap": {
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 4952,
+     "count": 4953,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -3550,9 +3563,9 @@
      "last": null
     },
     "volume": {
-     "count": 4952,
+     "count": 4953,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -3597,9 +3610,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -3607,9 +3620,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4952,
+     "count": 4953,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -3617,9 +3630,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -3657,9 +3670,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 4952,
+     "count": 4953,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -3677,9 +3690,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4952,
+     "count": 4953,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -3687,14 +3700,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4951,
+     "count": 4952,
      "first": "2006-01-25",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -3708,18 +3721,18 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 0,
@@ -3737,19 +3750,19 @@
      "last": null
     },
     "mcap": {
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -3767,9 +3780,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -3814,9 +3827,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -3824,9 +3837,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -3834,9 +3847,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -3874,9 +3887,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -3894,9 +3907,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -3904,9 +3917,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -3927,18 +3940,18 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5072,
+     "count": 5073,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5071,
+     "count": 5072,
      "first": "2006-01-25",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 0,
@@ -3956,19 +3969,19 @@
      "last": null
     },
     "mcap": {
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 5072,
+     "count": 5073,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -3986,9 +3999,9 @@
      "last": null
     },
     "volume": {
-     "count": 5072,
+     "count": 5073,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -4033,9 +4046,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -4043,9 +4056,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5072,
+     "count": 5073,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -4053,9 +4066,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -4093,9 +4106,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5072,
+     "count": 5073,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -4113,9 +4126,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5072,
+     "count": 5073,
      "first": "2006-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -4123,14 +4136,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5071,
+     "count": 5072,
      "first": "2006-01-25",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -4143,19 +4156,20 @@
    "warnings": [
     "中证与腾讯成交额存在>2%差异（最大10.1%，5327个共同日）",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数）日期不同，不视为同日",
     "股息率仅 24 个近期观测（2026-11-09~2026-12-10），分位不具长期意义",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3687,
@@ -4178,14 +4192,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -4203,9 +4217,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -4260,9 +4274,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -4270,9 +4284,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -4310,9 +4324,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -4330,9 +4344,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -4340,9 +4354,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -4360,19 +4374,20 @@
    "warnings": [
     "中证与腾讯成交额存在>2%差异（最大85.8%，5327个共同日）",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数）日期不同，不视为同日",
     "股息率仅 24 个近期观测（2026-11-09~2026-12-10），分位不具长期意义",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3683,
@@ -4420,9 +4435,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -4527,9 +4542,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -4547,9 +4562,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -4557,9 +4572,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -4578,18 +4593,18 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-09，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5229,
+     "count": 5230,
      "first": "2005-06-08",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5228,
+     "count": 5229,
      "first": "2005-06-09",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 0,
@@ -4607,19 +4622,19 @@
      "last": null
     },
     "mcap": {
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
-     "count": 5229,
+     "count": 5230,
      "first": "2005-06-08",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -4637,9 +4652,9 @@
      "last": null
     },
     "volume": {
-     "count": 5229,
+     "count": 5230,
      "first": "2005-06-08",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -4684,9 +4699,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 3,
+     "count": 4,
      "first": "2026-12-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "amt": {
      "status": "ok",
@@ -4694,9 +4709,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5229,
+     "count": 5230,
      "first": "2005-06-08",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -4704,9 +4719,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -4744,9 +4759,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5229,
+     "count": 5230,
      "first": "2005-06-08",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -4764,9 +4779,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5229,
+     "count": 5230,
      "first": "2005-06-08",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -4774,9 +4789,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5228,
+     "count": 5229,
      "first": "2005-06-09",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -4794,6 +4809,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，902 个观测（2008-05-28~2026-12-10），分位只按实际观测",
@@ -4801,14 +4817,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -4831,14 +4847,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 902,
@@ -4856,9 +4872,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -4913,9 +4929,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -4923,9 +4939,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -4963,9 +4979,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -4983,9 +4999,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -4993,9 +5009,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -5011,20 +5027,21 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，368 个观测（2019-11-05~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 4237,
+     "count": 4238,
      "first": "2009-07-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4236,
+     "count": 4237,
      "first": "2009-07-06",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -5047,14 +5064,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 4237,
+     "count": 4238,
      "first": "2009-07-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -5072,9 +5089,9 @@
      "last": null
     },
     "volume": {
-     "count": 4237,
+     "count": 4238,
      "first": "2009-07-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -5129,9 +5146,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4237,
+     "count": 4238,
      "first": "2009-07-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -5139,9 +5156,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -5179,9 +5196,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 4237,
+     "count": 4238,
      "first": "2009-07-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -5199,9 +5216,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4237,
+     "count": 4238,
      "first": "2009-07-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -5209,9 +5226,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4236,
+     "count": 4237,
      "first": "2009-07-06",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -5227,6 +5244,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，630 个观测（2014-01-02~2026-12-10），分位只按实际观测",
@@ -5234,14 +5252,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3087,
@@ -5264,14 +5282,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 630,
@@ -5289,9 +5307,9 @@
      "last": null
     },
     "volume": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -5346,9 +5364,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -5356,9 +5374,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -5396,9 +5414,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -5416,9 +5434,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -5426,9 +5444,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -5444,6 +5462,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，653 个观测（2013-07-15~2026-12-10），分位只按实际观测",
@@ -5451,14 +5470,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2813,
@@ -5481,14 +5500,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 653,
@@ -5506,9 +5525,9 @@
      "last": null
     },
     "volume": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -5563,9 +5582,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -5573,9 +5592,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -5613,9 +5632,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -5633,9 +5652,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -5643,9 +5662,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -5661,6 +5680,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，653 个观测（2013-07-15~2026-12-10），分位只按实际观测",
@@ -5668,14 +5688,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2813,
@@ -5698,14 +5718,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 653,
@@ -5723,9 +5743,9 @@
      "last": null
     },
     "volume": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -5780,9 +5800,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -5790,9 +5810,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -5830,9 +5850,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -5850,9 +5870,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -5860,9 +5880,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -5878,20 +5898,21 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，369 个观测（2019-11-01~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2941,
@@ -5914,14 +5935,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -5939,9 +5960,9 @@
      "last": null
     },
     "volume": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -5996,9 +6017,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -6006,9 +6027,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -6046,9 +6067,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -6066,9 +6087,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -6076,9 +6097,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -6094,6 +6115,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "eps 为周频数据，690 个观测（2012-09-28~2026-12-10），分位只按实际观测",
@@ -6101,14 +6123,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 3627,
+     "count": 3628,
      "first": "2012-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3626,
+     "count": 3627,
      "first": "2012-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -6131,14 +6153,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3627,
+     "count": 3628,
      "first": "2012-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 690,
@@ -6156,9 +6178,9 @@
      "last": null
     },
     "volume": {
-     "count": 3627,
+     "count": 3628,
      "first": "2012-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -6213,9 +6235,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3627,
+     "count": 3628,
      "first": "2012-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -6223,9 +6245,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -6263,9 +6285,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3627,
+     "count": 3628,
      "first": "2012-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -6283,9 +6305,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3627,
+     "count": 3628,
      "first": "2012-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -6293,9 +6315,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3626,
+     "count": 3627,
      "first": "2012-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -6313,18 +6335,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数（蛋卷 SH000986 历史停更于 2018-07-16，不作最新数据）；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -6347,14 +6370,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -6372,9 +6395,9 @@
      "last": null
     },
     "volume": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -6429,9 +6452,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -6439,9 +6462,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -6479,9 +6502,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -6499,9 +6522,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -6509,9 +6532,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -6529,18 +6552,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数（蛋卷 SH000987 历史停更于 2018-07-04，不作最新数据）；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -6563,14 +6587,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -6588,9 +6612,9 @@
      "last": null
     },
     "volume": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -6645,9 +6669,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -6655,9 +6679,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -6695,9 +6719,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -6715,9 +6739,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -6725,9 +6749,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -6745,18 +6769,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -6779,14 +6804,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -6804,9 +6829,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -6861,9 +6886,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -6871,9 +6896,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -6911,9 +6936,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -6931,9 +6956,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -6941,9 +6966,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -6960,20 +6985,21 @@
    "csiDroppedRows": 0,
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，369 个观测（2019-10-29~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -6996,14 +7022,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -7021,9 +7047,9 @@
      "last": null
     },
     "volume": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -7078,9 +7104,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -7088,9 +7114,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -7128,9 +7154,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -7148,9 +7174,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -7158,9 +7184,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -7178,18 +7204,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数（蛋卷 SH000990 历史停更于 2019-04-26，不作最新数据）；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -7212,14 +7239,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -7237,9 +7264,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -7294,9 +7321,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -7304,9 +7331,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -7344,9 +7371,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -7364,9 +7391,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -7374,9 +7401,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -7393,20 +7420,21 @@
    "csiDroppedRows": 0,
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，368 个观测（2019-11-05~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -7429,14 +7457,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -7454,9 +7482,9 @@
      "last": null
     },
     "volume": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -7511,9 +7539,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -7521,9 +7549,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -7561,9 +7589,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -7581,9 +7609,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -7591,9 +7619,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -7611,18 +7639,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -7645,14 +7674,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -7670,9 +7699,9 @@
      "last": null
     },
     "volume": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -7727,9 +7756,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -7737,9 +7766,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -7777,9 +7806,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -7797,9 +7826,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -7807,9 +7836,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -7826,20 +7855,21 @@
    "csiDroppedRows": 0,
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，388 个观测（2019-06-20~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -7862,14 +7892,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -7887,9 +7917,9 @@
      "last": null
     },
     "volume": {
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -7944,9 +7974,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -7954,9 +7984,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -7994,9 +8024,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3730,
+     "count": 3731,
      "first": "2011-08-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -8014,9 +8044,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 4113,
+     "count": 4114,
      "first": "2010-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -8024,9 +8054,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4112,
+     "count": 4113,
      "first": "2010-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -8044,18 +8074,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -8078,14 +8109,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -8103,9 +8134,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -8160,9 +8191,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -8170,9 +8201,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -8210,9 +8241,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -8230,9 +8261,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -8240,9 +8271,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -8260,18 +8291,19 @@
    "warnings": [
     "剔除价格缓存中 2 个非交易日伪行：2010-01-01, 2018-06-18",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -8294,14 +8326,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -8319,9 +8351,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -8376,9 +8408,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -8386,9 +8418,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -8426,9 +8458,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -8446,9 +8478,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -8456,9 +8488,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -11056,18 +11088,19 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2757,
+     "count": 2758,
      "first": "2015-08-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2813,
@@ -11090,14 +11123,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -11115,9 +11148,9 @@
      "last": null
     },
     "volume": {
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -11172,9 +11205,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -11182,9 +11215,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -11222,9 +11255,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -11242,9 +11275,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -11252,9 +11285,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2757,
+     "count": 2758,
      "first": "2015-08-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -11487,20 +11520,21 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2757,
+     "count": 2758,
      "first": "2015-08-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2813,
@@ -11523,14 +11557,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -11548,9 +11582,9 @@
      "last": null
     },
     "volume": {
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -11605,9 +11639,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -11615,9 +11649,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -11655,9 +11689,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -11675,9 +11709,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2758,
+     "count": 2759,
      "first": "2015-08-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -11685,9 +11719,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2757,
+     "count": 2758,
      "first": "2015-08-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -12133,20 +12167,21 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，369 个观测（2019-10-29~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2791,
+     "count": 2792,
      "first": "2015-06-17",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2792,
@@ -12169,14 +12204,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -12194,9 +12229,9 @@
      "last": null
     },
     "volume": {
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -12251,9 +12286,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -12261,9 +12296,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2432,
+     "count": 2433,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -12301,9 +12336,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -12321,9 +12356,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -12331,9 +12366,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2791,
+     "count": 2792,
      "first": "2015-06-17",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -12564,20 +12599,21 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位",
     "roe 为周频数据，369 个观测（2019-10-29~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2791,
+     "count": 2792,
      "first": "2015-06-17",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2792,
@@ -12600,14 +12636,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2430,
+     "count": 2431,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -12625,9 +12661,9 @@
      "last": null
     },
     "volume": {
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -12682,9 +12718,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -12692,9 +12728,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2430,
+     "count": 2431,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -12732,9 +12768,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -12752,9 +12788,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2792,
+     "count": 2793,
      "first": "2015-06-16",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -12762,9 +12798,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2791,
+     "count": 2792,
      "first": "2015-06-17",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -12781,18 +12817,19 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -12815,14 +12852,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2431,
+     "count": 2432,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -12840,9 +12877,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -12897,9 +12934,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -12907,9 +12944,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2431,
+     "count": 2432,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -12947,9 +12984,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -12967,9 +13004,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -12977,9 +13014,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -13211,18 +13248,19 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 3689,
@@ -13245,14 +13283,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2431,
+     "count": 2432,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -13270,9 +13308,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -13327,9 +13365,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -13337,9 +13375,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2431,
+     "count": 2432,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -13377,9 +13415,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -13397,9 +13435,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -13407,9 +13445,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5327,
+     "count": 5328,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -13426,18 +13464,19 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2941,
@@ -13460,14 +13499,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2430,
+     "count": 2431,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -13485,9 +13524,9 @@
      "last": null
     },
     "volume": {
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -13542,9 +13581,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -13552,9 +13591,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2430,
+     "count": 2431,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -13592,9 +13631,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -13612,9 +13651,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2753,
+     "count": 2754,
      "first": "2015-08-11",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -13622,9 +13661,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2752,
+     "count": 2753,
      "first": "2015-08-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -14072,18 +14111,19 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（中证指数官网）日期不同，不视为同日",
     "mcap 仅单期观测（2026-12-10，中证指数官网·指数特征），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 2763,
+     "count": 2764,
      "first": "2015-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2762,
+     "count": 2763,
      "first": "2015-07-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 2776,
@@ -14106,14 +14146,14 @@
      "last": "2026-12-10"
     },
     "amt": {
-     "count": 2763,
+     "count": 2764,
      "first": "2015-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2430,
+     "count": 2431,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -14131,9 +14171,9 @@
      "last": null
     },
     "volume": {
-     "count": 2763,
+     "count": 2764,
      "first": "2015-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -14188,9 +14228,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2763,
+     "count": 2764,
      "first": "2015-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -14198,9 +14238,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2430,
+     "count": 2431,
      "first": "2016-12-07",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -14238,9 +14278,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2763,
+     "count": 2764,
      "first": "2015-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -14258,9 +14298,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2763,
+     "count": 2764,
      "first": "2015-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -14268,9 +14308,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2762,
+     "count": 2763,
      "first": "2015-07-29",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
@@ -14286,19 +14326,20 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
-    "pb 为周频数据，517 个观测（2016-12-09~2026-12-09），分位只按实际观测",
-    "roe 为周频数据，368 个观测（2019-11-05~2026-12-09），分位只按实际观测"
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（恒生指数公司官网·每日指数报告 idx_*.csv）日期不同，不视为同日",
+    "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
+    "roe 为周频数据，368 个观测（2019-11-05~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5408,
+     "count": 5409,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5407,
+     "count": 5408,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 49,
@@ -14306,9 +14347,9 @@
      "last": "2026-12-10"
     },
     "pb": {
-     "count": 517,
-     "first": "2016-12-09",
-     "last": "2026-12-09"
+     "count": 516,
+     "first": "2016-12-12",
+     "last": "2026-12-10"
     },
     "dy": {
      "count": 49,
@@ -14321,9 +14362,9 @@
      "last": null
     },
     "amt": {
-     "count": 48,
+     "count": 49,
      "first": "2026-10-02",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "count": 0,
@@ -14338,7 +14379,7 @@
     "roe": {
      "count": 368,
      "first": "2019-11-05",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "bps": {
      "count": 0,
@@ -14373,9 +14414,9 @@
      "frequency": "weekly",
      "unit": "倍",
      "reason": "",
-     "count": 517,
-     "first": "2016-12-09",
-     "last": "2026-12-09"
+     "count": 516,
+     "first": "2016-12-12",
+     "last": "2026-12-10"
     },
     "dy": {
      "status": "ok",
@@ -14403,9 +14444,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 48,
+     "count": 49,
      "first": "2026-10-02",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "status": "unavailable",
@@ -14435,7 +14476,7 @@
      "reason": "",
      "count": 368,
      "first": "2019-11-05",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "bps": {
      "status": "unavailable",
@@ -14473,9 +14514,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5408,
+     "count": 5409,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -14483,14 +14524,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5407,
+     "count": 5408,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 95,
      "reason": "",
      "rejected": []
@@ -14501,6 +14542,7 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（蛋卷基金指数估值）日期不同，不视为同日",
     "pe 为周频数据，330 个观测（2020-07-27~2026-12-10），分位只按实际观测",
     "pb 为周频数据，330 个观测（2020-07-27~2026-12-10），分位只按实际观测",
     "dy 仅单期观测（2026-12-10，蛋卷基金指数估值），不能生成历史分位",
@@ -14508,14 +14550,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 1571,
+     "count": 1572,
      "first": "2020-07-27",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 1570,
+     "count": 1571,
      "first": "2020-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 330,
@@ -14538,9 +14580,9 @@
      "last": null
     },
     "amt": {
-     "count": 48,
+     "count": 49,
      "first": "2026-10-02",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "count": 0,
@@ -14620,9 +14662,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 48,
+     "count": 49,
      "first": "2026-10-02",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "status": "unavailable",
@@ -14690,9 +14732,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 1571,
+     "count": 1572,
      "first": "2020-07-27",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -14700,14 +14742,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1570,
+     "count": 1571,
      "first": "2020-07-28",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 50,
      "reason": "",
      "rejected": []
@@ -14718,19 +14760,20 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
-    "pb 为周频数据，517 个观测（2016-12-09~2026-12-09），分位只按实际观测",
-    "roe 为周频数据，369 个观测（2019-11-01~2026-12-09），分位只按实际观测"
+    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（恒生指数公司官网·每日指数报告 idx_*.csv）日期不同，不视为同日",
+    "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
+    "roe 为周频数据，369 个观测（2019-11-01~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5406,
+     "count": 5407,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5405,
+     "count": 5406,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 49,
@@ -14738,9 +14781,9 @@
      "last": "2026-12-10"
     },
     "pb": {
-     "count": 517,
-     "first": "2016-12-09",
-     "last": "2026-12-09"
+     "count": 516,
+     "first": "2016-12-12",
+     "last": "2026-12-10"
     },
     "dy": {
      "count": 49,
@@ -14753,9 +14796,9 @@
      "last": null
     },
     "amt": {
-     "count": 48,
+     "count": 49,
      "first": "2026-10-02",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "count": 0,
@@ -14770,7 +14813,7 @@
     "roe": {
      "count": 369,
      "first": "2019-11-01",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "bps": {
      "count": 0,
@@ -14805,9 +14848,9 @@
      "frequency": "weekly",
      "unit": "倍",
      "reason": "",
-     "count": 517,
-     "first": "2016-12-09",
-     "last": "2026-12-09"
+     "count": 516,
+     "first": "2016-12-12",
+     "last": "2026-12-10"
     },
     "dy": {
      "status": "ok",
@@ -14835,9 +14878,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 48,
+     "count": 49,
      "first": "2026-10-02",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "turn": {
      "status": "unavailable",
@@ -14867,7 +14910,7 @@
      "reason": "",
      "count": 369,
      "first": "2019-11-01",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "bps": {
      "status": "unavailable",
@@ -14905,9 +14948,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5406,
+     "count": 5407,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -14915,14 +14958,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5405,
+     "count": 5406,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 50,
      "reason": "",
      "rejected": []
@@ -14933,22 +14976,22 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
-    "PE 最新 2026-12-04，点位最新 2026-12-09：估值来源（WSJ Market Data · P/Es & Yields on Major Indexes）日期不同，不视为同日",
+    "PE 最新 2026-12-04，点位最新 2026-12-10：估值来源（WSJ Market Data · P/Es & Yields on Major Indexes）日期不同，不视为同日",
     "pe 仅单期观测（2026-12-04，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
-    "pb 为周频数据，517 个观测（2016-12-09~2026-12-09），分位只按实际观测",
+    "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
     "dy 仅单期观测（2026-12-04，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
-    "roe 为周频数据，419 个观测（2018-11-06~2026-12-09），分位只按实际观测"
+    "roe 为周频数据，419 个观测（2018-11-06~2026-12-10），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5522,
+     "count": 5523,
      "first": "2005-01-03",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "chg": {
-     "count": 5521,
+     "count": 5522,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pe": {
      "count": 4,
@@ -14956,9 +14999,9 @@
      "last": "2026-12-04"
     },
     "pb": {
-     "count": 517,
-     "first": "2016-12-09",
-     "last": "2026-12-09"
+     "count": 516,
+     "first": "2016-12-12",
+     "last": "2026-12-10"
     },
     "dy": {
      "count": 4,
@@ -14988,7 +15031,7 @@
     "roe": {
      "count": 419,
      "first": "2018-11-06",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "bps": {
      "count": 0,
@@ -15023,9 +15066,9 @@
      "frequency": "weekly",
      "unit": "倍",
      "reason": "",
-     "count": 517,
-     "first": "2016-12-09",
-     "last": "2026-12-09"
+     "count": 516,
+     "first": "2016-12-12",
+     "last": "2026-12-10"
     },
     "dy": {
      "status": "ok",
@@ -15085,7 +15128,7 @@
      "reason": "",
      "count": 419,
      "first": "2018-11-06",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "bps": {
      "status": "unavailable",
@@ -15123,9 +15166,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5522,
+     "count": 5523,
      "first": "2005-01-03",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "chg": {
      "status": "ok",
@@ -15133,9 +15176,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5521,
+     "count": 5522,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "componentNum": {
      "status": "unavailable",
@@ -15159,14 +15202,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5520,
+     "count": 5521,
      "first": "2005-01-03",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "chg": {
-     "count": 5519,
+     "count": 5520,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pe": {
      "count": 0,
@@ -15341,9 +15384,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5520,
+     "count": 5521,
      "first": "2005-01-03",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "chg": {
      "status": "ok",
@@ -15351,15 +15394,15 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5519,
+     "count": 5520,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-09",
-     "value": 3387,
+     "date": "2026-12-10",
+     "value": 3385,
      "reason": "",
      "rejected": []
     }
@@ -15370,24 +15413,24 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 蛋卷估值列表（63 项）不含道琼斯工业指数，pb/roe 无公开匿名同指数来源。；supplemental: WSJ/Nasdaq 公开页不提供指数 PB；S&P DJI 官网与 eps 表 403（不绕过）",
-    "pe 仅单期观测（2026-12-09，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
-    "dy 仅单期观测（2026-12-09，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位"
+    "pe 仅单期观测（2026-12-10，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
+    "dy 仅单期观测（2026-12-10，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5523,
+     "count": 5524,
      "first": "2005-01-03",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "chg": {
-     "count": 5522,
+     "count": 5523,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pe": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pb": {
      "count": 0,
@@ -15395,9 +15438,9 @@
      "last": null
     },
     "dy": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "mcap": {
      "count": 0,
@@ -15447,9 +15490,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "pb": {
      "status": "unavailable",
@@ -15467,9 +15510,9 @@
      "frequency": "single",
      "unit": "%",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "mcap": {
      "status": "unavailable",
@@ -15557,9 +15600,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5523,
+     "count": 5524,
      "first": "2005-01-03",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "chg": {
      "status": "ok",
@@ -15567,9 +15610,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5522,
+     "count": 5523,
      "first": "2005-01-04",
-     "last": "2026-12-09"
+     "last": "2026-12-10"
     },
     "componentNum": {
      "status": "unavailable",
@@ -22222,51 +22265,53 @@
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
-   "retrievedAt": "2026-12-10T12:44:45Z",
+   "retrievedAt": "2026-12-11T06:31:08Z",
    "codes": 103,
    "okFields": 179,
-   "errors": [],
+   "errors": [
+    "csi_pe_930743.json: https://www.csindex.com.cn/csindex-home/perf/indexCsiDsPe?indexCode=930743 -> TimeoutError: The read operation timed out"
+   ],
    "rejected": [],
    "unknownCodes": []
   },
   "supplemental": {
    "status": "ok",
    "path": "data/providers/supplemental.json",
-   "retrievedAt": "2026-12-10T12:44:45Z",
+   "retrievedAt": "2026-12-11T06:31:09Z",
    "codes": 103,
    "okFields": 77,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_pe/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_dy/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}"
    ],
@@ -22276,7 +22321,7 @@
   "original_eps": {
    "status": "ok",
    "path": "data/providers/original_eps.json",
-   "retrievedAt": "2026-12-10T12:45:45.194Z",
+   "retrievedAt": "2026-12-11T06:32:32.488Z",
    "codes": 103,
    "okFields": 15,
    "errors": [],
@@ -22286,7 +22331,7 @@
   "constituent_fin": {
    "status": "ok",
    "path": "data/providers/constituent_fin.json",
-   "retrievedAt": "2026-12-10T12:47:56Z",
+   "retrievedAt": "2026-12-11T06:34:23Z",
    "codes": 1,
    "okFields": 2,
    "errors": [],
@@ -22294,10 +22339,10 @@
    "unknownCodes": []
   }
  },
- "asOf": "2026-12-10",
- "bundleBytes": 40888127,
+ "asOf": "2026-12-11",
+ "bundleBytes": 40897908,
  "globalWarnings": [
-  "点位最新 2026-12-10（腾讯证券）；估值最新 PE 2026-12-10，PB 2026-12-10，DY 2026-12-10；各字段日期独立，不视为同日",
+  "点位最新 2026-12-11（腾讯证券）；估值最新 PE 2026-12-10，PB 2026-12-10，DY 2026-12-10；各字段日期独立，不视为同日",
   "bps 尚无任何指数有可靠数据，为 null，可用 CSV 导入补充",
   "部分指数有数据的字段：pe 97/103、pb 60/103、dy 96/103、mcap 97/103、turn 76/103、eps 15/103、roe 28/103、amt 99/103、volume 77/103、np 1/103；其余为 null（原因见各指数 availability）"
  ]
