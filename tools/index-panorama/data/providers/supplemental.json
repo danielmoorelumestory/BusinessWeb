@@ -1,7 +1,7 @@
 {
  "provider": "supplemental",
- "retrievedAt": "2026-12-11T12:43:46Z",
- "builtAt": "2026-12-11T12:44:49Z",
+ "retrievedAt": "2026-12-12T06:14:31Z",
+ "builtAt": "2026-12-12T06:15:32Z",
  "asOf": "2026-12-11",
  "series": {
   "000001.SH": {
@@ -140,7 +140,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       232766.33,
@@ -156,7 +157,8 @@
       226952.19,
       228831.68,
       226754.02,
-      229401.97
+      229401.97,
+      227045.02
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -224,7 +226,7 @@
    },
    "componentNum": {
     "value": 500,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399001",
@@ -249,7 +251,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       125537.59,
@@ -265,7 +268,8 @@
       122461.22,
       123229.36,
       122053.34,
-      123513.24
+      123513.24,
+      122245.05
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -297,7 +301,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       71779.43,
@@ -313,7 +318,8 @@
       69397.02,
       68962.61,
       68056.63,
-      69078.47
+      69078.47,
+      68359.16
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -381,7 +387,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399006",
@@ -406,7 +412,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       40991.24,
@@ -422,7 +429,8 @@
       39773.86,
       39465.59,
       38909.26,
-      39500.55
+      39500.55,
+      39122.19
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1406,7 +1414,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       163394.86,
@@ -1422,7 +1431,8 @@
       154873.19,
       157766.33,
       156312.42,
-      158423.37
+      158423.37,
+      157882.47
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1490,7 +1500,7 @@
    },
    "componentNum": {
     "value": 2000,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399303",
@@ -1515,7 +1525,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       85193.17,
@@ -1531,7 +1542,8 @@
       80724.21,
       82176.35,
       81371.09,
-      82469.87
+      82469.87,
+      82005.64
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1854,13 +1866,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       128340.89,
       128651.13,
       127370.22,
-      128749.86
+      128749.86,
+      127573.91
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1928,7 +1942,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399004",
@@ -1943,13 +1957,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       68939.43,
       68828.83,
       68068.22,
-      68842.29
+      68842.29,
+      68303.39
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1971,13 +1987,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       67284.12,
       67833.8,
       67314.11,
-      67990.7
+      67990.7,
+      67121.93
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2045,7 +2063,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399005",
@@ -2060,13 +2078,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       35056.04,
       35295.42,
       35017.93,
-      35366.66
+      35366.66,
+      34854.74
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2088,13 +2108,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       357145.75,
       361770.52,
       358188.24,
-      362899.97
+      362899.97,
+      360364.74
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2162,7 +2184,7 @@
    },
    "componentNum": {
     "value": 0,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399106",
@@ -2177,13 +2199,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       357145.75,
       361770.52,
       358188.24,
-      362899.97
+      362899.97,
+      360364.74
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2205,13 +2229,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       128340.89,
       128651.13,
       127370.22,
-      128749.86
+      128749.86,
+      127573.91
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2279,7 +2305,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399330",
@@ -2294,13 +2320,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       68939.43,
       68828.83,
       68068.22,
-      68842.29
+      68842.29,
+      68303.39
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2504,13 +2532,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       124948.3,
       126674.05,
       125527.93,
-      127001.76
+      127001.76,
+      126177.08
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2578,7 +2608,7 @@
    },
    "componentNum": {
     "value": 0,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399101",
@@ -2593,13 +2623,15 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       112236.37,
       113763.19,
       112717.71,
-      114025.42
+      114025.42,
+      113290.94
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -8102,7 +8134,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       568.26,
@@ -8153,7 +8186,8 @@
       663.21,
       603.74,
       565.19,
-      574.49
+      574.49,
+      733.89
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -8166,9 +8200,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-11"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -8552,7 +8584,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       267.78,
@@ -8603,7 +8636,8 @@
       592.57,
       532.7,
       384.4,
-      466.77
+      466.77,
+      630.74
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -8616,9 +8650,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-11"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -9128,7 +9160,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       378.46,
@@ -9179,7 +9212,8 @@
       606.61,
       565.86,
       467.78,
-      503.16
+      503.16,
+      701.18
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -9192,9 +9226,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-11"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -9494,13 +9526,15 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
      ],
      "v": [
       23.25,
       20.31,
       20.03,
-      21.09
+      21.09,
+      20.1
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -9530,13 +9564,15 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
      ],
      "v": [
       1.09,
       1.16,
       1.2,
-      1.17
+      1.17,
+      1.2
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -20749,7 +20785,7 @@
    },
    "componentNum": {
     "value": 3385,
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": {
      "label": "Nasdaq Global Indexes 官方指数页",
      "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
@@ -20842,7 +20878,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       20.3,
@@ -20859,7 +20896,8 @@
       19.58,
       19.57,
       19.57,
-      18.96
+      18.96,
+      18.9
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -20900,7 +20938,8 @@
       "2026-12-04",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "v": [
       1.52,
@@ -20917,7 +20956,8 @@
       1.6,
       1.6,
       1.57,
-      1.62
+      1.62,
+      1.63
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -23457,27 +23497,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23487,12 +23512,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23507,6 +23537,21 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
@@ -23517,12 +23562,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23532,27 +23577,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23562,7 +23587,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23577,12 +23612,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23592,12 +23627,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -23618,8 +23658,8 @@
  ],
  "mode": "online",
  "lastOnline": {
-  "retrievedAt": "2026-12-11T12:43:46Z",
-  "finishedAt": "2026-12-11T12:44:49Z",
+  "retrievedAt": "2026-12-12T06:14:31Z",
+  "finishedAt": "2026-12-12T06:15:31Z",
   "errorCount": 33
  }
 }

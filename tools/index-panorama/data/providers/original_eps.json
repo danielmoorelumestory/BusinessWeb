@@ -1,13 +1,13 @@
 {
  "provider": "original_eps",
- "retrievedAt": "2026-12-11T12:45:04.331Z",
- "builtAt": "2026-12-11T12:46:32Z",
+ "retrievedAt": "2026-12-12T06:15:44.689Z",
+ "builtAt": "2026-12-12T06:17:06Z",
  "asOf": "2026-12-11",
  "mode": "cache",
  "sourceLabel": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
  "sourceUrl": "https://lishenqi.vip/#/panorama",
  "capture": {
-  "capturedAt": "2026-12-11T12:45:04.331Z",
+  "capturedAt": "2026-12-12T06:15:44.689Z",
   "page": "https://lishenqi.vip/",
   "range": "all",
   "via": "PANO_IX.series(code,'all',PANO_IX.FIELDS) → Cloud.call('lsqSiteAdmin',{action:'ixSeries'})",
@@ -2449,7 +2449,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000001.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1210 个（2002-01-10~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000001.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1210 个（2002-01-10~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000001.SH",
       "origName": "上证指数",
       "range": "all",
@@ -2461,7 +2461,7 @@
       "rawSampleCount": 1210,
       "rawFirstDate": "2002-01-10",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -4901,7 +4901,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('399001.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1210 个（2002-01-10~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('399001.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1210 个（2002-01-10~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "399001.SZ",
       "origName": "深证成指",
       "range": "all",
@@ -4913,7 +4913,7 @@
       "rawSampleCount": 1210,
       "rawFirstDate": "2002-01-10",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -6539,7 +6539,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('399006.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 803 个（2010-06-07~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('399006.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 803 个（2010-06-07~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "399006.SZ",
       "origName": "创业板指",
       "range": "all",
@@ -6551,7 +6551,7 @@
       "rawSampleCount": 803,
       "rawFirstDate": "2010-06-07",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -7193,7 +7193,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000688.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 311 个（2020-07-22~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000688.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 311 个（2020-07-22~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000688.SH",
       "origName": "科创50",
       "range": "all",
@@ -7205,7 +7205,7 @@
       "rawSampleCount": 311,
       "rawFirstDate": "2020-07-22",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -9455,7 +9455,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000016.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1115 个（2004-01-05~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000016.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1115 个（2004-01-05~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000016.SH",
       "origName": "上证50",
       "range": "all",
@@ -9467,7 +9467,7 @@
       "rawSampleCount": 1115,
       "rawFirstDate": "2004-01-05",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -11595,7 +11595,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000300.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1054 个（2005-04-12~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000300.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1054 个（2005-04-12~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000300.SH",
       "origName": "沪深300",
       "range": "all",
@@ -11607,7 +11607,7 @@
       "rawSampleCount": 1054,
       "rawFirstDate": "2005-04-12",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -13563,7 +13563,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000905.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 968 个（2007-01-18~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000905.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 968 个（2007-01-18~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000905.SH",
       "origName": "中证500",
       "range": "all",
@@ -13575,7 +13575,7 @@
       "rawSampleCount": 968,
       "rawFirstDate": "2007-01-18",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -14779,7 +14779,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000852.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 592 个（2014-10-17~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000852.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 592 个（2014-10-17~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000852.SH",
       "origName": "中证1000",
       "range": "all",
@@ -14791,7 +14791,7 @@
       "rawSampleCount": 592,
       "rawFirstDate": "2014-10-17",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -16811,7 +16811,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000903.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1000 个（2006-05-29~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000903.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 1000 个（2006-05-29~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000903.SH",
       "origName": "中证100",
       "range": "all",
@@ -16823,7 +16823,7 @@
       "rawSampleCount": 1000,
       "rawFirstDate": "2006-05-29",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -18779,7 +18779,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000906.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 968 个（2007-01-18~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000906.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 968 个（2007-01-18~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000906.SH",
       "origName": "中证800",
       "range": "all",
@@ -18791,7 +18791,7 @@
       "rawSampleCount": 968,
       "rawFirstDate": "2007-01-18",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -20819,7 +20819,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000922.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 902 个（2008-05-29~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000922.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 902 个（2008-05-29~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000922.SH",
       "origName": "中证红利",
       "range": "all",
@@ -20831,7 +20831,7 @@
       "rawSampleCount": 902,
       "rawFirstDate": "2008-05-29",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -22130,7 +22130,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('399967.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 631 个（2013-12-26~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('399967.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 631 个（2013-12-26~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "399967.SZ",
       "origName": "中证军工",
       "range": "all",
@@ -22142,7 +22142,7 @@
       "rawSampleCount": 631,
       "rawFirstDate": "2013-12-26",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -23468,7 +23468,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('399975.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 653 个（2013-07-16~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('399975.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 653 个（2013-07-16~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "399975.SZ",
       "origName": "证券公司",
       "range": "all",
@@ -23480,7 +23480,7 @@
       "rawSampleCount": 653,
       "rawFirstDate": "2013-07-16",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -24806,7 +24806,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('399986.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 653 个（2013-07-16~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('399986.SZ','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 653 个（2013-07-16~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "399986.SZ",
       "origName": "中证银行",
       "range": "all",
@@ -24818,7 +24818,7 @@
       "rawSampleCount": 653,
       "rawFirstDate": "2013-07-16",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }
@@ -26235,7 +26235,7 @@
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
       "url": "https://lishenqi.vip/#/panorama",
       "unit": "元",
-      "method": "原站页面只读调用 PANO_IX.series('000827.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 690 个（2012-10-08~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-11T12:45:04.331Z",
+      "method": "原站页面只读调用 PANO_IX.series('000827.SH','all')（云函数 ixSeries，=详情页「全部」区间）返回的 eps 原值；单位取原站单位表 u.eps=yuan（元/每股），未换算。服务端从 6050 个日点中每 5 个交易日取 1 点（step=5，freq=week），不是完整日频；原站 raw 非空观测 690 个（2012-10-08~2026-12-11），数据包按 --since 起始日裁剪，实际样本数/范围以 availability.eps 为准。计算口径（盈利期、股本、加权方式）与上游原站未披露，未核实；不是每指数点盈利，与点位/PE 不存在恒等关系；每只指数只用这一份历史，不与其他来源拼接。采集 2026-12-12T06:15:44.689Z",
       "origCode": "000827.SH",
       "origName": "中证环保",
       "range": "all",
@@ -26247,7 +26247,7 @@
       "rawSampleCount": 690,
       "rawFirstDate": "2012-10-08",
       "rawLastDate": "2026-12-11",
-      "capturedAt": "2026-12-11T12:45:04.331Z",
+      "capturedAt": "2026-12-12T06:15:44.689Z",
       "calcVerified": false
      }
     }

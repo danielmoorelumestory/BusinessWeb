@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:46:57Z",
+ "generatedAt": "2026-12-12T06:17:57Z",
  "mode": "enrich-only",
  "networkAllowed": false,
  "args": {
@@ -11,7 +11,7 @@
   "providers": "domestic,supplemental,original_eps,constituent_fin",
   "no_csi": false,
   "workers": 4,
-  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261211T123300Z/app/reports/round2-coverage.json"
+  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261212T060513Z/app/reports/round2-coverage.json"
  },
  "indices": {
   "000001.SH": {
@@ -237,7 +237,7 @@
     "pe 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
     "dy 仅单期观测（2026-12-11，蛋卷基金指数估值），不能生成历史分位",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位",
     "eps 为周频数据，1066 个观测（2005-01-07~2026-12-11），分位只按实际观测",
     "roe 为周频数据，368 个观测（2019-11-05~2026-12-11），分位只按实际观测"
    ],
@@ -268,19 +268,19 @@
      "last": "2026-12-11"
     },
     "mcap": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 1066,
@@ -298,9 +298,9 @@
      "last": null
     },
     "volume": {
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -345,9 +345,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -355,9 +355,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -365,9 +365,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -405,9 +405,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5328,
+     "count": 5329,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -442,7 +442,7 @@
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 500,
      "reason": "",
      "rejected": []
@@ -456,7 +456,7 @@
     "pe 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
     "pb 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
     "dy 仅单期观测（2026-12-11，蛋卷基金指数估值），不能生成历史分位",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位",
     "eps 为周频数据，803 个观测（2010-06-07~2026-12-11），分位只按实际观测",
     "roe 为周频数据，368 个观测（2019-11-05~2026-12-11），分位只按实际观测"
    ],
@@ -487,19 +487,19 @@
      "last": "2026-12-11"
     },
     "mcap": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 4014,
+     "count": 4015,
      "first": "2010-06-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 803,
@@ -517,9 +517,9 @@
      "last": null
     },
     "volume": {
-     "count": 4014,
+     "count": 4015,
      "first": "2010-06-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -564,9 +564,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -574,9 +574,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4014,
+     "count": 4015,
      "first": "2010-06-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -584,9 +584,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2433,
+     "count": 2434,
      "first": "2016-12-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "ok",
@@ -624,9 +624,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 4014,
+     "count": 4015,
      "first": "2010-06-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -661,7 +661,7 @@
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -2407,10 +2407,9 @@
    "csiDroppedRows": 0,
    "warnings": [
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "PE 最新 2026-12-10，点位最新 2026-12-11：估值来源（国证指数官网）日期不同，不视为同日",
-    "pe 仅单期观测（2026-12-10，国证指数官网），不能生成历史分位",
-    "pb 仅单期观测（2026-12-10，国证指数官网），不能生成历史分位",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
+    "pe 仅单期观测（2026-12-11，国证指数官网），不能生成历史分位",
+    "pb 仅单期观测（2026-12-11，国证指数官网），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
@@ -2424,14 +2423,14 @@
      "last": "2026-12-11"
     },
     "pe": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "count": 0,
@@ -2439,9 +2438,9 @@
      "last": null
     },
     "mcap": {
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "count": 3090,
@@ -2486,9 +2485,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -2496,9 +2495,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "unavailable",
@@ -2516,9 +2515,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 14,
+     "count": 15,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -2613,7 +2612,7 @@
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 2000,
      "reason": "",
      "rejected": []
@@ -3274,7 +3273,7 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
@@ -3303,9 +3302,9 @@
      "last": null
     },
     "mcap": {
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "count": 5329,
@@ -3380,9 +3379,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -3477,7 +3476,7 @@
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -3491,7 +3490,7 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
@@ -3520,9 +3519,9 @@
      "last": null
     },
     "mcap": {
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "count": 4953,
@@ -3597,9 +3596,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -3694,7 +3693,7 @@
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -3708,7 +3707,7 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
@@ -3737,9 +3736,9 @@
      "last": null
     },
     "mcap": {
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "count": 5329,
@@ -3814,9 +3813,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -3927,7 +3926,7 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
@@ -3956,9 +3955,9 @@
      "last": null
     },
     "mcap": {
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "count": 5073,
@@ -4033,9 +4032,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -4130,7 +4129,7 @@
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 100,
      "reason": "",
      "rejected": []
@@ -4578,7 +4577,7 @@
     "pe 暂无数据：domestic: 无可用公开来源",
     "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
     "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
-    "mcap 仅单期观测（2026-12-10，国证指数官网·指数列表），不能生成历史分位"
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
    ],
    "coverage": {
     "price": {
@@ -4607,9 +4606,9 @@
      "last": null
     },
     "mcap": {
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "count": 5230,
@@ -4684,9 +4683,9 @@
      "frequency": "single",
      "unit": "亿元",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-12-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -14286,8 +14285,8 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
-    "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
-    "roe 为周频数据，368 个观测（2019-11-05~2026-12-10），分位只按实际观测"
+    "pb 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
+    "roe 为周频数据，368 个观测（2019-11-05~2026-12-11），分位只按实际观测"
    ],
    "coverage": {
     "price": {
@@ -14308,7 +14307,7 @@
     "pb": {
      "count": 516,
      "first": "2016-12-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "count": 50,
@@ -14321,9 +14320,9 @@
      "last": null
     },
     "amt": {
-     "count": 49,
+     "count": 50,
      "first": "2026-10-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "count": 0,
@@ -14338,7 +14337,7 @@
     "roe": {
      "count": 368,
      "first": "2019-11-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "bps": {
      "count": 0,
@@ -14375,7 +14374,7 @@
      "reason": "",
      "count": 516,
      "first": "2016-12-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -14403,9 +14402,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 49,
+     "count": 50,
      "first": "2026-10-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "unavailable",
@@ -14435,7 +14434,7 @@
      "reason": "",
      "count": 368,
      "first": "2019-11-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "bps": {
      "status": "unavailable",
@@ -14538,9 +14537,9 @@
      "last": null
     },
     "amt": {
-     "count": 49,
+     "count": 50,
      "first": "2026-10-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "count": 0,
@@ -14620,9 +14619,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 49,
+     "count": 50,
      "first": "2026-10-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "unavailable",
@@ -14718,8 +14717,8 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
-    "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
-    "roe 为周频数据，369 个观测（2019-11-01~2026-12-10），分位只按实际观测"
+    "pb 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
+    "roe 为周频数据，369 个观测（2019-11-01~2026-12-11），分位只按实际观测"
    ],
    "coverage": {
     "price": {
@@ -14740,7 +14739,7 @@
     "pb": {
      "count": 516,
      "first": "2016-12-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "count": 50,
@@ -14753,9 +14752,9 @@
      "last": null
     },
     "amt": {
-     "count": 49,
+     "count": 50,
      "first": "2026-10-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "count": 0,
@@ -14770,7 +14769,7 @@
     "roe": {
      "count": 369,
      "first": "2019-11-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "bps": {
      "count": 0,
@@ -14807,7 +14806,7 @@
      "reason": "",
      "count": 516,
      "first": "2016-12-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -14835,9 +14834,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 49,
+     "count": 50,
      "first": "2026-10-02",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "unavailable",
@@ -14867,7 +14866,7 @@
      "reason": "",
      "count": 369,
      "first": "2019-11-01",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "bps": {
      "status": "unavailable",
@@ -14933,37 +14932,36 @@
    "included": true,
    "csiDroppedRows": 0,
    "warnings": [
-    "PE 最新 2026-12-04，点位最新 2026-12-10：估值来源（WSJ Market Data · P/Es & Yields on Major Indexes）日期不同，不视为同日",
-    "pe 仅单期观测（2026-12-04，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
-    "pb 为周频数据，516 个观测（2016-12-12~2026-12-10），分位只按实际观测",
-    "dy 仅单期观测（2026-12-04，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
-    "roe 为周频数据，419 个观测（2018-11-06~2026-12-10），分位只按实际观测"
+    "pe 仅单期观测（2026-12-11，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
+    "pb 为周频数据，516 个观测（2016-12-12~2026-12-11），分位只按实际观测",
+    "dy 仅单期观测（2026-12-11，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
+    "roe 为周频数据，419 个观测（2018-11-06~2026-12-11），分位只按实际观测"
    ],
    "coverage": {
     "price": {
-     "count": 5523,
+     "count": 5524,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5522,
+     "count": 5523,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 4,
+     "count": 5,
      "first": "2026-11-13",
-     "last": "2026-12-04"
+     "last": "2026-12-11"
     },
     "pb": {
      "count": 516,
      "first": "2016-12-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 4,
+     "count": 5,
      "first": "2026-11-13",
-     "last": "2026-12-04"
+     "last": "2026-12-11"
     },
     "mcap": {
      "count": 0,
@@ -14988,7 +14986,7 @@
     "roe": {
      "count": 419,
      "first": "2018-11-06",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "bps": {
      "count": 0,
@@ -15013,9 +15011,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-11-13",
-     "last": "2026-12-04"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -15025,7 +15023,7 @@
      "reason": "",
      "count": 516,
      "first": "2016-12-12",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -15033,9 +15031,9 @@
      "frequency": "single",
      "unit": "%",
      "reason": "",
-     "count": 4,
+     "count": 5,
      "first": "2026-11-13",
-     "last": "2026-12-04"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "unavailable",
@@ -15085,7 +15083,7 @@
      "reason": "",
      "count": 419,
      "first": "2018-11-06",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "bps": {
      "status": "unavailable",
@@ -15123,9 +15121,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5523,
+     "count": 5524,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -15133,9 +15131,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5522,
+     "count": 5523,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -15159,14 +15157,14 @@
    ],
    "coverage": {
     "price": {
-     "count": 5521,
+     "count": 5522,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5520,
+     "count": 5521,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
      "count": 0,
@@ -15341,9 +15339,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5521,
+     "count": 5522,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -15351,14 +15349,14 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5520,
+     "count": 5521,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "ok",
      "provider": "supplemental",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "value": 3385,
      "reason": "",
      "rejected": []
@@ -15370,24 +15368,24 @@
    "csiDroppedRows": 0,
    "warnings": [
     "pb 暂无数据：domestic: 蛋卷估值列表（63 项）不含道琼斯工业指数，pb/roe 无公开匿名同指数来源。；supplemental: WSJ/Nasdaq 公开页不提供指数 PB；S&P DJI 官网与 eps 表 403（不绕过）",
-    "pe 仅单期观测（2026-12-10，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
-    "dy 仅单期观测（2026-12-10，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位"
+    "pe 仅单期观测（2026-12-11，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位",
+    "dy 仅单期观测（2026-12-11，WSJ Market Data · P/Es & Yields on Major Indexes），不能生成历史分位"
    ],
    "coverage": {
     "price": {
-     "count": 5524,
+     "count": 5525,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5523,
+     "count": 5524,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 15,
+     "count": 16,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "count": 0,
@@ -15395,9 +15393,9 @@
      "last": null
     },
     "dy": {
-     "count": 15,
+     "count": 16,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "count": 0,
@@ -15447,9 +15445,9 @@
      "frequency": "single",
      "unit": "倍",
      "reason": "",
-     "count": 15,
+     "count": 16,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "unavailable",
@@ -15467,9 +15465,9 @@
      "frequency": "single",
      "unit": "%",
      "reason": "",
-     "count": 15,
+     "count": 16,
      "first": "2026-11-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "unavailable",
@@ -15557,9 +15555,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5524,
+     "count": 5525,
      "first": "2005-01-03",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -15567,9 +15565,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5523,
+     "count": 5524,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -15589,44 +15587,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -15644,9 +15642,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -15661,9 +15659,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -15671,9 +15669,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -15681,9 +15679,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -15691,9 +15689,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -15701,9 +15699,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -15711,9 +15709,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -15751,9 +15749,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -15771,9 +15769,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -15781,9 +15779,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -15803,44 +15801,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -15858,9 +15856,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -15875,9 +15873,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -15885,9 +15883,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -15895,9 +15893,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -15905,9 +15903,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -15915,9 +15913,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -15925,9 +15923,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -15965,9 +15963,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -15985,9 +15983,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -15995,9 +15993,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -16017,44 +16015,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5285,
+     "count": 5286,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -16072,9 +16070,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -16089,9 +16087,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -16099,9 +16097,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -16109,9 +16107,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5285,
+     "count": 5286,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -16119,9 +16117,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -16129,9 +16127,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -16139,9 +16137,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -16179,9 +16177,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -16199,9 +16197,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -16209,9 +16207,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -16231,44 +16229,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -16286,9 +16284,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -16303,9 +16301,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -16313,9 +16311,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -16323,9 +16321,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -16333,9 +16331,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -16343,9 +16341,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -16353,9 +16351,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -16393,9 +16391,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -16413,9 +16411,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -16423,9 +16421,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -16445,44 +16443,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -16500,9 +16498,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -16517,9 +16515,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -16527,9 +16525,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -16537,9 +16535,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -16547,9 +16545,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -16557,9 +16555,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -16567,9 +16565,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -16607,9 +16605,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -16627,9 +16625,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -16637,9 +16635,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -16659,44 +16657,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -16714,9 +16712,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -16731,9 +16729,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -16741,9 +16739,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -16751,9 +16749,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -16761,9 +16759,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -16771,9 +16769,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -16781,9 +16779,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -16821,9 +16819,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -16841,9 +16839,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -16851,9 +16849,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -16873,44 +16871,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -16928,9 +16926,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -16945,9 +16943,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -16955,9 +16953,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -16965,9 +16963,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -16975,9 +16973,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -16985,9 +16983,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -16995,9 +16993,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -17035,9 +17033,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -17055,9 +17053,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -17065,9 +17063,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -17087,44 +17085,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -17142,9 +17140,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -17159,9 +17157,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -17169,9 +17167,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -17179,9 +17177,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -17189,9 +17187,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -17199,9 +17197,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -17209,9 +17207,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -17249,9 +17247,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -17269,9 +17267,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -17279,9 +17277,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -17301,44 +17299,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -17356,9 +17354,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -17373,9 +17371,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -17383,9 +17381,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -17393,9 +17391,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -17403,9 +17401,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -17413,9 +17411,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -17423,9 +17421,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -17463,9 +17461,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -17483,9 +17481,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -17493,9 +17491,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -17515,44 +17513,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -17570,9 +17568,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -17587,9 +17585,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -17597,9 +17595,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -17607,9 +17605,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -17617,9 +17615,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -17627,9 +17625,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -17637,9 +17635,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -17677,9 +17675,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -17697,9 +17695,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -17707,9 +17705,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -17729,44 +17727,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -17784,9 +17782,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -17801,9 +17799,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -17811,9 +17809,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -17821,9 +17819,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -17831,9 +17829,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -17841,9 +17839,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -17851,9 +17849,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -17891,9 +17889,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -17911,9 +17909,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -17921,9 +17919,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -17943,44 +17941,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -17998,9 +17996,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -18015,9 +18013,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5297,
+     "count": 5298,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -18025,9 +18023,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5299,
+     "count": 5300,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -18035,9 +18033,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5286,
+     "count": 5287,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -18045,9 +18043,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -18055,9 +18053,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -18065,9 +18063,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4991,
+     "count": 4992,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -18105,9 +18103,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -18125,9 +18123,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -18135,9 +18133,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -18157,44 +18155,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -18212,9 +18210,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -18229,9 +18227,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -18239,9 +18237,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -18249,9 +18247,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -18259,9 +18257,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -18269,9 +18267,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -18279,9 +18277,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -18319,9 +18317,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -18339,9 +18337,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -18349,9 +18347,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -18371,44 +18369,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -18426,9 +18424,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -18443,9 +18441,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -18453,9 +18451,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -18463,9 +18461,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -18473,9 +18471,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -18483,9 +18481,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -18493,9 +18491,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -18533,9 +18531,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -18553,9 +18551,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -18563,9 +18561,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -18585,44 +18583,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -18640,9 +18638,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -18657,9 +18655,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -18667,9 +18665,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -18677,9 +18675,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -18687,9 +18685,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -18697,9 +18695,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -18707,9 +18705,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -18747,9 +18745,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -18767,9 +18765,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -18777,9 +18775,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -18799,44 +18797,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -18854,9 +18852,9 @@
      "last": null
     },
     "volume": {
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -18871,9 +18869,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5298,
+     "count": 5299,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -18881,9 +18879,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 5300,
+     "count": 5301,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -18891,9 +18889,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5287,
+     "count": 5288,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -18901,9 +18899,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -18911,9 +18909,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -18921,9 +18919,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 4992,
+     "count": 4993,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -18961,9 +18959,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -18981,9 +18979,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 5306,
+     "count": 5307,
      "first": "2005-01-04",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -18991,9 +18989,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 5305,
+     "count": 5306,
      "first": "2005-01-05",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -19013,44 +19011,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "dy": {
-     "count": 3083,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "mcap": {
-     "count": 3091,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "count": 3084,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "mcap": {
+     "count": 3092,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -19068,9 +19066,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -19085,9 +19083,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -19095,9 +19093,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -19105,9 +19103,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3083,
+     "count": 3084,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -19115,9 +19113,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -19125,9 +19123,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -19135,9 +19133,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -19175,9 +19173,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -19195,9 +19193,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -19205,9 +19203,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -19227,44 +19225,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "dy": {
-     "count": 3083,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "mcap": {
-     "count": 3091,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "count": 3084,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "mcap": {
+     "count": 3092,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -19282,9 +19280,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -19299,9 +19297,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -19309,9 +19307,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -19319,9 +19317,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3083,
+     "count": 3084,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -19329,9 +19327,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -19339,9 +19337,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -19349,9 +19347,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -19389,9 +19387,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -19409,9 +19407,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -19419,9 +19417,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -19441,44 +19439,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -19496,9 +19494,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -19513,9 +19511,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -19523,9 +19521,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -19533,9 +19531,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -19543,9 +19541,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -19553,9 +19551,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -19563,9 +19561,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -19603,9 +19601,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -19623,9 +19621,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -19633,9 +19631,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -19655,44 +19653,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -19710,9 +19708,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -19727,9 +19725,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -19737,9 +19735,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -19747,9 +19745,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -19757,9 +19755,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -19767,9 +19765,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -19777,9 +19775,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -19817,9 +19815,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -19837,9 +19835,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -19847,9 +19845,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -19869,44 +19867,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -19924,9 +19922,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -19941,9 +19939,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -19951,9 +19949,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -19961,9 +19959,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -19971,9 +19969,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -19981,9 +19979,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -19991,9 +19989,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -20031,9 +20029,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -20051,9 +20049,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -20061,9 +20059,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -20083,44 +20081,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -20138,9 +20136,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -20155,9 +20153,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -20165,9 +20163,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -20175,9 +20173,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -20185,9 +20183,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -20195,9 +20193,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -20205,9 +20203,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -20245,9 +20243,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -20265,9 +20263,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -20275,9 +20273,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -20297,44 +20295,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -20352,9 +20350,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -20369,9 +20367,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -20379,9 +20377,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -20389,9 +20387,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -20399,9 +20397,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -20409,9 +20407,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -20419,9 +20417,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -20459,9 +20457,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -20479,9 +20477,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -20489,9 +20487,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -20511,44 +20509,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -20566,9 +20564,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -20583,9 +20581,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -20593,9 +20591,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -20603,9 +20601,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -20613,9 +20611,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -20623,9 +20621,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -20633,9 +20631,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -20673,9 +20671,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -20693,9 +20691,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -20703,9 +20701,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -20725,44 +20723,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -20780,9 +20778,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -20797,9 +20795,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -20807,9 +20805,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -20817,9 +20815,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3084,
+     "count": 3085,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -20827,9 +20825,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -20837,9 +20835,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -20847,9 +20845,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -20887,9 +20885,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -20907,9 +20905,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -20917,9 +20915,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -20939,44 +20937,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "dy": {
-     "count": 3083,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "mcap": {
-     "count": 3091,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "count": 3084,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "mcap": {
+     "count": 3092,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -20994,9 +20992,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -21011,9 +21009,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -21021,9 +21019,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -21031,9 +21029,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3083,
+     "count": 3084,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -21041,9 +21039,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -21051,9 +21049,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -21061,9 +21059,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -21101,9 +21099,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -21121,9 +21119,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -21131,9 +21129,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -21153,44 +21151,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 3092,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "dy": {
-     "count": 3083,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "mcap": {
-     "count": 3091,
-     "first": "2014-02-21",
-     "last": "2026-12-10"
-    },
-    "amt": {
      "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "count": 3084,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "mcap": {
+     "count": 3092,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3094,
+     "first": "2014-02-21",
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -21208,9 +21206,9 @@
      "last": null
     },
     "volume": {
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -21225,9 +21223,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3090,
+     "count": 3091,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -21235,9 +21233,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -21245,9 +21243,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3083,
+     "count": 3084,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -21255,9 +21253,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -21265,9 +21263,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -21275,9 +21273,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3091,
+     "count": 3092,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -21315,9 +21313,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -21335,9 +21333,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 3093,
+     "count": 3094,
      "first": "2014-02-21",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -21345,9 +21343,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 3092,
+     "count": 3093,
      "first": "2014-02-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -21367,44 +21365,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 2387,
+     "count": 2388,
      "first": "2017-01-23",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 2386,
+     "count": 2387,
      "first": "2017-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 2387,
+     "count": 2388,
      "first": "2017-01-23",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -21422,9 +21420,9 @@
      "last": null
     },
     "volume": {
-     "count": 2387,
+     "count": 2388,
      "first": "2017-01-23",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -21439,9 +21437,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -21449,9 +21447,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -21459,9 +21457,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -21469,9 +21467,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -21479,9 +21477,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 2387,
+     "count": 2388,
      "first": "2017-01-23",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -21489,9 +21487,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -21529,9 +21527,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 2387,
+     "count": 2388,
      "first": "2017-01-23",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -21549,9 +21547,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 2387,
+     "count": 2388,
      "first": "2017-01-23",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -21559,9 +21557,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2386,
+     "count": 2387,
      "first": "2017-01-24",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -21581,44 +21579,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 1198,
+     "count": 1199,
      "first": "2021-12-14",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -21636,9 +21634,9 @@
      "last": null
     },
     "volume": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -21653,9 +21651,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -21663,9 +21661,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -21673,9 +21671,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -21683,9 +21681,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -21693,9 +21691,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -21703,9 +21701,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -21743,9 +21741,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -21763,9 +21761,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -21773,9 +21771,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1198,
+     "count": 1199,
      "first": "2021-12-14",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -21795,44 +21793,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 1198,
+     "count": 1199,
      "first": "2021-12-14",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -21850,9 +21848,9 @@
      "last": null
     },
     "volume": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -21867,9 +21865,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -21877,9 +21875,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -21887,9 +21885,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -21897,9 +21895,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -21907,9 +21905,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -21917,9 +21915,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -21957,9 +21955,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -21977,9 +21975,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -21987,9 +21985,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1198,
+     "count": 1199,
      "first": "2021-12-14",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -22009,44 +22007,44 @@
    "warnings": [],
    "coverage": {
     "price": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
-     "count": 1198,
+     "count": 1199,
      "first": "2021-12-14",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pe": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "count": 0,
@@ -22064,9 +22062,9 @@
      "last": null
     },
     "volume": {
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "count": 0,
@@ -22081,9 +22079,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "pb": {
      "status": "ok",
@@ -22091,9 +22089,9 @@
      "frequency": "daily",
      "unit": "倍",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "dy": {
      "status": "ok",
@@ -22101,9 +22099,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1197,
+     "count": 1198,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "mcap": {
      "status": "ok",
@@ -22111,9 +22109,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "amt": {
      "status": "ok",
@@ -22121,9 +22119,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "turn": {
      "status": "ok",
@@ -22131,9 +22129,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "eps": {
      "status": "unavailable",
@@ -22171,9 +22169,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "np": {
      "status": "unavailable",
@@ -22191,9 +22189,9 @@
      "frequency": "daily",
      "unit": "点",
      "reason": "",
-     "count": 1199,
+     "count": 1200,
      "first": "2021-12-13",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "chg": {
      "status": "ok",
@@ -22201,9 +22199,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 1198,
+     "count": 1199,
      "first": "2021-12-14",
-     "last": "2026-12-10"
+     "last": "2026-12-11"
     },
     "componentNum": {
      "status": "unavailable",
@@ -22222,7 +22220,7 @@
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
-   "retrievedAt": "2026-12-11T12:43:45Z",
+   "retrievedAt": "2026-12-12T06:14:31Z",
    "codes": 103,
    "okFields": 179,
    "errors": [],
@@ -22232,40 +22230,40 @@
   "supplemental": {
    "status": "ok",
    "path": "data/providers/supplemental.json",
-   "retrievedAt": "2026-12-11T12:43:46Z",
+   "retrievedAt": "2026-12-12T06:14:31Z",
    "codes": 103,
    "okFields": 77,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_pe/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_dy/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}"
@@ -22276,7 +22274,7 @@
   "original_eps": {
    "status": "ok",
    "path": "data/providers/original_eps.json",
-   "retrievedAt": "2026-12-11T12:45:04.331Z",
+   "retrievedAt": "2026-12-12T06:15:44.689Z",
    "codes": 103,
    "okFields": 15,
    "errors": [],
@@ -22286,7 +22284,7 @@
   "constituent_fin": {
    "status": "ok",
    "path": "data/providers/constituent_fin.json",
-   "retrievedAt": "2026-12-11T12:46:56Z",
+   "retrievedAt": "2026-12-12T06:17:57Z",
    "codes": 1,
    "okFields": 2,
    "errors": [],
@@ -22295,7 +22293,7 @@
   }
  },
  "asOf": "2026-12-11",
- "bundleBytes": 40894839,
+ "bundleBytes": 40897923,
  "globalWarnings": [
   "点位最新 2026-12-11（腾讯证券）；估值最新 PE 2026-12-11，PB 2026-12-11，DY 2026-12-11；各字段日期独立，不视为同日",
   "bps 尚无任何指数有可靠数据，为 null，可用 CSV 导入补充",

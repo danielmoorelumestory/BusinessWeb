@@ -1,5 +1,5 @@
 {
- "capturedAt": "2026-12-11T12:45:04.331Z",
+ "capturedAt": "2026-12-12T06:15:44.689Z",
  "page": "https://lishenqi.vip/",
  "range": "all",
  "via": "PANO_IX.series(code,'all',PANO_IX.FIELDS) → Cloud.call('lsqSiteAdmin',{action:'ixSeries'})",
