@@ -31,7 +31,7 @@
     { k: '成长板块', codes: ['399006.SZ', '000688.SH'] },
     { k: '风格与跨境', codes: ['000922.CSI', 'HSI.HK', 'HSTECH.HK', 'IXIC.US'] }
   ];
-  var SORTS = [['default', '默认'], ['chg', '按涨跌'], ['pct', '按PE分位'], ['dy', '按股息率']];
+  var SORTS = [['default', '默认'], ['chg', '按涨跌'], ['pct', '按PE分位'], ['pbpct', '按PB分位'], ['dy', '按股息率']];
   // 市值口径：只认来源声明的 sources.mcap.marketCapBasis（与详情页同一判定），未声明不默认“总市值”
   var MCAP_BASIS = { free_float: '自由流通市值', freefloat: '自由流通市值', 'free-float': '自由流通市值', tradable: '流通市值', total: '总市值' };
 
@@ -226,13 +226,13 @@
     return st.indices.map(function (s, i) {
       var q = latestQuote(s);
       var pe = lastValid(s, 'pe');
-      var peSt = safeStats(s, 'pe', r, anchor);
-      var pv = pctView(s, 'pe', peSt);
+      var pv = pctView(s, 'pe', safeStats(s, 'pe', r, anchor));
+      var bv = pctView(s, 'pb', safeStats(s, 'pb', r, anchor));
       return {
         s: s, order: (s.code in mainOrder) ? mainOrder[s.code] - 100 : i, q: q,
-        pe: pe, pct: pv.kind === 'ok' ? pv.pct : null, pctKind: pv.kind, pctFreq: pv.freq,
-        pctN: pv.n,
-        pb: lastValid(s, 'pb'), dy: lastValid(s, 'dy'), amt: lastValid(s, 'amt')
+        pe: pe, pct: pv.kind === 'ok' ? pv.pct : null, pv: pv,
+        pb: lastValid(s, 'pb'), pbPct: bv.kind === 'ok' ? bv.pct : null, bv: bv,
+        dy: lastValid(s, 'dy'), amt: lastValid(s, 'amt')
       };
     });
   }
@@ -247,21 +247,23 @@
       var c = 0;
       if (k === 'chg') c = cmpNull(a.q.chg, b.q.chg);
       else if (k === 'pct') c = cmpNull(a.pct, b.pct);
+      else if (k === 'pbpct') c = cmpNull(a.pbPct, b.pbPct);
       else if (k === 'dy') c = cmpNull(a.dy.value, b.dy.value);
       return c || (a.order - b.order);
     });
     return rows;
   }
-  function defaultDir(k) { return k === 'pct' ? 1 : -1; } // 分位默认由低到高，涨跌/股息率默认由高到低
-  function pctCell(row) {
-    if (row.pctKind === 'sparse') {
-      return '<span class="muted pct-sparse" title="有效观测不足 ' + MIN_HIST + ' 个，单期分位恒为100%，不代表长期位置">' + SPARSE_TXT + '</span>' +
-        '<span class="date">n=' + row.pctN + freqTag(row.pctFreq) + '</span>';
+  function defaultDir(k) { return k === 'pct' || k === 'pbpct' ? 1 : -1; } // 分位默认由低到高，涨跌/股息率默认由高到低
+  // 分位单元格（PE/PB 共用）：v 为 pctView 结果
+  function pctCell(v) {
+    if (v.kind === 'sparse') {
+      return '<span class="muted pct-sparse" title="有效观测不足 ' + MIN_HIST + ' 个或来源仅单期，分位不代表长期位置">' + SPARSE_TXT + '</span>' +
+        '<span class="date">n=' + v.n + freqTag(v.freq) + '</span>';
     }
-    if (!isNum(row.pct)) return '<span class="muted">—</span>';
-    var c = row.pct >= 80 ? 'hot' : row.pct <= 20 ? 'cold' : '';
-    return '<span class="pct-bar"><span class="num">' + fmtPct(row.pct, 1, false) + '</span><span class="bar" aria-hidden="true"><i class="' + c + '" style="width:' + Math.max(2, Math.min(100, row.pct)).toFixed(0) + '%"></i></span></span>' +
-      '<span class="date">n=' + row.pctN + freqTag(row.pctFreq) + (row.pctN < 60 ? ' 样本少' : '') + '</span>';
+    if (v.kind !== 'ok' || !isNum(v.pct)) return '<span class="muted">—</span>';
+    var c = v.pct >= 80 ? 'hot' : v.pct <= 20 ? 'cold' : '';
+    return '<span class="pct-bar"><span class="num">' + fmtPct(v.pct, 1, false) + '</span><span class="bar" aria-hidden="true"><i class="' + c + '" style="width:' + Math.max(2, Math.min(100, v.pct)).toFixed(0) + '%"></i></span></span>' +
+      '<span class="date">n=' + v.n + freqTag(v.freq) + (v.n < 60 ? ' 样本少' : '') + '</span>';
   }
   // 直接跟踪本指数的已核实 ETF 数（etf-view.js 动态计算；相关主题不计入）。0 或目录未加载时不显示。
   function etfTag(s) {
@@ -304,19 +306,20 @@
         '<td><span class="num">' + fmtNum(r.q.price, 2) + '</span><span class="date">' + esc(r.q.date || '无数据') + '</span></td>' +
         '<td class="num ' + cls(r.q.chg) + '">' + fmtPct(r.q.chg) + '</td>' +
         '<td><span class="num">' + fmtNum(r.pe.value, 2) + '</span>' + (r.pe.date && r.pe.date !== r.q.date ? '<span class="date">' + esc(r.pe.date) + '</span>' : '') + '</td>' +
-        '<td class="pct-col">' + pctCell(r) + '</td>' +
+        '<td class="pct-col">' + pctCell(r.pv) + '</td>' +
         '<td><span class="num">' + fmtNum(r.pb.value, 2) + '</span>' + (r.pb.date && r.pb.date !== r.q.date ? '<span class="date">' + esc(r.pb.date) + '</span>' : '') + '</td>' +
+        '<td class="pct-col">' + pctCell(r.bv) + '</td>' +
         '<td><span class="num">' + fmtPct(r.dy.value, 2, false) + '</span>' + (r.dy.date && r.dy.date !== r.q.date ? '<span class="date">' + esc(r.dy.date) + '</span>' : '') + '</td>' +
         '<td><span class="num">' + fmtYi(r.amt.value) + '</span>' + (r.amt.date && r.amt.date !== r.q.date ? '<span class="date">' + esc(r.amt.date) + '</span>' : '') + '</td>' +
         '<td><span class="go" aria-hidden="true">详情 ›</span></td>' +
         '</tr>';
     }).join('');
-    var note = math() ? 'PE 分位 = ' + RANGE_LABEL[rangeOf()] + '内实际非空 PE 观测中 ≤ 最新值的占比，n 为区间内实际样本数（非日频标注来源声明频率；选择区间长度不代表数据已覆盖该区间）；不足 ' + MIN_HIST + ' 个观测标“' + SPARSE_TXT + '”、不评冷热、排序置后。低于 20% 绿色、高于 80% 红色。灰色小字为该字段自身日期（与收盘日不同）。成交额统一为人民币亿元，港股按来源注明的同日参考汇率换算（详见各指数详情“来源与覆盖”）。' :
-      '统计模块 analytics.js 未加载，PE 分位暂不可用。';
+    var note = math() ? 'PE 分位 = ' + RANGE_LABEL[rangeOf()] + '内实际非空 PE 观测中 ≤ 最新值的占比，n 为区间内实际样本数（非日频标注来源声明频率；选择区间长度不代表数据已覆盖该区间）；不足 ' + MIN_HIST + ' 个观测标“' + SPARSE_TXT + '”、不评冷热、排序置后。PB 分位同一算法、同一区间；PB 来源与频率各指数不同（申万行业日频、蛋卷周频，部分指数只有近期单期累积或没有 PB），以各指数详情“来源与覆盖”为准。低于 20% 绿色、高于 80% 红色。灰色小字为该字段自身日期（与收盘日不同）。成交额统一为人民币亿元，港股按来源注明的同日参考汇率换算（详见各指数详情“来源与覆盖”）。' :
+      '统计模块 analytics.js 未加载，PE/PB 分位暂不可用。';
     return '<section class="card" aria-labelledby="hRank">' + head +
       '<div class="table-wrap" tabindex="0" role="region" aria-label="指数全景榜，可横向滚动"><table class="grid"><thead><tr>' +
       '<th scope="col">指数</th><th scope="col">收盘(点)</th><th scope="col">涨跌</th>' +
-      '<th scope="col">PE(倍)</th><th scope="col">PE分位·' + esc(RANGE_LABEL[rangeOf()]) + '</th><th scope="col">PB(倍)</th><th scope="col">股息率</th><th scope="col">成交额</th><th scope="col"><span class="visually-hidden">详情</span></th>' +
+      '<th scope="col">PE(倍)</th><th scope="col">PE分位·' + esc(RANGE_LABEL[rangeOf()]) + '</th><th scope="col">PB(倍)</th><th scope="col">PB分位·' + esc(RANGE_LABEL[rangeOf()]) + '</th><th scope="col">股息率</th><th scope="col">成交额</th><th scope="col"><span class="visually-hidden">详情</span></th>' +
       '</tr></thead><tbody>' + body + '</tbody></table></div>' +
       '<details class="note-more"><summary>共 ' + rows.length + ' 只 · 分位与日期口径说明</summary><p>' + esc(note) + '</p></details></section>';
   }
