@@ -80,7 +80,8 @@ DANJUAN_ACTIVE |= {"399997.SZ", "399989.SZ", "399998.SZ", "931079.CSI", "H30269.
 # 蛋卷对中证 93xxxx/H3xxxx 指数用 CSI 前缀（列表实测 CSI931079、CSIH30269），不能套 SH 前缀
 DJ_SYM_OVERRIDE = {"931079.CSI": "CSI931079", "H30269.CSI": "CSIH30269"}
 DANJUAN_STALE = {"000986.SH": "2018-07-16", "000987.SH": "2018-07-04", "000990.SH": "2019-04-26"}
-CNINDEX_CODES = {"399001.SZ", "399006.SZ", "399303.SZ"}
+CNINDEX_CODES = {"399001.SZ", "399006.SZ", "399303.SZ",
+                 "399673.SZ", "399850.SZ"}  # 2026-12-14 补创业板50、深证50：国证 indexList 最新单期累积
 CSI_VAL_NAMES = {"000001.SH": "上证指数"}  # 只用该接口补上证指数 pb
 
 # 已调查但不可用/不采用的来源（写入 unavailable reason）

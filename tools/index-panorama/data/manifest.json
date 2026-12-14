@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T12:45:30Z",
+ "generatedAt": "2026-12-14T13:33:04Z",
  "mode": "enrich-only",
  "networkAllowed": false,
  "args": {
@@ -11,7 +11,7 @@
   "providers": "domestic,supplemental,original_eps,constituent_fin",
   "no_csi": false,
   "workers": 4,
-  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261214T123318Z/app/reports/round2-coverage.json"
+  "coverage_report": "/private/tmp/claude-501/s/128004232153/scratchpad/stage/app/reports/round2-coverage.json"
  },
  "indices": {
   "000001.SH": {
@@ -4787,6 +4787,1732 @@
      "rejected": [
       "supplemental: value 0 不是正整数"
      ]
+    }
+   }
+  },
+  "000510.SH": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "mcap 仅单期观测（2026-12-14，中证指数官网·指数特征），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 5329,
+     "first": "2005-01-05",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 551,
+     "first": "2024-09-02",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 539,
+     "first": "2024-09-23",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "倍",
+     "reason": "",
+     "count": 551,
+     "first": "2024-09-02",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 539,
+     "first": "2024-09-23",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "股",
+     "reason": "",
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 5329,
+     "first": "2005-01-05",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "supplemental",
+     "date": "2026-12-14",
+     "value": 500,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "930050.CSI": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "mcap 仅单期观测（2026-12-14，中证指数官网·指数特征），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 2904,
+     "first": "2014-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 2903,
+     "first": "2015-01-05",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 716,
+     "first": "2023-12-28",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "count": 2904,
+     "first": "2014-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "csi",
+     "frequency": "daily",
+     "unit": "倍",
+     "reason": "",
+     "count": 716,
+     "first": "2023-12-28",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "csi",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 2904,
+     "first": "2014-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "csi",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 2904,
+     "first": "2014-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 2903,
+     "first": "2015-01-05",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "csi",
+     "date": "2026-12-14",
+     "value": 50,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "000904.SH": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "mcap 仅单期观测（2026-12-14，中证指数官网·指数特征），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 5329,
+     "first": "2005-01-05",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 3691,
+     "first": "2011-06-28",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 2428,
+     "first": "2016-12-14",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "倍",
+     "reason": "",
+     "count": 3691,
+     "first": "2011-06-28",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 2428,
+     "first": "2016-12-14",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "股",
+     "reason": "",
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 5330,
+     "first": "2005-01-04",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 5329,
+     "first": "2005-01-05",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "supplemental",
+     "date": "2026-12-14",
+     "value": 200,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "000698.SH": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "mcap 仅单期观测（2026-12-14，中证指数官网·指数特征），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 1684,
+     "first": "2020-01-02",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 834,
+     "first": "2023-07-07",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 813,
+     "first": "2023-08-07",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "倍",
+     "reason": "",
+     "count": 834,
+     "first": "2023-07-07",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 813,
+     "first": "2023-08-07",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "股",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 1684,
+     "first": "2020-01-02",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "supplemental",
+     "date": "2026-12-14",
+     "value": 100,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "000680.SH": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "mcap 仅单期观测（2026-12-14，中证指数官网·指数特征），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 1684,
+     "first": "2020-01-02",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 500,
+     "first": "2024-10-23",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 460,
+     "first": "2025-01-20",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "倍",
+     "reason": "",
+     "count": 500,
+     "first": "2024-10-23",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 460,
+     "first": "2025-01-20",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "股",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 1684,
+     "first": "2020-01-02",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "supplemental",
+     "date": "2026-12-14",
+     "value": 588,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "931643.CSI": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "pb 暂无数据：domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+    "mcap 仅单期观测（2026-12-14，中证指数官网·指数特征），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 1684,
+     "first": "2020-01-02",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 1356,
+     "first": "2021-05-14",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "csi",
+     "frequency": "daily",
+     "unit": "倍",
+     "reason": "",
+     "count": 1356,
+     "first": "2021-05-14",
+     "last": "2026-12-14"
+    },
+    "pb": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "dy": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 20,
+     "first": "2026-11-17",
+     "last": "2026-12-14"
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-14",
+     "last": "2026-12-14"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "csi",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "csi",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 1685,
+     "first": "2019-12-31",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 1684,
+     "first": "2020-01-02",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "csi",
+     "date": "2026-12-14",
+     "value": 50,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "399673.SZ": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
+    "PE 最新 2026-12-11，点位最新 2026-12-14：估值来源（国证指数官网）日期不同，不视为同日",
+    "pe 仅单期观测（2026-12-11，国证指数官网），不能生成历史分位",
+    "pb 仅单期观测（2026-12-11，国证指数官网），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 3038,
+     "first": "2014-06-18",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 3037,
+     "first": "2014-06-19",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "pb": {
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 3038,
+     "first": "2014-06-18",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 2427,
+     "first": "2016-12-14",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 3038,
+     "first": "2014-06-18",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "single",
+     "unit": "倍",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "pb": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "single",
+     "unit": "倍",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 3038,
+     "first": "2014-06-18",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 2427,
+     "first": "2016-12-14",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "股",
+     "reason": "",
+     "count": 3038,
+     "first": "2014-06-18",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 3038,
+     "first": "2014-06-18",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 3037,
+     "first": "2014-06-19",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "supplemental",
+     "date": "2026-12-11",
+     "value": 50,
+     "reason": "",
+     "rejected": []
+    }
+   }
+  },
+  "399850.SZ": {
+   "included": true,
+   "csiDroppedRows": 0,
+   "warnings": [
+    "dy 暂无数据：domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
+    "PE 最新 2026-12-11，点位最新 2026-12-14：估值来源（国证指数官网）日期不同，不视为同日",
+    "pe 仅单期观测（2026-12-11，国证指数官网），不能生成历史分位",
+    "pb 仅单期观测（2026-12-11，国证指数官网），不能生成历史分位",
+    "mcap 仅单期观测（2026-12-11，国证指数官网·指数列表），不能生成历史分位"
+   ],
+   "coverage": {
+    "price": {
+     "count": 767,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "count": 766,
+     "first": "2023-10-19",
+     "last": "2026-12-14"
+    },
+    "pe": {
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "pb": {
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "mcap": {
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "count": 767,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "count": 766,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "count": 767,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "count": 0,
+     "first": null,
+     "last": null
+    }
+   },
+   "availability": {
+    "pe": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "single",
+     "unit": "倍",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "pb": {
+     "status": "ok",
+     "provider": "domestic",
+     "frequency": "single",
+     "unit": "倍",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "dy": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "mcap": {
+     "status": "ok",
+     "provider": "supplemental",
+     "frequency": "single",
+     "unit": "亿元",
+     "reason": "",
+     "count": 1,
+     "first": "2026-12-11",
+     "last": "2026-12-11"
+    },
+    "amt": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "亿元",
+     "reason": "",
+     "count": 767,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "turn": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 766,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "eps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "roe": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "bps": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "volume": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "股",
+     "reason": "",
+     "count": 767,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "np": {
+     "status": "unavailable",
+     "provider": null,
+     "frequency": null,
+     "unit": null,
+     "reason": "无任何已接入来源",
+     "count": 0,
+     "first": null,
+     "last": null
+    },
+    "price": {
+     "status": "ok",
+     "provider": "tencent",
+     "frequency": "daily",
+     "unit": "点",
+     "reason": "",
+     "count": 767,
+     "first": "2023-10-18",
+     "last": "2026-12-14"
+    },
+    "chg": {
+     "status": "ok",
+     "provider": "derived",
+     "frequency": "daily",
+     "unit": "%",
+     "reason": "",
+     "count": 766,
+     "first": "2023-10-19",
+     "last": "2026-12-14"
+    },
+    "componentNum": {
+     "status": "ok",
+     "provider": "supplemental",
+     "date": "2026-12-11",
+     "value": 50,
+     "reason": "",
+     "rejected": []
     }
    }
   },
@@ -22222,8 +23948,8 @@
    "status": "ok",
    "path": "data/providers/domestic.json",
    "retrievedAt": "2026-12-14T12:42:18Z",
-   "codes": 103,
-   "okFields": 179,
+   "codes": 111,
+   "okFields": 195,
    "errors": [],
    "rejected": [],
    "unknownCodes": []
@@ -22232,8 +23958,8 @@
    "status": "ok",
    "path": "data/providers/supplemental.json",
    "retrievedAt": "2026-12-14T12:42:19Z",
-   "codes": 103,
-   "okFields": 77,
+   "codes": 111,
+   "okFields": 85,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
@@ -22294,10 +24020,10 @@
   }
  },
  "asOf": "2026-12-14",
- "bundleBytes": 40904359,
+ "bundleBytes": 42966133,
  "globalWarnings": [
   "点位最新 2026-12-14（腾讯证券）；估值最新 PE 2026-12-14，PB 2026-12-14，DY 2026-12-14；各字段日期独立，不视为同日",
   "bps 尚无任何指数有可靠数据，为 null，可用 CSV 导入补充",
-  "部分指数有数据的字段：pe 97/103、pb 60/103、dy 96/103、mcap 97/103、turn 76/103、eps 15/103、roe 28/103、amt 99/103、volume 77/103、np 1/103；其余为 null（原因见各指数 availability）"
+  "部分指数有数据的字段：pe 105/111、pb 62/111、dy 102/111、mcap 105/111、turn 82/111、eps 15/111、roe 28/111、amt 107/111、volume 83/111、np 1/111；其余为 null（原因见各指数 availability）"
  ]
 }

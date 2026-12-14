@@ -48,15 +48,26 @@ NEW = {
     "H30269.CSI": ("H30269", "2005-12-30", "行业与主题", None),
     "399809.SZ": ("399809", "2011-12-31", "行业与主题", "sz399809"),
 }
+# 2026-12-14 用户要求补的 8 只宽基（北证50 不要）：代码 -> (中证代码, 基日 floor, 分类, 腾讯代码)
+BROAD_1214 = {
+    "000510.SH": ("000510", "2004-12-31", "宽基谱系", "sh000510"),
+    "930050.CSI": ("930050", "2014-12-31", "宽基谱系", None),
+    "000904.SH": ("000904", "2004-12-31", "宽基谱系", "sh000904"),
+    "000698.SH": ("000698", "2019-12-31", "宽基谱系", "sh000698"),
+    "000680.SH": ("000680", "2019-12-31", "宽基谱系", "sh000680"),
+    "931643.CSI": ("931643", "2019-12-31", "宽基谱系", None),
+    "399673.SZ": (None, "2010-05-31", "宽基谱系", "sz399673"),
+    "399850.SZ": (None, "2002-12-31", "宽基谱系", "sz399850"),
+}
 CATS = {"全局坐标", "核心宽基", "宽基谱系", "行业与主题", "行业指数", "跨境对照"}
 BY = {m["code"]: m for m in fd.INDICES}
 
 
 class TestIndexList(unittest.TestCase):
     def test_metadata(self):
-        # 63 只（2026-11-16 网站版）+ 2026-12-05 本地合入 40 只（9 只宽基 + 31 只申万一级行业）
-        self.assertEqual(len(fd.INDICES), 103)
-        self.assertEqual(len(BY), 103, "代码不得重复")
+        # 63 只（2026-11-16 网站版）+ 2026-12-05 本地合入 40 只（9 只宽基 + 31 只申万一级行业）+ 2026-12-14 宽基 8 只
+        self.assertEqual(len(fd.INDICES), 111)
+        self.assertEqual(len(BY), 111, "代码不得重复")
         csi = [m["csi"] for m in fd.INDICES if m.get("csi")]
         self.assertEqual(len(csi), len(set(csi)), "同一中证指数不得重复收录")
         for m in fd.INDICES:
@@ -66,6 +77,20 @@ class TestIndexList(unittest.TestCase):
             m = BY[code]
             self.assertEqual((m["csi"], m["floor"], m["category"], m["tsym"], m["market"], m["cache"]),
                              (csi_code, floor, cat, tsym, "A", None), code)
+        for code, (csi_code, floor, cat, tsym) in BROAD_1214.items():
+            m = BY[code]
+            self.assertEqual((m.get("csi"), m["floor"], m["category"], m["tsym"], m["market"], m["cache"]),
+                             (csi_code, floor, cat, tsym, "A", None), code)
+        self.assertNotIn("899050.BJ", BY, "北证50 用户不要")
+
+    def test_broad_1214_sources(self):
+        # 中证编制的 6 只：PE 中证滚动市盈率、股息率 indicator.xls；蛋卷未覆盖，PB 为空（不按名称代配）
+        for code, (csi_code, *_rest) in BROAD_1214.items():
+            p = dm.plan_for(BY[code])
+            if csi_code:
+                self.assertEqual((p["pe"], p["pb"], p["dy"], p["roe"]), ("csi_peg", None, "csi_dp2", None), code)
+            else:  # 国证编制的创业板50、深证50：国证 indexList 最新单期累积
+                self.assertEqual((p["pe"], p["pb"], p["dy"], p["roe"]), ("cnindex_pe", "cnindex_pb", None, None), code)
 
     def test_communication_not_mixed(self):
         # 000994 全指通信（通信服务）与 931160 全指通信设备是两只不同指数
@@ -146,6 +171,16 @@ class TestIntegratedData(unittest.TestCase):
             tag = code.replace(".", "_")
             kind = "price" if v[3] else "csi"
             self.assertTrue(os.path.exists(os.path.join(fd.STORE, f"{kind}_{tag}.csv")), code)
+
+    def test_broad_1214_in_bundle(self):
+        for code, v in BROAD_1214.items():
+            s = self.idx.get(code)
+            self.assertIsNotNone(s, code)
+            self.assertEqual(s["category"], "宽基谱系", code)
+            self.assertGreater(s["coverage"]["price"]["count"], 500, code)
+            self.assertGreater(s["coverage"]["pe"]["count"], 0, code)
+            kind = "price" if v[3] else "csi"
+            self.assertTrue(os.path.exists(os.path.join(fd.STORE, f"{kind}_{code.replace('.', '_')}.csv")), code)
 
     def test_new_indices_real_price_and_pe(self):
         for code in NEW:

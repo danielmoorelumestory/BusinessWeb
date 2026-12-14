@@ -503,9 +503,9 @@ class TestEndToEnd(unittest.TestCase):
             if meta.get("csi") and any(os.path.isfile(r.prod(f"data/store/{kind}_{tag}.csv")) for kind in ("csi", "indicator")):
                 expected.append(meta["code"])
         self.assertIn("932000.CSI", expected)
-        # 腾讯无日K、以中证 store 初始化的指数（中证2000 + 2026-11-16 新增 19 只）都在刷新名单里
+        # 腾讯无日K、以中证 store 初始化的指数（中证2000 + 2026-11-16 新增 19 只 + 2026-12-14 中证A50、科创创业50）都在刷新名单里
         csi_only = [m["code"] for m in r.load_fd().INDICES if m.get("csi") and not m.get("tsym")]
-        self.assertEqual(len(csi_only), 20)
+        self.assertEqual(len(csi_only), 22)
         self.assertTrue(set(csi_only) <= set(expected))
         self.assertEqual(r.csi_codes_in_prod(), expected)
         unseeded = "data/store/indicator_999999_SH.csv"

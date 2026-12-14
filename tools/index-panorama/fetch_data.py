@@ -118,6 +118,16 @@ INDICES = [
          turn_block=("腾讯 sh000003 换手与成交量反推的流通股本在 2022~2026 年多次单日偏离 21 日中位数 6%~52%"
                      "（如 2025-06-30 +52%），无法核实，不采用")),
     dict(code="399101.SZ", name="中小综指", category="宽基谱系", description="深市中小企业板块综合（原中小板综指）", tsym="sz399101", csi=None, cache=None, floor="2005-06-07", market="A"),
+    # 2026-12-14 补：用户要求的常见 ETF 宽基（北证50 用户不要）。中证编制的 6 只核对 index-basic-info 全称/基日（floor=基日），
+    # 国证的 2 只取国证日行情首条基点；腾讯代码用 qt.gtimg.cn 名称核对，腾讯无日K的 930050/931643 点位取中证 index-perf。
+    dict(code="000510.SH", name="中证A500", category="宽基谱系", description="各行业市值较大、流动性较好的500只（2024-09 发布）", tsym="sh000510", csi="000510", cache=None, floor="2004-12-31", market="A"),
+    dict(code="930050.CSI", name="中证A50", category="宽基谱系", description="各行业龙头中市值最大的50只（2024-01 发布）", tsym=None, csi="930050", cache=None, floor="2014-12-31", market="A"),
+    dict(code="000904.SH", name="中证200", category="宽基谱系", description="中证规模指数系列的中盘200只", tsym="sh000904", csi="000904", cache=None, floor="2004-12-31", market="A"),
+    dict(code="000698.SH", name="科创100", category="宽基谱系", description="科创板市值中等、流动性较好的100只", tsym="sh000698", csi="000698", cache=None, floor="2019-12-31", market="A"),
+    dict(code="000680.SH", name="科创综指", category="宽基谱系", description="科创板全部上市股票综合；官方说明样本分红计入指数收益（含分红口径）", tsym="sh000680", csi="000680", cache=None, floor="2019-12-31", market="A"),
+    dict(code="931643.CSI", name="科创创业50", category="宽基谱系", description="科创板与创业板市值较大的50只新兴产业公司", tsym=None, csi="931643", cache=None, floor="2019-12-31", market="A"),
+    dict(code="399673.SZ", name="创业板50", category="宽基谱系", description="创业板市值大、流动性好的50只", tsym="sz399673", csi=None, cache=None, floor="2010-05-31", market="A"),
+    dict(code="399850.SZ", name="深证50", category="宽基谱系", description="深市市值大、流动性好的50只", tsym="sz399850", csi=None, cache=None, floor="2002-12-31", market="A"),
     # 行业与主题
     dict(code="000922.CSI", name="中证红利", category="行业与主题", description="高股息", tsym="sh000922", csi="000922", cache=None, floor="2004-12-31", market="A"),
     dict(code="000932.SH", name="中证消费", category="行业与主题", description="主要消费", tsym="sh000932", csi="000932", cache=None, floor="2004-12-31", market="A"),

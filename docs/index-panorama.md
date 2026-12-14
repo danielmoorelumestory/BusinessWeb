@@ -15,7 +15,7 @@ A 股、港股、美股的宽基与行业主题指数（数量以 `data-bundle.j
 | `.github/workflows/index-panorama.yml` | 工作日定时刷新 | — |
 
 `data-bundle.js` 只在 `public/index-panorama/` 提交一份；源目录里的副本被忽略，刷新前用 `npm run index-panorama:restore` 取回。
-发布目录里的数据包是**无损压缩格式**（`window.PANO_DATA=PanoPack.unpack({...})`）：日期轴改为首日 + 间隔天数，13 个字段去掉首尾的 null、整列全空的字段不写，页面先加载 `bundle-pack.js` 再还原，结果与源数据逐值一致（Python 写出的 `-0.0` 按 JSON 语义视为 0）。原因是 2026-12-05 合入本地版后指数增到 103 只，原格式约 39 MiB，超过 Cloudflare Pages 单文件 25 MiB 上限；压缩后约 19 MiB。`publish` 会先核对还原结果、再检查体积，超限直接拒绝发布；`restore` 取回时还原成原格式，源目录与 Python 管线只读写原格式。前端代码改在源目录，再 `npm run index-panorama:publish`；`npm run test:scripts` 里的检查会发现两边不一致。
+发布目录里的数据包是**无损压缩格式**（`window.PANO_DATA=PanoPack.unpack({...})`）：日期轴改为首日 + 间隔天数，13 个字段去掉首尾的 null、整列全空的字段不写，页面先加载 `bundle-pack.js` 再还原，结果与源数据逐值一致（Python 写出的 `-0.0` 按 JSON 语义视为 0）。原因是 2026-12-05 合入本地版后指数增到 103 只，原格式约 39 MiB，超过 Cloudflare Pages 单文件 25 MiB 上限；压缩后约 19 MiB；2026-12-14 宽基谱系补 8 只（共 111 只）后约 20.3 MiB，离上限还剩约 4.7 MiB，再加指数前先估算体积。`publish` 会先核对还原结果、再检查体积，超限直接拒绝发布；`restore` 取回时还原成原格式，源目录与 Python 管线只读写原格式。前端代码改在源目录，再 `npm run index-panorama:publish`；`npm run test:scripts` 里的检查会发现两边不一致。
 
 ## ETF 目录
 

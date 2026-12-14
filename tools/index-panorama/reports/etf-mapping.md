@@ -1,7 +1,7 @@
 # 指数全景 · ETF 官方映射报告
 
-- 核验快照时间：2026-11-16T13:52:15Z（非实时；重新执行 `fetch`+`build` 才会更新）
-- 指数 63 只；有直接跟踪 ETF 的 56 只；tracks 产品 340 条；related_theme 7 条。
+- 核验快照时间：2026-12-14T13:43:20Z（非实时；重新执行 `fetch`+`build` 才会更新）
+- 指数 71 只；有直接跟踪 ETF 的 63 只；tracks 产品 444 条；related_theme 10 条。
 - 生成：`python etf_catalog.py fetch --cache <dir> && python etf_catalog.py build --cache <dir>`；离线校验：`python etf_catalog.py validate`、`python -m unittest tests/test_etf_catalog.py`。
 - 产出：`data/etf_catalog.json`、`etf-catalog.js`（`window.PANO_ETFS=` 同内容）。不构成投资建议，列表顺序为交易所+代码，与收益无关。
 
@@ -16,7 +16,7 @@
 ## 000994.SH 全指通信（优先项）
 
 - 官方全称：中证全指通信服务指数；中证官网相关产品接口返回 `data: []`。
-- 上交所 948 只 / 深交所 772 只 ETF 清单中无跟踪代码 000994 的产品。**结论：无已核实的直接跟踪 ETF。**
+- 上交所 967 只 / 深交所 781 只 ETF 清单中无跟踪代码 000994 的产品。**结论：无已核实的直接跟踪 ETF。**
 - 515880 通信ETF国泰 跟踪 931160 中证全指通信设备；515050 通信ETF华夏 跟踪 931079 中证5G通信 —— 均非 000994，已分别归入新增指数 931160/931079 的 tracks。
 - 000994 下仅列 related_theme：中证电信 931235 的产品（上交所 INDEX_CODE=931235），relationNote 说明关系。
 
@@ -241,7 +241,7 @@
   - `159848` 证券ETF国联安（SZ，国联安基金管理有限公司）— 直接跟踪 399975 中证全指证券公司指数；证据：深交所 拟合指数=399975；中证官网相关产品同列；[深交所基金子网ETF列表 159848（拟合指数 399975）](https://fund.szse.cn/marketdata/fundslist/index.html)
 
 ### 399986.SZ 中证银行（基准 399986）
-- 两所当前ETF清单中跟踪 399986 的场内ETF共 12 只，均经中证官网相关产品交叉核对。
+- 两所当前ETF清单中跟踪 399986 的场内ETF共 13 只，均经中证官网相关产品交叉核对。
   - `512410` 银行ETF广发（SH，广发基金管理有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 512410（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512410)
   - `512700` 银行ETF南方（SH，南方基金管理股份有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 512700（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512700)
   - `512730` 银行ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 512730（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512730)
@@ -253,6 +253,7 @@
   - `516310` 银行ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 516310（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=516310)
   - `560670` 银行ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 560670（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560670)
   - `561530` 银行ETF银华（SH，银华基金管理股份有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 561530（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=561530)
+  - `561860` 银行ETF大成（SH，大成基金管理有限公司）— 直接跟踪 399986 中证银行指数；证据：上交所 INDEX_CODE=399986；中证官网相关产品同列；[上交所ETF基本信息 561860（跟踪指数 399986 中证银行指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=561860)
   - `159253` 银行ETF博时（SZ，博时基金管理有限公司）— 直接跟踪 399986 中证银行指数；证据：深交所 拟合指数=399986；中证官网相关产品同列；[深交所基金子网ETF列表 159253（拟合指数 399986）](https://fund.szse.cn/marketdata/fundslist/index.html)
 
 ### 399971.SZ 中证传媒（基准 399971）
@@ -368,8 +369,9 @@
   - `159899` 软件ETF招商（SZ，招商基金管理有限公司）— 直接跟踪 H30202 中证全指软件指数；证据：深交所 拟合指数=H30202；中证官网相关产品同列；[深交所基金子网ETF列表 159899（拟合指数 H30202）](https://fund.szse.cn/marketdata/fundslist/index.html)
 
 ### 931160.CSI 全指通信设备（基准 931160）
-- 两所当前ETF清单中跟踪 931160 的场内ETF共 1 只，均经中证官网相关产品交叉核对。
+- 两所当前ETF清单中跟踪 931160 的场内ETF共 2 只，均经中证官网相关产品交叉核对。
   - `515880` 通信ETF国泰（SH，国泰基金管理有限公司）— 直接跟踪 931160 中证全指通信设备指数；证据：上交所 INDEX_CODE=931160；中证官网相关产品同列；[上交所ETF基本信息 515880（跟踪指数 931160 中证全指通信设备指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=515880)
+  - `562630` 通信ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 931160 中证全指通信设备指数；证据：上交所 INDEX_CODE=931160；中证官网相关产品同列；[上交所ETF基本信息 562630（跟踪指数 931160 中证全指通信设备指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=562630)
 
 ### 931775.CSI 全指房地产（基准 931775）
 - 两所当前ETF清单中跟踪 931775 的场内ETF共 2 只，均经中证官网相关产品交叉核对。
@@ -546,21 +548,152 @@
   - `512710` 军工龙头ETF富国（SH，富国基金管理有限公司）— 直接跟踪 931066 中证军工龙头指数；证据：上交所 INDEX_CODE=931066；中证官网相关产品同列；[上交所ETF基本信息 512710（跟踪指数 931066 中证军工龙头指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512710)
 
 ### H30269.CSI 红利低波（基准 H30269）
-- 两所当前ETF清单中跟踪 H30269 的场内ETF共 7 只，均经中证官网相关产品交叉核对。
+- 两所当前ETF清单中跟踪 H30269 的场内ETF共 8 只，均经中证官网相关产品交叉核对。
   - `512890` 红利低波ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：上交所 INDEX_CODE=H30269；中证官网相关产品同列；[上交所ETF基本信息 512890（跟踪指数 H30269 中证红利低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512890)
   - `560150` 红利低波ETF泰康（SH，泰康基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：上交所 INDEX_CODE=H30269；中证官网相关产品同列；[上交所ETF基本信息 560150（跟踪指数 H30269 中证红利低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560150)
   - `560730` 红利低波ETF国泰海通（SH，上海国泰海通证券资产管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：上交所 INDEX_CODE=H30269；中证官网相关产品同列；[上交所ETF基本信息 560730（跟踪指数 H30269 中证红利低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560730)
   - `563020` 红利低波ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：上交所 INDEX_CODE=H30269；中证官网相关产品同列；[上交所ETF基本信息 563020（跟踪指数 H30269 中证红利低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563020)
   - `563690` 红利低波ETF永赢（SH，永赢基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：上交所 INDEX_CODE=H30269；中证官网相关产品同列；[上交所ETF基本信息 563690（跟踪指数 H30269 中证红利低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563690)
+  - `158076` 红利低波ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：深交所 拟合指数=H30269；中证官网相关产品同列；[深交所基金子网ETF列表 158076（拟合指数 H30269）](https://fund.szse.cn/marketdata/fundslist/index.html)
   - `159525` 红利低波ETF富国（SZ，富国基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：深交所 拟合指数=H30269；中证官网相关产品同列；[深交所基金子网ETF列表 159525（拟合指数 H30269）](https://fund.szse.cn/marketdata/fundslist/index.html)
   - `159547` 红利低波ETF华夏（SZ，华夏基金管理有限公司）— 直接跟踪 H30269 中证红利低波动指数；证据：深交所 拟合指数=H30269；中证官网相关产品同列；[深交所基金子网ETF列表 159547（拟合指数 H30269）](https://fund.szse.cn/marketdata/fundslist/index.html)
 
 ### 399809.SZ 保险主题（基准 399809）
 - 未找到已核实的直接跟踪 399809 的场内ETF（中证官网相关产品与两所清单均无）。
 
+### 000510.SH 中证A500（基准 000510）
+- 两所当前ETF清单中跟踪 000510 的场内ETF共 32 只，均经中证官网相关产品交叉核对。
+  - `512020` A500ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 512020（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512020)
+  - `512050` A500ETF华夏（SH，华夏基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 512050（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512050)
+  - `512080` A500ETF中金（SH，中金基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 512080（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512080)
+  - `560510` 中证A500ETF泰康（SH，泰康基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560510（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560510)
+  - `560530` 中证A500ETF摩根（SH，摩根基金管理（中国）有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560530（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560530)
+  - `560610` A500ETF招商（SH，招商基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560610（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560610)
+  - `560750` A500ETF申万菱信（SH，申万菱信基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560750（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560750)
+  - `563220` A500ETF富国（SH，富国基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563220（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563220)
+  - `563360` A500ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563360（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563360)
+  - `563500` A500ETF华宝（SH，华宝基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563500（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563500)
+  - `563650` 中证A500ETF兴业（SH，兴业基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563650（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563650)
+  - `563660` A500ETF银河（SH，银河基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563660（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563660)
+  - `563800` A500ETF广发（SH，广发基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563800（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563800)
+  - `563860` 中证A500ETF海富通（SH，海富通基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563860（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563860)
+  - `563880` A500ETF汇添富（SH，汇添富基金管理股份有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 563880（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563880)
+  - `159215` A500ETF平安（SZ，平安基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159215（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159338` 中证A500ETF国泰（SZ，国泰基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159338（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159339` A500ETF银华（SZ，银华基金管理股份有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159339（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159351` A500ETF嘉实（SZ，嘉实基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159351（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159352` A500ETF南方（SZ，南方基金管理股份有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159352（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159353` 中证A500ETF景顺（SZ，景顺长城基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159353（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159356` A500ETF万家（SZ，万家基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159356（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159357` A500ETF博时（SZ，博时基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159357（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159358` 中证A500ETF大成（SZ，大成基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159358（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159359` A500ETF华安（SZ，华安基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159359（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159360` A500ETF天弘（SZ，天弘基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159360（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159361` A500ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159361（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159362` A500ETF工银（SZ，工银瑞信基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159362（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159376` A500ETF浦银（SZ，浦银基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159376（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159379` A500ETF融通（SZ，融通基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159379（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159380` A500ETF东财（SZ，东财基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159380（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159386` A500ETF永赢（SZ，永赢基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：深交所 拟合指数=000510；中证官网相关产品同列；[深交所基金子网ETF列表 159386（拟合指数 000510）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### 930050.CSI 中证A50（基准 930050）
+- 两所当前ETF清单中跟踪 930050 的场内ETF共 16 只，均经中证官网相关产品交叉核对。
+  - `512240` A50ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 512240（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512240)
+  - `512250` A50ETF招商（SH，招商基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 512250（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512250)
+  - `560350` 中证A50ETF摩根（SH，摩根基金管理（中国）有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 560350（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560350)
+  - `560820` 中证A50ETF新华（SH，新华基金管理股份有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 560820（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560820)
+  - `561230` 中证A50ETF工银（SH，工银瑞信基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 561230（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=561230)
+  - `561750` A50ETF博时（SH，博时基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 561750（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=561750)
+  - `562890` A50ETF嘉实（SH，嘉实基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 562890（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=562890)
+  - `563080` 中证A50ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 563080（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563080)
+  - `563350` A50ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：上交所 INDEX_CODE=930050；中证官网相关产品同列；[上交所ETF基本信息 563350（跟踪指数 930050 中证A50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=563350)
+  - `159136` A50ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159136（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159390` 中证A50ETF国联（SZ，国联基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159390（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159591` A50ETF富国（SZ，富国基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159591（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159592` A50ETF银华（SZ，银华基金管理股份有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159592（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159593` A50ETF平安（SZ，平安基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159593（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159595` 中证A50ETF大成（SZ，大成基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159595（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159596` A50ETF华宝（SZ，华宝基金管理有限公司）— 直接跟踪 930050 中证A50指数；证据：深交所 拟合指数=930050；中证官网相关产品同列；[深交所基金子网ETF列表 159596（拟合指数 930050）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### 000904.SH 中证200（基准 000904）
+- 未找到已核实的直接跟踪 000904 的场内ETF（中证官网相关产品与两所清单均无）。
+
+### 000698.SH 科创100（基准 000698）
+- 两所当前ETF清单中跟踪 000698 的场内ETF共 12 只，均经中证官网相关产品交叉核对。
+  - `588030` 科创100ETF博时（SH，博时基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588030（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588030)
+  - `588120` 科创100ETF国泰（SH，国泰基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588120（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588120)
+  - `588190` 科创100ETF银华（SH，银华基金管理股份有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588190（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588190)
+  - `588210` 科创100ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588210（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588210)
+  - `588220` 科创100ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588220（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588220)
+  - `588800` 科创100ETF华夏（SH，华夏基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588800（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588800)
+  - `588880` 科创100ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588880（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588880)
+  - `588900` 科创100ETF南方（SH，南方基金管理股份有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588900（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588900)
+  - `588980` 科创100ETF广发（SH，广发基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 588980（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588980)
+  - `589270` 科创100ETF前海开源（SH，前海开源基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 589270（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589270)
+  - `589950` 科创100ETF富国（SH，富国基金管理有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 589950（跟踪指数 000698 上证科创板 100 指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589950)
+  - `589980` 科创100ETF汇添富（SH，汇添富基金管理股份有限公司）— 直接跟踪 000698 上证科创板100指数；证据：上交所 INDEX_CODE=000698；中证官网相关产品同列；[上交所ETF基本信息 589980（跟踪指数 000698 上证科创板100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589980)
+
+### 931643.CSI 科创创业50（基准 931643）
+- 两所当前ETF清单中跟踪 931643 的场内ETF共 15 只，均经中证官网相关产品交叉核对。
+  - `588300` 科创创业50ETF招商（SH，招商基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588300（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588300)
+  - `588310` 科创创业ETF方正富邦（SH，方正富邦基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588310（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588310)
+  - `588330` 双创50ETF华宝（SH，华宝基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588330（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588330)
+  - `588350` 科创创业50ETF鹏扬（SH，鹏扬基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588350（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588350)
+  - `588360` 科创创业ETF国泰（SH，国泰基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588360（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588360)
+  - `588380` 科创创业ETF富国（SH，富国基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588380（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588380)
+  - `588390` 科创创业ETF博时（SH，博时基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588390（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588390)
+  - `588400` 科创创业ETF嘉实（SH，嘉实基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588400（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588400)
+  - `588660` 科创创业50ETF兴银（SH，兴银基金管理有限责任公司）— 直接跟踪 931643 中证科创创业50指数；证据：上交所 INDEX_CODE=931643；中证官网相关产品同列；[上交所ETF基本信息 588660（跟踪指数 931643 中证科创创业50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588660)
+  - `159012` 科创创业50ETF鹏华（SZ，鹏华基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：深交所 拟合指数=931643；中证官网相关产品同列；[深交所基金子网ETF列表 159012（拟合指数 931643）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159603` 科创创业ETF天弘（SZ，天弘基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：深交所 拟合指数=931643；中证官网相关产品同列；[深交所基金子网ETF列表 159603（拟合指数 931643）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159780` 科创创业50ETF南方（SZ，南方基金管理股份有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：深交所 拟合指数=931643；中证官网相关产品同列；[深交所基金子网ETF列表 159780（拟合指数 931643）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159781` 科创创业ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：深交所 拟合指数=931643；中证官网相关产品同列；[深交所基金子网ETF列表 159781（拟合指数 931643）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159782` 双创50ETF银华（SZ，银华基金管理股份有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：深交所 拟合指数=931643；中证官网相关产品同列；[深交所基金子网ETF列表 159782（拟合指数 931643）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159783` 科创创业50ETF华夏（SZ，华夏基金管理有限公司）— 直接跟踪 931643 中证科创创业50指数；证据：深交所 拟合指数=931643；中证官网相关产品同列；[深交所基金子网ETF列表 159783（拟合指数 931643）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### 000680.SH 科创综指（基准 000680）
+- 中证官网相关产品为空，跟踪关系以上交所 ETF 清单登记为准。本指数官方说明样本分红计入指数收益；另有一批“科创综指ETF”登记跟踪 000681 上证科创板综合价格指数（同一样本、不含分红），列为相关产品。
+  - `589000` 科创综指ETF华夏（SH，华夏基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589000（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589000)
+  - `589080` 科创综指ETF汇添富（SH，汇添富基金管理股份有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589080（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589080)
+  - `589300` 科创综指ETF嘉实（SH，嘉实基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589300（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589300)
+  - `589630` 科创综指ETF国泰（SH，国泰基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589630（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589630)
+  - `589660` 科创综指ETF南方（SH，南方基金管理股份有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589660（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589660)
+  - `589680` 科创综指ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589680（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589680)
+  - `589770` 科创综指ETF招商（SH，招商基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589770（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589770)
+  - `589800` 科创综指ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589800（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589800)
+  - `589860` 科创综指ETF天弘（SH，天弘基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589860（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589860)
+  - `589880` 科创综指ETF建信（SH，建信基金管理有限责任公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589880（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589880)
+  - `589900` 科创综指ETF博时（SH，博时基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589900（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589900)
+  - `589990` 科创综指ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 000680 上证科创板综合指数；证据：上交所 INDEX_CODE=000680；[上交所ETF基本信息 589990（跟踪指数 000680 上证科创板综合指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589990)
+  - `589050` 科创综指ETF兴业（SH，兴业基金管理有限公司）— 主题相关 000681 上证科创板综合价格指数；证据：上交所 INDEX_CODE=000681；[上交所ETF基本信息 589050（跟踪指数 000681 上证科创板综合价格指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589050)；说明：跟踪上证科创板综合价格指数（与本指数样本相同、不含分红的价格版本），非本指数（含分红）跟踪产品
+  - `589060` 科创综指ETF东财（SH，东财基金管理有限公司）— 主题相关 000681 上证科创板综合价格指数；证据：上交所 INDEX_CODE=000681；[上交所ETF基本信息 589060（跟踪指数 000681 上证科创板综合价格指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589060)；说明：跟踪上证科创板综合价格指数（与本指数样本相同、不含分红的价格版本），非本指数（含分红）跟踪产品
+  - `589500` 科创综指ETF工银（SH，工银瑞信基金管理有限公司）— 主题相关 000681 上证科创板综合价格指数；证据：上交所 INDEX_CODE=000681；[上交所ETF基本信息 589500（跟踪指数 000681 上证科创板综合价格指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=589500)；说明：跟踪上证科创板综合价格指数（与本指数样本相同、不含分红的价格版本），非本指数（含分红）跟踪产品
+
+### 399673.SZ 创业板50（基准 399673）
+- 两所当前ETF清单中跟踪 399673 的场内ETF共 12 只（非中证编制指数，以交易所登记为准）。
+  - `159298` 创业板50ETF大成（SZ，大成基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159298（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159367` 创业板50ETF华夏（SZ，华夏基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159367（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159369` 创业板50ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159369（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159370` 创50ETF工银（SZ，工银瑞信基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159370（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159371` 创业板50ETF富国（SZ，富国基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159371（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159372` 创业板50ETF万家（SZ，万家基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159372（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159373` 创业板50ETF嘉实（SZ，嘉实基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159373（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159375` 创业板50ETF国泰（SZ，国泰基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159375（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159383` 创业板50ETF华泰柏瑞（SZ，华泰柏瑞基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159383（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159681` 创业板50ETF鹏华（SZ，鹏华基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159681（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159682` 创业板50ETF景顺（SZ，景顺长城基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159682（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159949` 创业板50ETF华安（SZ，华安基金管理有限公司）— 直接跟踪 399673 创业板50；证据：深交所 拟合指数=399673；[深交所基金子网ETF列表 159949（拟合指数 399673）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### 399850.SZ 深证50（基准 399850）
+- 两所当前ETF清单中跟踪 399850 的场内ETF共 2 只（非中证编制指数，以交易所登记为准）。
+  - `159150` 深证50ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 399850 深证50；证据：深交所 拟合指数=399850；[深交所基金子网ETF列表 159150（拟合指数 399850）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159350` 深证50ETF富国（SZ，富国基金管理有限公司）— 直接跟踪 399850 深证50；证据：深交所 拟合指数=399850；[深交所基金子网ETF列表 159350（拟合指数 399850）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
 ## 未收录与不一致
 
-- H30269.CSI 158076 红利低波ETF广发：交易所登记跟踪 H30269，但中证官网相关产品未列为 ETF，未收录
+- 931160.CSI 158110 天弘中证全指通信设备交易型开放式指数证券投资基金：中证官网列为ETF，但不在两所当前ETF清单（未上市/已退市/境外），未收录
+- 931151.CSI 562210 华宝中证光伏产业交易型开放式指数证券投资基金：中证官网列为ETF，但不在两所当前ETF清单（未上市/已退市/境外），未收录
+- 000510.SH 560430 中银证券中证A500交易型开放式指数证券投资基金：中证官网列为ETF，但不在两所当前ETF清单（未上市/已退市/境外），未收录
 
 ## 未验证项与风险
 

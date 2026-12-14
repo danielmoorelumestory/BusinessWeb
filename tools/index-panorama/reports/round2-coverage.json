@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-14T12:45:30Z",
+ "generatedAt": "2026-12-14T13:33:04Z",
  "asOf": "2026-12-14",
  "mode": "enrich-only",
  "before": {
   "baseline": "reports/round2-baseline.json",
   "baselineAsOf": "2026-11-13",
-  "previousBundleGeneratedAt": "2026-12-14T12:35:52Z"
+  "previousBundleGeneratedAt": "2026-12-14T13:30:17Z"
  },
  "providers": {
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
    "retrievedAt": "2026-12-14T12:42:18Z",
-   "codes": 103,
-   "okFields": 179,
+   "codes": 111,
+   "okFields": 195,
    "errors": [],
    "rejected": [],
    "unknownCodes": []
@@ -22,8 +22,8 @@
    "status": "ok",
    "path": "data/providers/supplemental.json",
    "retrievedAt": "2026-12-14T12:42:19Z",
-   "codes": 103,
-   "okFields": 77,
+   "codes": 111,
+   "okFields": 85,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
@@ -85,20 +85,20 @@
  },
  "summary": {
   "price": {
-   "beforeNonEmpty": 103,
-   "afterNonEmpty": 103,
+   "beforeNonEmpty": 111,
+   "afterNonEmpty": 111,
    "filled": [],
    "lost": []
   },
   "chg": {
-   "beforeNonEmpty": 103,
-   "afterNonEmpty": 103,
+   "beforeNonEmpty": 111,
+   "afterNonEmpty": 111,
    "filled": [],
    "lost": []
   },
   "pe": {
-   "beforeNonEmpty": 58,
-   "afterNonEmpty": 97,
+   "beforeNonEmpty": 60,
+   "afterNonEmpty": 105,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -112,6 +112,12 @@
     "000906.SH",
     "000985.SH",
     "399303.SZ",
+    "000510.SH",
+    "000904.SH",
+    "000698.SH",
+    "000680.SH",
+    "399673.SZ",
+    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -144,7 +150,7 @@
   },
   "pb": {
    "beforeNonEmpty": 31,
-   "afterNonEmpty": 60,
+   "afterNonEmpty": 62,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -156,6 +162,8 @@
     "000852.SH",
     "000903.SH",
     "399303.SZ",
+    "399673.SZ",
+    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -179,8 +187,8 @@
    "lost": []
   },
   "dy": {
-   "beforeNonEmpty": 58,
-   "afterNonEmpty": 96,
+   "beforeNonEmpty": 40,
+   "afterNonEmpty": 102,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -193,6 +201,11 @@
     "000903.SH",
     "000906.SH",
     "000985.SH",
+    "932000.CSI",
+    "000510.SH",
+    "000904.SH",
+    "000698.SH",
+    "000680.SH",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -210,10 +223,29 @@
     "000993.SH",
     "000994.SH",
     "000995.SH",
+    "H30184.CSI",
+    "H30202.CSI",
+    "931160.CSI",
+    "931775.CSI",
+    "930697.CSI",
+    "H30199.CSI",
+    "990001.CSI",
+    "930651.CSI",
+    "930713.CSI",
+    "H30590.CSI",
+    "931079.CSI",
+    "931151.CSI",
+    "931719.CSI",
+    "931152.CSI",
+    "930743.CSI",
+    "930653.CSI",
     "399998.SZ",
     "000819.SH",
+    "930606.CSI",
     "000949.SH",
     "399973.SZ",
+    "931066.CSI",
+    "H30269.CSI",
     "399809.SZ",
     "HSI.HK",
     "HSTECH.HK",
@@ -225,7 +257,7 @@
   },
   "mcap": {
    "beforeNonEmpty": 31,
-   "afterNonEmpty": 97,
+   "afterNonEmpty": 105,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -249,6 +281,14 @@
     "000002.SH",
     "000003.SH",
     "399101.SZ",
+    "000510.SH",
+    "930050.CSI",
+    "000904.SH",
+    "000698.SH",
+    "000680.SH",
+    "931643.CSI",
+    "399673.SZ",
+    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -297,8 +337,8 @@
    "lost": []
   },
   "amt": {
-   "beforeNonEmpty": 96,
-   "afterNonEmpty": 99,
+   "beforeNonEmpty": 104,
+   "afterNonEmpty": 107,
    "filled": [
     "HSI.HK",
     "HSTECH.HK",
@@ -307,8 +347,8 @@
    "lost": []
   },
   "turn": {
-   "beforeNonEmpty": 47,
-   "afterNonEmpty": 76,
+   "beforeNonEmpty": 53,
+   "afterNonEmpty": 82,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -406,8 +446,8 @@
    "lost": []
   },
   "volume": {
-   "beforeNonEmpty": 77,
-   "afterNonEmpty": 77,
+   "beforeNonEmpty": 83,
+   "afterNonEmpty": 83,
    "filled": [],
    "lost": []
   },
@@ -420,8 +460,8 @@
    "lost": []
   },
   "componentNum": {
-   "beforeNonEmpty": 27,
-   "afterNonEmpty": 68,
+   "beforeNonEmpty": 29,
+   "afterNonEmpty": 76,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -438,6 +478,12 @@
     "399004.SZ",
     "399005.SZ",
     "399330.SZ",
+    "000510.SH",
+    "000904.SH",
+    "000698.SH",
+    "000680.SH",
+    "399673.SZ",
+    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -4716,14 +4762,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -4735,9 +4781,9 @@
       "first": "2026-10-15",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 23
+     "delta": 43
     },
     "mcap": {
      "before": {
@@ -8059,6 +8105,2766 @@
       ]
      },
      "filled": false,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "000510.SH",
+   "name": "中证A500",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 5329,
+      "first": "2005-01-05",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5329,
+      "first": "2005-01-05",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 5329,
+      "first": "2005-01-05",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "倍",
+      "reason": "",
+      "count": 551,
+      "first": "2024-09-02",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 551
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 20
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 539,
+      "first": "2024-09-23",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 539,
+      "first": "2024-09-23",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 539,
+      "first": "2024-09-23",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "股",
+      "reason": "",
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "date": "2026-12-14",
+      "value": 500,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": true,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "930050.CSI",
+   "name": "中证A50",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 2904,
+      "first": "2014-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 2904,
+      "first": "2014-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 2904,
+      "first": "2014-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 2903,
+      "first": "2015-01-05",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 2903,
+      "first": "2015-01-05",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 2903,
+      "first": "2015-01-05",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 716,
+      "first": "2023-12-28",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 716,
+      "first": "2023-12-28",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "frequency": "daily",
+      "unit": "倍",
+      "reason": "",
+      "count": 716,
+      "first": "2023-12-28",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 2904,
+      "first": "2014-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 2904,
+      "first": "2014-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 2904,
+      "first": "2014-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": 50,
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "date": "2026-12-14",
+      "value": 50,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": false,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "000904.SH",
+   "name": "中证200",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 5329,
+      "first": "2005-01-05",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5329,
+      "first": "2005-01-05",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 5329,
+      "first": "2005-01-05",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "倍",
+      "reason": "",
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 3691
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 20
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 2428,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 2428,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 2428,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "股",
+      "reason": "",
+      "count": 5330,
+      "first": "2005-01-04",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "date": "2026-12-14",
+      "value": 200,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": true,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "000698.SH",
+   "name": "科创100",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "倍",
+      "reason": "",
+      "count": 834,
+      "first": "2023-07-07",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 834
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 20
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 813,
+      "first": "2023-08-07",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 813,
+      "first": "2023-08-07",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 813,
+      "first": "2023-08-07",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "股",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "date": "2026-12-14",
+      "value": 100,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": true,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "000680.SH",
+   "name": "科创综指",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "倍",
+      "reason": "",
+      "count": 500,
+      "first": "2024-10-23",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 500
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 20
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 460,
+      "first": "2025-01-20",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 460,
+      "first": "2025-01-20",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 460,
+      "first": "2025-01-20",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "股",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "date": "2026-12-14",
+      "value": 588,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": true,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "931643.CSI",
+   "name": "科创创业50",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 1684,
+      "first": "2020-01-02",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 1356,
+      "first": "2021-05-14",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1356,
+      "first": "2021-05-14",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "frequency": "daily",
+      "unit": "倍",
+      "reason": "",
+      "count": 1356,
+      "first": "2021-05-14",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1685,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": 50,
+     "after": {
+      "status": "ok",
+      "provider": "csi",
+      "date": "2026-12-14",
+      "value": 50,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": false,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "399673.SZ",
+   "name": "创业板50",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 3037,
+      "first": "2014-06-19",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 3037,
+      "first": "2014-06-19",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 3037,
+      "first": "2014-06-19",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "single",
+      "unit": "倍",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "single",
+      "unit": "倍",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 2427,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 2427,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 2427,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "股",
+      "reason": "",
+      "count": 3038,
+      "first": "2014-06-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "date": "2026-12-11",
+      "value": 50,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": true,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "399850.SZ",
+   "name": "深证50",
+   "included": true,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "点",
+      "reason": "",
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "chg": {
+     "before": {
+      "count": 766,
+      "first": "2023-10-19",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 766,
+      "first": "2023-10-19",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "derived",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 766,
+      "first": "2023-10-19",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "single",
+      "unit": "倍",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "single",
+      "unit": "倍",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开股息率来源。已查：国证 indexList 无股息率字段；蛋卷 dividend_yield_history 需登录（不绕过）；蛋卷估值表未覆盖该指数；中证 indicator.xls 不覆盖国证指数。",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "亿元",
+      "reason": "",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
+     },
+     "filled": true,
+     "lost": false,
+     "delta": 1
+    },
+    "amt": {
+     "before": {
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "亿元",
+      "reason": "",
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 766,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 766,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "%",
+      "reason": "",
+      "count": 766,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "previousBundle": {
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "after": {
+      "status": "ok",
+      "provider": "tencent",
+      "frequency": "daily",
+      "unit": "股",
+      "reason": "",
+      "count": 767,
+      "first": "2023-10-18",
+      "last": "2026-12-14"
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "after": {
+      "status": "unavailable",
+      "provider": null,
+      "frequency": null,
+      "unit": null,
+      "reason": "无任何已接入来源",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "ok",
+      "provider": "supplemental",
+      "date": "2026-12-11",
+      "value": 50,
+      "reason": "",
+      "rejected": []
+     },
+     "filled": true,
      "lost": false
     }
    }
@@ -14035,14 +16841,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -14054,9 +16860,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -14380,14 +17186,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -14399,9 +17205,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -14725,14 +17531,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -14744,9 +17550,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -15070,14 +17876,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -15089,9 +17895,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -15415,14 +18221,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -15434,9 +18240,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -15760,14 +18566,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -15779,9 +18585,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -16105,14 +18911,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -16124,9 +18930,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -16450,14 +19256,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -16469,9 +19275,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -16795,14 +19601,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -16814,9 +19620,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -17140,14 +19946,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -17159,9 +19965,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -17485,14 +20291,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -17504,9 +20310,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -17830,14 +20636,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -17849,9 +20655,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -18520,14 +21326,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -18539,9 +21345,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -19210,14 +22016,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -19229,9 +22035,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -19555,14 +22361,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -19574,9 +22380,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -20245,14 +23051,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -20264,9 +23070,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -21280,14 +24086,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -21299,9 +24105,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -22315,14 +25121,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -22334,9 +25140,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
@@ -22660,14 +25466,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -22679,9 +25485,9 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 21
+     "delta": 41
     },
     "mcap": {
      "before": {
