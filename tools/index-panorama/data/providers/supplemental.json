@@ -1,8 +1,8 @@
 {
  "provider": "supplemental",
- "retrievedAt": "2026-12-14T12:42:19Z",
- "builtAt": "2026-12-14T12:43:24Z",
- "asOf": "2026-12-14",
+ "retrievedAt": "2026-12-15T10:28:13Z",
+ "builtAt": "2026-12-15T10:29:12Z",
+ "asOf": "2026-12-15",
  "series": {
   "000001.SH": {
    "fields": {
@@ -143,7 +143,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       232766.33,
@@ -160,7 +161,8 @@
       228831.68,
       226754.02,
       229401.97,
-      227045.02
+      227045.02,
+      234324.65
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -228,7 +230,7 @@
    },
    "componentNum": {
     "value": 500,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399001",
@@ -254,7 +256,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       125537.59,
@@ -271,7 +274,8 @@
       123229.36,
       122053.34,
       123513.24,
-      122245.05
+      122245.05,
+      125425.16
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -304,7 +308,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       71779.43,
@@ -321,7 +326,8 @@
       68962.61,
       68056.63,
       69078.47,
-      68359.16
+      68359.16,
+      70908.82
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -389,7 +395,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399006",
@@ -415,7 +421,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       40991.24,
@@ -432,7 +439,8 @@
       39465.59,
       38909.26,
       39500.55,
-      39122.19
+      39122.19,
+      40020.54
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1433,7 +1441,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       163394.86,
@@ -1450,7 +1459,8 @@
       157766.33,
       156312.42,
       158423.37,
-      157882.47
+      157882.47,
+      158437.07
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1518,7 +1528,7 @@
    },
    "componentNum": {
     "value": 2000,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399303",
@@ -1544,7 +1554,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       85193.17,
@@ -1561,7 +1572,8 @@
       82176.35,
       81371.09,
       82469.87,
-      82005.64
+      82005.64,
+      82913.88
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1891,14 +1903,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       128340.89,
       128651.13,
       127370.22,
       128749.86,
-      127573.91
+      127573.91,
+      132937.17
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -1966,7 +1980,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399004",
@@ -1982,14 +1996,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       68939.43,
       68828.83,
       68068.22,
       68842.29,
-      68303.39
+      68303.39,
+      71027.03
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2012,14 +2028,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       67284.12,
       67833.8,
       67314.11,
       67990.7,
-      67121.93
+      67121.93,
+      70390.61
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2087,7 +2105,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399005",
@@ -2103,14 +2121,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       35056.04,
       35295.42,
       35017.93,
       35366.66,
-      34854.74
+      34854.74,
+      36784.38
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2133,14 +2153,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       357145.75,
       361770.52,
       358188.24,
       362899.97,
-      360364.74
+      360364.74,
+      362703.18
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2208,7 +2230,7 @@
    },
    "componentNum": {
     "value": 0,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399106",
@@ -2224,14 +2246,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       357145.75,
       361770.52,
       358188.24,
       362899.97,
-      360364.74
+      360364.74,
+      362703.18
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2254,14 +2278,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       128340.89,
       128651.13,
       127370.22,
       128749.86,
-      127573.91
+      127573.91,
+      132937.17
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2329,7 +2355,7 @@
    },
    "componentNum": {
     "value": 100,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399330",
@@ -2345,14 +2371,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       68939.43,
       68828.83,
       68068.22,
       68842.29,
-      68303.39
+      68303.39,
+      71027.03
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2561,14 +2589,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       124948.3,
       126674.05,
       125527.93,
       127001.76,
-      126177.08
+      126177.08,
+      127289.81
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -2636,7 +2666,7 @@
    },
    "componentNum": {
     "value": 0,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399101",
@@ -2652,14 +2682,16 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       112236.37,
       113763.19,
       112717.71,
       114025.42,
-      113290.94
+      113290.94,
+      114242.79
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -3188,10 +3220,12 @@
    "fields": {
     "mcap": {
      "d": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
-      47862.94
+      47862.94,
+      47705.96
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -3259,7 +3293,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399673",
@@ -3271,10 +3305,12 @@
    "extras": {
     "mcapFreeFloat": {
      "d": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
-      29781.56
+      29781.56,
+      30741.71
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -3293,10 +3329,12 @@
    "fields": {
     "mcap": {
      "d": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
-      83068.77
+      83068.77,
+      85482.19
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -3364,7 +3402,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "source": {
      "label": "国证指数官网·指数列表",
      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399850",
@@ -3376,10 +3414,12 @@
    "extras": {
     "mcapFreeFloat": {
      "d": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
-      48026.46
+      48026.46,
+      52594.92
      ],
      "source": {
       "label": "国证指数官网·指数列表",
@@ -8729,7 +8769,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       13.43,
@@ -8782,7 +8823,8 @@
       12.62,
       12.61,
       12.5,
-      12.55
+      12.55,
+      12.44
      ],
      "source": {
       "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
@@ -8859,7 +8901,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       3.05,
@@ -8912,7 +8955,8 @@
       3.21,
       3.22,
       3.24,
-      3.23
+      3.23,
+      3.26
      ],
      "source": {
       "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
@@ -8975,7 +9019,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       568.26,
@@ -9027,7 +9072,8 @@
       603.74,
       565.19,
       574.49,
-      733.89
+      733.89,
+      573.88
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -9041,7 +9087,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -9065,7 +9111,7 @@
    },
    "componentNum": {
     "value": 95,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsi",
@@ -9127,7 +9173,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       665.1,
@@ -9180,7 +9227,8 @@
       662.85,
       674.28,
       860.46,
-      671.73
+      671.73,
+      637.22
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -9429,7 +9477,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       267.78,
@@ -9481,7 +9530,8 @@
       532.7,
       384.4,
       466.77,
-      630.74
+      630.74,
+      479.01
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -9495,7 +9545,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -9519,7 +9569,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech",
@@ -9581,7 +9631,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       313.41,
@@ -9634,7 +9685,8 @@
       450.82,
       547.85,
       739.53,
-      560.68
+      560.68,
+      491.57
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -9767,7 +9819,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       11.9,
@@ -9820,7 +9873,8 @@
       11.55,
       11.59,
       11.57,
-      11.66
+      11.66,
+      11.58
      ],
      "source": {
       "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
@@ -9897,7 +9951,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       2.9,
@@ -9950,7 +10005,8 @@
       2.99,
       2.99,
       2.99,
-      2.97
+      2.97,
+      2.99
      ],
      "source": {
       "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
@@ -10013,7 +10069,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       378.46,
@@ -10065,7 +10122,8 @@
       565.86,
       467.78,
       503.16,
-      701.18
+      701.18,
+      554.02
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -10079,7 +10137,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -10103,7 +10161,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscei",
@@ -10165,7 +10223,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       442.95,
@@ -10218,7 +10277,8 @@
       548.6,
       590.55,
       822.11,
-      648.48
+      648.48,
+      603.04
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -10409,7 +10469,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       6.85,
@@ -10442,7 +10503,8 @@
       6.74,
       6.73,
       6.74,
-      6.84
+      6.84,
+      6.83
      ],
      "source": {
       "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
@@ -10499,7 +10561,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       6.78,
@@ -10532,7 +10595,8 @@
       6.89,
       6.89,
       6.88,
-      6.78
+      6.78,
+      6.8
      ],
      "source": {
       "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
@@ -10575,7 +10639,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       138.44,
@@ -10607,7 +10672,8 @@
       70.0,
       68.8,
       69.38,
-      97.66
+      97.66,
+      83.6
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -10621,7 +10687,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -10645,7 +10711,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshylv",
@@ -10687,7 +10753,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       163.38,
@@ -10720,7 +10787,8 @@
       80.69,
       81.43,
       114.5,
-      97.85
+      97.85,
+      100.44
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -10871,7 +10939,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       442.1,
@@ -10903,7 +10972,8 @@
       482.15,
       363.42,
       418.13,
-      607.35
+      607.35,
+      448.85
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -10917,7 +10987,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -10941,7 +11011,7 @@
    },
    "componentNum": {
     "value": 31,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscne",
@@ -10983,7 +11053,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       521.75,
@@ -11016,7 +11087,8 @@
       426.21,
       490.76,
       712.1,
-      525.38
+      525.38,
+      455.53
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -11167,7 +11239,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       299.81,
@@ -11199,7 +11272,8 @@
       169.71,
       188.88,
       172.13,
-      203.45
+      203.45,
+      195.64
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -11213,7 +11287,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -11237,7 +11311,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsmchyi",
@@ -11279,7 +11353,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       353.83,
@@ -11312,7 +11387,8 @@
       221.52,
       202.03,
       238.54,
-      229.0
+      229.0,
+      229.65
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -11463,7 +11539,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       251.88,
@@ -11495,7 +11572,8 @@
       153.75,
       176.32,
       149.08,
-      175.42
+      175.42,
+      168.35
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -11509,7 +11587,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -11533,7 +11611,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsschky",
@@ -11575,7 +11653,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       297.26,
@@ -11608,7 +11687,8 @@
       206.78,
       174.97,
       205.67,
-      197.05
+      197.05,
+      204.64
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -11759,7 +11839,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       113.93,
@@ -11791,7 +11872,8 @@
       99.41,
       119.11,
       121.26,
-      138.72
+      138.72,
+      87.04
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -11805,7 +11887,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -11829,7 +11911,7 @@
    },
    "componentNum": {
     "value": 88,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshci",
@@ -11871,7 +11953,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       134.46,
@@ -11904,7 +11987,8 @@
       139.69,
       142.32,
       162.65,
-      101.88
+      101.88,
+      103.73
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -12055,7 +12139,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       54.46,
@@ -12087,7 +12172,8 @@
       56.73,
       58.86,
       71.03,
-      86.29
+      86.29,
+      45.01
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12101,7 +12187,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -12125,7 +12211,7 @@
    },
    "componentNum": {
     "value": 40,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsidi",
@@ -12167,7 +12253,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       64.27,
@@ -12200,7 +12287,8 @@
       69.03,
       83.37,
       101.17,
-      52.68
+      52.68,
+      60.81
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -12351,7 +12439,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       88.98,
@@ -12383,7 +12472,8 @@
       81.86,
       103.64,
       99.27,
-      111.0
+      111.0,
+      65.46
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12397,7 +12487,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -12421,7 +12511,7 @@
    },
    "componentNum": {
     "value": 30,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsbio",
@@ -12463,7 +12553,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       105.01,
@@ -12496,7 +12587,8 @@
       121.55,
       116.51,
       130.15,
-      76.62
+      76.62,
+      86.15
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -12647,7 +12739,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       158.82,
@@ -12679,7 +12772,8 @@
       91.14,
       119.18,
       93.01,
-      103.99
+      103.99,
+      104.36
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12693,7 +12787,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -12717,7 +12811,7 @@
    },
    "componentNum": {
     "value": 40,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscsoy",
@@ -12759,7 +12853,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       187.43,
@@ -12792,7 +12887,8 @@
       139.77,
       109.16,
       121.92,
-      122.15
+      122.15,
+      113.77
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -12943,7 +13039,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       271.95,
@@ -12975,7 +13072,8 @@
       175.92,
       175.84,
       182.59,
-      178.34
+      178.34,
+      155.71
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12989,7 +13087,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -13013,7 +13111,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscsoe",
@@ -13055,7 +13153,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       320.95,
@@ -13088,7 +13187,8 @@
       206.22,
       214.31,
       209.1,
-      182.26
+      182.26,
+      176.96
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -13245,7 +13345,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssshid",
@@ -13392,7 +13492,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       54.46,
@@ -13424,7 +13525,8 @@
       56.73,
       58.86,
       71.03,
-      86.29
+      86.29,
+      45.01
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -13438,7 +13540,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -13462,7 +13564,7 @@
    },
    "componentNum": {
     "value": 40,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscid",
@@ -13504,7 +13606,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       64.27,
@@ -13537,7 +13640,8 @@
       69.03,
       83.37,
       101.17,
-      52.68
+      52.68,
+      60.81
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -13688,7 +13792,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       71.99,
@@ -13720,7 +13825,8 @@
       65.01,
       57.05,
       73.39,
-      81.1
+      81.1,
+      92.38
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -13734,7 +13840,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -13758,7 +13864,7 @@
    },
    "componentNum": {
     "value": 50,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscgsi",
@@ -13800,7 +13906,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       84.96,
@@ -13833,7 +13940,8 @@
       66.91,
       86.14,
       95.09,
-      108.13
+      108.13,
+      81.91
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -13984,7 +14092,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       321.71,
@@ -14016,7 +14125,8 @@
       335.17,
       227.51,
       255.74,
-      427.47
+      427.47,
+      334.21
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -14030,7 +14140,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -14054,7 +14164,7 @@
    },
    "componentNum": {
     "value": 30,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsiii",
@@ -14096,7 +14206,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       379.67,
@@ -14129,7 +14240,8 @@
       266.82,
       300.16,
       501.2,
-      391.19
+      391.19,
+      330.43
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -14280,7 +14392,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       413.64,
@@ -14312,7 +14425,8 @@
       439.44,
       294.92,
       379.14,
-      535.48
+      535.48,
+      397.24
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -14326,7 +14440,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -14350,7 +14464,7 @@
    },
    "componentNum": {
     "value": 31,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssciti",
@@ -14392,7 +14506,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       488.17,
@@ -14425,7 +14540,8 @@
       345.88,
       444.99,
       627.83,
-      464.97
+      464.97,
+      397.06
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -14576,7 +14692,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       410.52,
@@ -14608,7 +14725,8 @@
       436.11,
       292.95,
       376.81,
-      533.24
+      533.24,
+      397.01
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -14622,7 +14740,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -14646,7 +14764,7 @@
    },
    "componentNum": {
     "value": 31,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssct",
@@ -14688,7 +14806,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       484.49,
@@ -14721,7 +14840,8 @@
       343.57,
       442.26,
       625.21,
-      464.7
+      464.7,
+      396.71
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -14872,7 +14992,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       769.35,
@@ -14904,7 +15025,8 @@
       576.29,
       546.43,
       541.25,
-      690.51
+      690.51,
+      556.31
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -14918,7 +15040,7 @@
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
        "unmatchedDates": [
-        "2026-12-14"
+        "2026-12-15"
        ]
       }
      },
@@ -14942,7 +15064,7 @@
    },
    "componentNum": {
     "value": 91,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": {
      "label": "恒生指数公司官网·成分股",
      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsisc",
@@ -14984,7 +15106,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "v": [
       907.97,
@@ -15017,7 +15140,8 @@
       640.84,
       635.26,
       809.6,
-      651.16
+      651.16,
+      616.01
      ],
      "source": {
       "label": "恒生指数公司官网·Index Performance Summary",
@@ -26480,7 +26604,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       20.3,
@@ -26498,7 +26623,8 @@
       19.57,
       19.57,
       18.96,
-      18.9
+      18.9,
+      18.71
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -26540,7 +26666,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
      ],
      "v": [
       1.52,
@@ -26558,7 +26685,8 @@
       1.6,
       1.57,
       1.62,
-      1.63
+      1.63,
+      1.65
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -29098,6 +29226,11 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
@@ -29118,22 +29251,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29148,12 +29271,17 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29163,17 +29291,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29193,22 +29321,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29218,7 +29331,27 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29228,7 +29361,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29239,11 +29372,6 @@
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -29259,8 +29387,8 @@
  ],
  "mode": "online",
  "lastOnline": {
-  "retrievedAt": "2026-12-14T12:42:19Z",
-  "finishedAt": "2026-12-14T12:43:24Z",
+  "retrievedAt": "2026-12-15T10:28:13Z",
+  "finishedAt": "2026-12-15T10:29:11Z",
   "errorCount": 33
  }
 }
