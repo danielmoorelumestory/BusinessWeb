@@ -18960,40 +18960,6 @@
     }
    }
   },
-  "000002.SH": {
-   "fields": {
-    "eps": {
-     "d": [],
-     "v": [],
-     "status": "unavailable",
-     "reason": "原站指数全景名册没有该指数（已核对 ixPanel roster），保留缺失，不用其他来源替代",
-     "frequency": "",
-     "source": {
-      "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
-      "url": "https://lishenqi.vip/#/panorama",
-      "unit": "元",
-      "method": ""
-     }
-    }
-   }
-  },
-  "000003.SH": {
-   "fields": {
-    "eps": {
-     "d": [],
-     "v": [],
-     "status": "unavailable",
-     "reason": "原站指数全景名册没有该指数（已核对 ixPanel roster），保留缺失，不用其他来源替代",
-     "frequency": "",
-     "source": {
-      "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",
-      "url": "https://lishenqi.vip/#/panorama",
-      "unit": "元",
-      "method": ""
-     }
-    }
-   }
-  },
   "399101.SZ": {
    "fields": {
     "eps": {

@@ -117,11 +117,7 @@ INDICES = [
     # 2026-12-05 再补（协调者按原站登录后名册）：同样逐只核对腾讯名称/收盘/成交额与中证或国证官网 2026-12-04 值；
     # floor：中证编制的取 index-basic-info basicDate，国证的取国证日行情首条基点。
     dict(code="399330.SZ", name="深证100", category="宽基谱系", description="深证100价格指数（399004 为其全收益版）", tsym="sz399330", csi=None, cache=None, floor="2002-12-31", market="A"),
-    dict(code="000002.SH", name="上证A指", category="宽基谱系", description="上交所全部A股", tsym="sh000002", csi="000002", cache=None, floor="1990-12-19", market="A"),
-    dict(code="000003.SH", name="上证B指", category="宽基谱系", description="上交所全部B股（美元计价）", tsym="sh000003", csi="000003", cache=None, floor="1992-02-21", market="A",
-         amt_block="B股以美元交易，腾讯与中证给出的成交额未标明币种，无法确认为人民币亿元，不采用",
-         turn_block=("腾讯 sh000003 换手与成交量反推的流通股本在 2022~2026 年多次单日偏离 21 日中位数 6%~52%"
-                     "（如 2025-06-30 +52%），无法核实，不采用")),
+    # 2026-12-15 用户要求删去上证A指（000002）、上证B指（000003）：不需要，且两只都没有 PB 来源。
     dict(code="399101.SZ", name="中小综指", category="宽基谱系", description="深市中小企业板块综合（原中小板综指）", tsym="sz399101", csi=None, cache=None, floor="2005-06-07", market="A"),
     # 2026-12-14 补：用户要求的常见 ETF 宽基（北证50 用户不要）。中证编制的 6 只核对 index-basic-info 全称/基日（floor=基日），
     # 国证的 2 只取国证日行情首条基点；腾讯代码用 qt.gtimg.cn 名称核对，腾讯无日K的 930050/931643 点位取中证 index-perf。
@@ -173,9 +169,9 @@ INDICES = [
     dict(code="931152.CSI", name="创新药", category="行业与主题", description="中证创新药产业指数", tsym=None, csi="931152", cache=None, floor="2014-12-31", market="A"),
     dict(code="930743.CSI", name="生物科技", category="行业与主题", description="中证生物科技主题指数", tsym=None, csi="930743", cache=None, floor="2011-12-31", market="A"),
     dict(code="399997.SZ", name="中证白酒", category="行业与主题", description="中证白酒指数", tsym="sz399997", csi="399997", cache=None, floor="2008-12-31", market="A"),
-    dict(code="930653.CSI", name="食品饮料", category="行业与主题", description="中证食品饮料指数", tsym=None, csi="930653", cache=None, floor="2004-12-31", market="A"),
+    dict(code="930653.CSI", name="中证食品饮料", category="行业与主题", description="中证食品饮料指数", tsym=None, csi="930653", cache=None, floor="2004-12-31", market="A"),
     dict(code="399998.SZ", name="中证煤炭", category="行业与主题", description="中证煤炭指数", tsym="sz399998", csi="399998", cache=None, floor="2008-12-31", market="A"),
-    dict(code="000819.SH", name="有色金属", category="行业与主题", description="中证申万有色金属指数", tsym="sh000819", csi="000819", cache=None, floor="2004-12-31", market="A"),
+    dict(code="000819.SH", name="中证有色金属", category="行业与主题", description="中证申万有色金属指数", tsym="sh000819", csi="000819", cache=None, floor="2004-12-31", market="A"),
     dict(code="930606.CSI", name="中证钢铁", category="行业与主题", description="中证钢铁指数", tsym=None, csi="930606", cache=None, floor="2008-12-31", market="A"),
     dict(code="000949.SH", name="中证农业", category="行业与主题", description="中证农业主题指数", tsym="sh000949", csi="000949", cache=None, floor="2004-12-31", market="A"),
     dict(code="399973.SZ", name="中证国防", category="行业与主题", description="中证国防指数", tsym="sz399973", csi="399973", cache=None, floor="2011-06-30", market="A"),

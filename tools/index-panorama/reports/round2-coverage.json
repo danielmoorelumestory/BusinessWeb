@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-15T10:31:17Z",
+ "generatedAt": "2026-12-15T11:10:52Z",
  "asOf": "2026-12-15",
  "mode": "enrich-only",
  "before": {
   "baseline": "reports/round2-baseline.json",
   "baselineAsOf": "2026-11-13",
-  "previousBundleGeneratedAt": "2026-12-15T10:21:27Z"
+  "previousBundleGeneratedAt": "2026-12-15T10:57:39Z"
  },
  "providers": {
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
    "retrievedAt": "2026-12-15T10:28:12Z",
-   "codes": 112,
-   "okFields": 201,
+   "codes": 110,
+   "okFields": 197,
    "errors": [],
    "rejected": [],
    "unknownCodes": []
@@ -22,8 +22,8 @@
    "status": "ok",
    "path": "data/providers/supplemental.json",
    "retrievedAt": "2026-12-15T10:28:13Z",
-   "codes": 127,
-   "okFields": 104,
+   "codes": 125,
+   "okFields": 102,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
@@ -66,7 +66,7 @@
    "status": "ok",
    "path": "data/providers/original_eps.json",
    "retrievedAt": "2026-12-15T10:29:22.719Z",
-   "codes": 127,
+   "codes": 125,
    "okFields": 15,
    "errors": [],
    "rejected": [],
@@ -85,22 +85,22 @@
  },
  "summary": {
   "price": {
-   "beforeNonEmpty": 128,
-   "afterNonEmpty": 127,
+   "beforeNonEmpty": 126,
+   "afterNonEmpty": 125,
    "filled": [],
    "lost": [
     "IXIC.US"
    ]
   },
   "chg": {
-   "beforeNonEmpty": 127,
-   "afterNonEmpty": 127,
+   "beforeNonEmpty": 125,
+   "afterNonEmpty": 125,
    "filled": [],
    "lost": []
   },
   "pe": {
-   "beforeNonEmpty": 60,
-   "afterNonEmpty": 108,
+   "beforeNonEmpty": 72,
+   "afterNonEmpty": 106,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -114,12 +114,6 @@
     "000906.SH",
     "000985.SH",
     "399303.SZ",
-    "000510.SH",
-    "000904.SH",
-    "000698.SH",
-    "000680.SH",
-    "399673.SZ",
-    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -137,24 +131,16 @@
     "000993.SH",
     "000994.SH",
     "000995.SH",
-    "399998.SZ",
-    "000819.SH",
-    "000949.SH",
-    "399973.SZ",
-    "399809.SZ",
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "HSHYLV.HK",
-    "HSSCNE.HK",
     "SPX.US",
-    "NDX.US",
     "DJI.US"
    ],
    "lost": []
   },
   "pb": {
-   "beforeNonEmpty": 31,
+   "beforeNonEmpty": 40,
    "afterNonEmpty": 64,
    "filled": [
     "000001.SH",
@@ -167,8 +153,6 @@
     "000852.SH",
     "000903.SH",
     "399303.SZ",
-    "399673.SZ",
-    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -179,23 +163,16 @@
     "000989.SH",
     "000991.SH",
     "000993.SH",
-    "931079.CSI",
-    "399989.SZ",
-    "399997.SZ",
-    "399998.SZ",
-    "H30269.CSI",
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "HSSCNE.HK",
-    "SPX.US",
-    "NDX.US"
+    "SPX.US"
    ],
    "lost": []
   },
   "dy": {
-   "beforeNonEmpty": 60,
-   "afterNonEmpty": 105,
+   "beforeNonEmpty": 70,
+   "afterNonEmpty": 103,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -208,10 +185,6 @@
     "000903.SH",
     "000906.SH",
     "000985.SH",
-    "000510.SH",
-    "000904.SH",
-    "000698.SH",
-    "000680.SH",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -229,25 +202,17 @@
     "000993.SH",
     "000994.SH",
     "000995.SH",
-    "399998.SZ",
-    "000819.SH",
-    "000949.SH",
-    "399973.SZ",
-    "399809.SZ",
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "HSHYLV.HK",
-    "HSSCNE.HK",
     "SPX.US",
-    "NDX.US",
     "DJI.US"
    ],
    "lost": []
   },
   "mcap": {
-   "beforeNonEmpty": 31,
-   "afterNonEmpty": 105,
+   "beforeNonEmpty": 74,
+   "afterNonEmpty": 103,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -261,24 +226,6 @@
     "000906.SH",
     "000985.SH",
     "399303.SZ",
-    "932000.CSI",
-    "000010.SH",
-    "000009.SH",
-    "399004.SZ",
-    "399005.SZ",
-    "399106.SZ",
-    "399330.SZ",
-    "000002.SH",
-    "000003.SH",
-    "399101.SZ",
-    "000510.SH",
-    "930050.CSI",
-    "000904.SH",
-    "000698.SH",
-    "000680.SH",
-    "931643.CSI",
-    "399673.SZ",
-    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -295,65 +242,23 @@
     "000992.SH",
     "000993.SH",
     "000994.SH",
-    "000995.SH",
-    "H30184.CSI",
-    "H30202.CSI",
-    "931160.CSI",
-    "931775.CSI",
-    "930697.CSI",
-    "H30199.CSI",
-    "990001.CSI",
-    "930651.CSI",
-    "930713.CSI",
-    "H30590.CSI",
-    "931079.CSI",
-    "931151.CSI",
-    "399976.SZ",
-    "931719.CSI",
-    "399989.SZ",
-    "931152.CSI",
-    "930743.CSI",
-    "399997.SZ",
-    "930653.CSI",
-    "399998.SZ",
-    "000819.SH",
-    "930606.CSI",
-    "000949.SH",
-    "399973.SZ",
-    "931066.CSI",
-    "H30269.CSI",
-    "399809.SZ"
+    "000995.SH"
    ],
    "lost": []
   },
   "amt": {
-   "beforeNonEmpty": 104,
-   "afterNonEmpty": 122,
+   "beforeNonEmpty": 118,
+   "afterNonEmpty": 121,
    "filled": [
     "HSI.HK",
     "HSTECH.HK",
-    "HSCEI.HK",
-    "HSHYLV.HK",
-    "HSSCNE.HK",
-    "HSMCHYI.HK",
-    "HSSCHKY.HK",
-    "HSHCI.HK",
-    "HSIDI.HK",
-    "HSBIO.HK",
-    "HSSCSOY.HK",
-    "HSCSOE.HK",
-    "HSSCID.HK",
-    "HSCGSI.HK",
-    "HSIII.HK",
-    "HSSCITI.HK",
-    "HSSCT.HK",
-    "HSISC.HK"
+    "HSCEI.HK"
    ],
    "lost": []
   },
   "turn": {
-   "beforeNonEmpty": 53,
-   "afterNonEmpty": 82,
+   "beforeNonEmpty": 52,
+   "afterNonEmpty": 81,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -410,7 +315,7 @@
    "lost": []
   },
   "roe": {
-   "beforeNonEmpty": 0,
+   "beforeNonEmpty": 8,
    "afterNonEmpty": 30,
    "filled": [
     "399001.SZ",
@@ -431,18 +336,10 @@
     "000989.SH",
     "000991.SH",
     "000993.SH",
-    "931079.CSI",
-    "931719.CSI",
-    "399989.SZ",
-    "399997.SZ",
-    "399998.SZ",
-    "H30269.CSI",
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "HSSCNE.HK",
-    "SPX.US",
-    "NDX.US"
+    "SPX.US"
    ],
    "lost": []
   },
@@ -453,22 +350,20 @@
    "lost": []
   },
   "volume": {
-   "beforeNonEmpty": 83,
-   "afterNonEmpty": 83,
+   "beforeNonEmpty": 81,
+   "afterNonEmpty": 81,
    "filled": [],
    "lost": []
   },
   "np": {
-   "beforeNonEmpty": 0,
+   "beforeNonEmpty": 1,
    "afterNonEmpty": 1,
-   "filled": [
-    "931719.CSI"
-   ],
+   "filled": [],
    "lost": []
   },
   "componentNum": {
-   "beforeNonEmpty": 29,
-   "afterNonEmpty": 92,
+   "beforeNonEmpty": 58,
+   "afterNonEmpty": 90,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -482,15 +377,6 @@
     "000906.SH",
     "000985.SH",
     "399303.SZ",
-    "399004.SZ",
-    "399005.SZ",
-    "399330.SZ",
-    "000510.SH",
-    "000904.SH",
-    "000698.SH",
-    "000680.SH",
-    "399673.SZ",
-    "399850.SZ",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -508,31 +394,9 @@
     "000993.SH",
     "000994.SH",
     "000995.SH",
-    "399998.SZ",
-    "000819.SH",
-    "000949.SH",
-    "399973.SZ",
-    "399809.SZ",
     "HSI.HK",
     "HSTECH.HK",
-    "HSCEI.HK",
-    "HSHYLV.HK",
-    "HSSCNE.HK",
-    "HSMCHYI.HK",
-    "HSSCHKY.HK",
-    "HSHCI.HK",
-    "HSIDI.HK",
-    "HSBIO.HK",
-    "HSSCSOY.HK",
-    "HSCSOE.HK",
-    "HSSSHID.HK",
-    "HSSCID.HK",
-    "HSCGSI.HK",
-    "HSIII.HK",
-    "HSSCITI.HK",
-    "HSSCT.HK",
-    "HSISC.HK",
-    "NDX.US"
+    "HSCEI.HK"
    ],
    "lost": []
   }
@@ -600,9 +464,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3689,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -625,9 +489,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -650,9 +514,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -675,9 +539,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -750,9 +614,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1067,
+      "first": "2005-01-04",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -945,9 +809,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -970,9 +834,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -995,9 +859,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 18,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1020,9 +884,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 16,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1095,9 +959,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1067,
+      "first": "2005-01-04",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -1120,9 +984,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1290,9 +1154,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1315,9 +1179,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1340,9 +1204,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 18,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1365,9 +1229,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 16,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1440,9 +1304,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 804,
+      "first": "2010-06-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -1465,9 +1329,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1635,9 +1499,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1564,
+      "first": "2020-07-06",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1660,9 +1524,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 359,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1685,9 +1549,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1710,9 +1574,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1785,9 +1649,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 311,
+      "first": "2020-07-24",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -1810,9 +1674,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 359,
+      "first": "2019-12-31",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -1980,9 +1844,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2005,9 +1869,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2030,9 +1894,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2055,9 +1919,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2130,9 +1994,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1067,
+      "first": "2005-01-04",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -2155,9 +2019,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-30",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2325,9 +2189,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2350,9 +2214,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2375,9 +2239,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2400,9 +2264,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2475,9 +2339,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1054,
+      "first": "2005-04-14",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -2500,9 +2364,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 366,
+      "first": "2019-11-20",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2670,9 +2534,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2695,9 +2559,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2720,9 +2584,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2745,9 +2609,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -2820,9 +2684,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 969,
+      "first": "2007-01-15",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -2845,9 +2709,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3015,9 +2879,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3511,
+      "first": "2012-06-29",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3040,9 +2904,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3065,9 +2929,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3090,9 +2954,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3165,9 +3029,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 592,
+      "first": "2014-10-21",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -3190,9 +3054,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3360,9 +3224,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3385,9 +3249,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3410,9 +3274,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3435,9 +3299,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3510,9 +3374,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1000,
+      "first": "2006-05-31",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -3535,9 +3399,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-30",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3705,9 +3569,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3755,9 +3619,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3780,9 +3644,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -3855,9 +3719,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 969,
+      "first": "2007-01-15",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -4050,9 +3914,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4100,9 +3964,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4125,9 +3989,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4395,9 +4259,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 16,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4420,9 +4284,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 16,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4470,9 +4334,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 16,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4785,13 +4649,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 43,
+      "first": "2026-10-15",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 43,
+      "first": "2026-10-15",
       "last": "2026-12-14"
      },
      "after": {
@@ -4806,18 +4670,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 23
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -4829,9 +4693,9 @@
       "first": "2026-11-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 19
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -5155,14 +5019,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-12-07",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-12-07",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -5174,9 +5038,9 @@
       "first": "2026-12-07",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 5
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -5425,12 +5289,12 @@
     },
     "pe": {
      "before": {
-      "count": 3690,
+      "count": 3691,
       "first": "2011-06-28",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 3690,
+      "count": 3691,
       "first": "2011-06-28",
       "last": "2026-12-14"
      },
@@ -5446,7 +5310,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -5500,14 +5364,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-12-07",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-12-07",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -5519,9 +5383,9 @@
       "first": "2026-12-07",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 5
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -5845,14 +5709,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -5864,9 +5728,9 @@
       "first": "2026-12-04",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 6
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -6044,7 +5908,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 100,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -6053,7 +5917,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -6190,14 +6054,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -6209,9 +6073,9 @@
       "first": "2026-12-04",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 6
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -6389,7 +6253,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 100,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -6398,7 +6262,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -6535,14 +6399,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -6554,9 +6418,9 @@
       "first": "2026-12-04",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 6
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -6882,14 +6746,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -6901,9 +6765,9 @@
       "first": "2026-12-04",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 6
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -7081,702 +6945,12 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 100,
      "after": {
       "status": "ok",
       "provider": "supplemental",
       "date": "2026-12-14",
       "value": 100,
-      "reason": "",
-      "rejected": []
-     },
-     "filled": true,
-     "lost": false
-    }
-   }
-  },
-  {
-   "code": "000002.SH",
-   "name": "上证A指",
-   "included": true,
-   "fields": {
-    "price": {
-     "before": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "tencent",
-      "frequency": "daily",
-      "unit": "点",
-      "reason": "",
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "chg": {
-     "before": {
-      "count": 5330,
-      "first": "2005-01-05",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5330,
-      "first": "2005-01-05",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "derived",
-      "frequency": "daily",
-      "unit": "%",
-      "reason": "",
-      "count": 5330,
-      "first": "2005-01-05",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "pe": {
-     "before": {
-      "count": 3689,
-      "first": "2011-06-28",
-      "last": "2026-12-14"
-     },
-     "previousBundle": {
-      "count": 3689,
-      "first": "2011-06-28",
-      "last": "2026-12-14"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "csi",
-      "frequency": "daily",
-      "unit": "倍",
-      "reason": "",
-      "count": 3689,
-      "first": "2011-06-28",
-      "last": "2026-12-14"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "pb": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "dy": {
-     "before": {
-      "count": 26,
-      "first": "2026-11-09",
-      "last": "2026-12-14"
-     },
-     "previousBundle": {
-      "count": 26,
-      "first": "2026-11-09",
-      "last": "2026-12-14"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "csi_indicator",
-      "frequency": "daily",
-      "unit": "%",
-      "reason": "",
-      "count": 26,
-      "first": "2026-11-09",
-      "last": "2026-12-14"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "mcap": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "ok",
-      "provider": "supplemental",
-      "frequency": "single",
-      "unit": "亿元",
-      "reason": "",
-      "count": 5,
-      "first": "2026-12-07",
-      "last": "2026-12-14"
-     },
-     "filled": true,
-     "lost": false,
-     "delta": 5
-    },
-    "amt": {
-     "before": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "tencent",
-      "frequency": "daily",
-      "unit": "亿元",
-      "reason": "",
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "turn": {
-     "before": {
-      "count": 2436,
-      "first": "2016-12-05",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 2436,
-      "first": "2016-12-05",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "tencent",
-      "frequency": "daily",
-      "unit": "%",
-      "reason": "",
-      "count": 2436,
-      "first": "2016-12-05",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "eps": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推；original_eps: 原站指数全景名册没有该指数（已核对 ixPanel roster），保留缺失，不用其他来源替代",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "roe": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "bps": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "volume": {
-     "before": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "tencent",
-      "frequency": "daily",
-      "unit": "股",
-      "reason": "",
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "np": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "无任何已接入来源",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "componentNum": {
-     "before": 2203,
-     "after": {
-      "status": "ok",
-      "provider": "csi",
-      "date": "2026-12-14",
-      "value": 2203,
-      "reason": "",
-      "rejected": []
-     },
-     "filled": false,
-     "lost": false
-    }
-   }
-  },
-  {
-   "code": "000003.SH",
-   "name": "上证B指",
-   "included": true,
-   "fields": {
-    "price": {
-     "before": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "tencent",
-      "frequency": "daily",
-      "unit": "点",
-      "reason": "",
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "chg": {
-     "before": {
-      "count": 5330,
-      "first": "2005-01-05",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5330,
-      "first": "2005-01-05",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "derived",
-      "frequency": "daily",
-      "unit": "%",
-      "reason": "",
-      "count": 5330,
-      "first": "2005-01-05",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "pe": {
-     "before": {
-      "count": 3685,
-      "first": "2011-06-28",
-      "last": "2026-12-14"
-     },
-     "previousBundle": {
-      "count": 3685,
-      "first": "2011-06-28",
-      "last": "2026-12-14"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "csi",
-      "frequency": "daily",
-      "unit": "倍",
-      "reason": "",
-      "count": 3685,
-      "first": "2011-06-28",
-      "last": "2026-12-14"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "pb": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 无同口径公开PB来源。已查：中证 indexCsiDsPe 仅 PE；中证 indicator.xls 无 PB；中证 data-service/indexValuation 仅 8 只主要指数最新单期；国证 indexList 仅国证指数；蛋卷估值表未覆盖该指数；乐咕乐股 API 需页面 token（上一轮 403/401，不绕过）；中证 dataServer 行业市盈率为行业分类而非本指数，不作代理。",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "dy": {
-     "before": {
-      "count": 26,
-      "first": "2026-11-09",
-      "last": "2026-12-14"
-     },
-     "previousBundle": {
-      "count": 26,
-      "first": "2026-11-09",
-      "last": "2026-12-14"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "csi_indicator",
-      "frequency": "daily",
-      "unit": "%",
-      "reason": "",
-      "count": 26,
-      "first": "2026-11-09",
-      "last": "2026-12-14"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "mcap": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "ok",
-      "provider": "supplemental",
-      "frequency": "single",
-      "unit": "亿元",
-      "reason": "",
-      "count": 5,
-      "first": "2026-12-07",
-      "last": "2026-12-14"
-     },
-     "filled": true,
-     "lost": false,
-     "delta": 5
-    },
-    "amt": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "tencent: B股以美元交易，腾讯与中证给出的成交额未标明币种，无法确认为人民币亿元，不采用",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "turn": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "tencent: 腾讯 sh000003 换手与成交量反推的流通股本在 2022~2026 年多次单日偏离 21 日中位数 6%~52%（如 2025-06-30 +52%），无法核实，不采用；supplemental: 已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "eps": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "supplemental: 中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推；original_eps: 原站指数全景名册没有该指数（已核对 ixPanel roster），保留缺失，不用其他来源替代",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "roe": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 无公开 ROE 来源：蛋卷估值表未覆盖该指数（列表 63 项，见报告）；中证/国证官网接口不披露指数 ROE；不用 PE/PB 推算。；supplemental: 中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "bps": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "supplemental: 中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "volume": {
-     "before": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "previousBundle": {
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "after": {
-      "status": "ok",
-      "provider": "tencent",
-      "frequency": "daily",
-      "unit": "股",
-      "reason": "",
-      "count": 5331,
-      "first": "2005-01-04",
-      "last": "2026-12-15"
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "np": {
-     "before": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "无任何已接入来源",
-      "count": 0,
-      "first": null,
-      "last": null
-     },
-     "filled": false,
-     "lost": false,
-     "delta": 0
-    },
-    "componentNum": {
-     "before": 40,
-     "after": {
-      "status": "ok",
-      "provider": "csi",
-      "date": "2026-12-14",
-      "value": 40,
       "reason": "",
       "rejected": []
      },
@@ -7917,14 +7091,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 6,
+      "first": "2026-12-04",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -7936,9 +7110,9 @@
       "first": "2026-12-04",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 6
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -8189,14 +7363,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 551,
+      "first": "2024-09-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 551,
+      "first": "2024-09-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8208,9 +7382,9 @@
       "first": "2024-09-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 551
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -8239,14 +7413,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8258,20 +7432,20 @@
       "first": "2026-11-17",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 20
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8283,9 +7457,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -8463,7 +7637,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 500,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -8472,7 +7646,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -8609,14 +7783,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8628,9 +7802,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -8879,14 +8053,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8898,9 +8072,9 @@
       "first": "2011-06-28",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 3691
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -8929,14 +8103,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8948,20 +8122,20 @@
       "first": "2026-11-17",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 20
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -8973,9 +8147,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -9153,7 +8327,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 200,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -9162,7 +8336,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -9224,14 +8398,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 834,
+      "first": "2023-07-07",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 834,
+      "first": "2023-07-07",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -9243,9 +8417,9 @@
       "first": "2023-07-07",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 834
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -9274,14 +8448,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -9293,20 +8467,20 @@
       "first": "2026-11-17",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 20
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -9318,9 +8492,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -9498,7 +8672,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 100,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -9507,7 +8681,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -9569,14 +8743,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 500,
+      "first": "2024-10-23",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 500,
+      "first": "2024-10-23",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -9588,9 +8762,9 @@
       "first": "2024-10-23",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 500
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -9619,14 +8793,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 20,
+      "first": "2026-11-17",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -9638,20 +8812,20 @@
       "first": "2026-11-17",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 20
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -9663,9 +8837,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -9843,7 +9017,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 588,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -9852,7 +9026,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -9989,14 +9163,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10008,9 +9182,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -10259,14 +9433,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10278,20 +9452,20 @@
       "first": "2026-12-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10303,9 +9477,9 @@
       "first": "2026-12-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "dy": {
      "before": {
@@ -10334,14 +9508,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10353,9 +9527,9 @@
       "first": "2026-12-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -10533,7 +9707,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -10542,7 +9716,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -10604,14 +9778,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10623,20 +9797,20 @@
       "first": "2026-12-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10648,9 +9822,9 @@
       "first": "2026-12-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "dy": {
      "before": {
@@ -10679,14 +9853,14 @@
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2,
+      "first": "2026-12-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10698,9 +9872,9 @@
       "first": "2026-12-11",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -10878,7 +10052,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -10887,7 +10061,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -10954,9 +10128,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -10979,9 +10153,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11004,9 +10178,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11029,9 +10203,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11104,9 +10278,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 903,
+      "first": "2008-05-26",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -11129,9 +10303,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11299,9 +10473,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11324,9 +10498,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11349,9 +10523,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11374,9 +10548,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11474,9 +10648,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11644,9 +10818,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3089,
+      "first": "2014-04-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11669,9 +10843,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11694,9 +10868,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11719,9 +10893,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11794,9 +10968,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 631,
+      "first": "2013-12-30",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -11819,9 +10993,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -11989,9 +11163,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2815,
+      "first": "2015-05-18",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12014,9 +11188,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12039,9 +11213,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12064,9 +11238,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12139,9 +11313,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 653,
+      "first": "2013-07-18",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -12164,9 +11338,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-04",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12334,9 +11508,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2815,
+      "first": "2015-05-18",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12359,9 +11533,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12384,9 +11558,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12409,9 +11583,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12484,9 +11658,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 653,
+      "first": "2013-07-18",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -12509,9 +11683,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12679,9 +11853,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2943,
+      "first": "2014-11-06",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12704,9 +11878,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12729,9 +11903,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12754,9 +11928,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -12854,9 +12028,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-11-01",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13024,9 +12198,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-07-08",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13049,9 +12223,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13074,9 +12248,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13099,9 +12273,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13174,9 +12348,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 691,
+      "first": "2012-09-26",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -13199,9 +12373,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13369,9 +12543,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13419,9 +12593,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13444,9 +12618,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13714,9 +12888,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13764,9 +12938,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -13789,9 +12963,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14059,9 +13233,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14109,9 +13283,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14134,9 +13308,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14404,9 +13578,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14429,9 +13603,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14454,9 +13628,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14479,9 +13653,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14579,9 +13753,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14749,9 +13923,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14799,9 +13973,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -14824,9 +13998,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15094,9 +14268,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15119,9 +14293,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15144,9 +14318,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15169,9 +14343,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15269,9 +14443,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15439,9 +14613,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15489,9 +14663,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15514,9 +14688,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15784,9 +14958,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15809,9 +14983,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15834,9 +15008,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15859,9 +15033,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -15959,9 +15133,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 388,
+      "first": "2019-06-20",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16129,9 +15303,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16179,9 +15353,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16204,9 +15378,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16474,9 +15648,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16524,9 +15698,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 43,
+      "first": "2026-10-15",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16549,9 +15723,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 19,
+      "first": "2026-11-11",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16814,13 +15988,13 @@
     },
     "pe": {
      "before": {
-      "count": 3272,
-      "first": "2013-07-01",
+      "count": 3274,
+      "first": "2013-06-28",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 3272,
-      "first": "2013-07-01",
+      "count": 3274,
+      "first": "2013-06-28",
       "last": "2026-12-14"
      },
      "after": {
@@ -16835,7 +16009,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -16864,13 +16038,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -16885,18 +16059,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -16908,9 +16082,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -17159,13 +16333,13 @@
     },
     "pe": {
      "before": {
-      "count": 3272,
-      "first": "2013-07-01",
+      "count": 3274,
+      "first": "2013-06-28",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 3272,
-      "first": "2013-07-01",
+      "count": 3274,
+      "first": "2013-06-28",
       "last": "2026-12-14"
      },
      "after": {
@@ -17180,7 +16354,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -17209,13 +16383,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -17230,18 +16404,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -17253,9 +16427,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -17504,13 +16678,13 @@
     },
     "pe": {
      "before": {
-      "count": 1895,
-      "first": "2019-02-22",
+      "count": 1897,
+      "first": "2019-02-21",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1895,
-      "first": "2019-02-22",
+      "count": 1897,
+      "first": "2019-02-21",
       "last": "2026-12-14"
      },
      "after": {
@@ -17525,7 +16699,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -17554,13 +16728,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -17575,18 +16749,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -17598,9 +16772,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -17849,12 +17023,12 @@
     },
     "pe": {
      "before": {
-      "count": 1283,
+      "count": 1284,
       "first": "2021-08-25",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1283,
+      "count": 1284,
       "first": "2021-08-25",
       "last": "2026-12-14"
      },
@@ -17870,7 +17044,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -17899,13 +17073,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -17920,18 +17094,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -17943,9 +17117,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -18194,12 +17368,12 @@
     },
     "pe": {
      "before": {
-      "count": 2791,
+      "count": 2792,
       "first": "2015-06-18",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2791,
+      "count": 2792,
       "first": "2015-06-18",
       "last": "2026-12-14"
      },
@@ -18215,7 +17389,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -18244,13 +17418,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -18265,18 +17439,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -18288,9 +17462,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -18539,13 +17713,13 @@
     },
     "pe": {
      "before": {
-      "count": 3272,
-      "first": "2013-07-01",
+      "count": 3274,
+      "first": "2013-06-28",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 3272,
-      "first": "2013-07-01",
+      "count": 3274,
+      "first": "2013-06-28",
       "last": "2026-12-14"
      },
      "after": {
@@ -18560,7 +17734,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -18589,13 +17763,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -18610,18 +17784,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -18633,9 +17807,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -18884,13 +18058,13 @@
     },
     "pe": {
      "before": {
-      "count": 1649,
-      "first": "2020-02-27",
+      "count": 1651,
+      "first": "2020-02-26",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1649,
-      "first": "2020-02-27",
+      "count": 1651,
+      "first": "2020-02-26",
       "last": "2026-12-14"
      },
      "after": {
@@ -18905,7 +18079,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -18934,13 +18108,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -18955,18 +18129,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -18978,9 +18152,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -19229,12 +18403,12 @@
     },
     "pe": {
      "before": {
-      "count": 2812,
+      "count": 2813,
       "first": "2015-05-20",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2812,
+      "count": 2813,
       "first": "2015-05-20",
       "last": "2026-12-14"
      },
@@ -19250,7 +18424,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -19279,13 +18453,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -19300,18 +18474,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -19323,9 +18497,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -19574,12 +18748,12 @@
     },
     "pe": {
      "before": {
-      "count": 2772,
+      "count": 2773,
       "first": "2015-07-16",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2772,
+      "count": 2773,
       "first": "2015-07-16",
       "last": "2026-12-14"
      },
@@ -19595,7 +18769,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -19624,13 +18798,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -19645,18 +18819,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -19668,9 +18842,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -19919,12 +19093,12 @@
     },
     "pe": {
      "before": {
-      "count": 2890,
+      "count": 2891,
       "first": "2015-01-21",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2890,
+      "count": 2891,
       "first": "2015-01-21",
       "last": "2026-12-14"
      },
@@ -19940,7 +19114,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -19969,13 +19143,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -19990,18 +19164,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -20013,9 +19187,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -20264,12 +19438,12 @@
     },
     "pe": {
      "before": {
-      "count": 1857,
+      "count": 1858,
       "first": "2019-04-18",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1857,
+      "count": 1858,
       "first": "2019-04-18",
       "last": "2026-12-14"
      },
@@ -20285,18 +19459,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 394,
+      "first": "2019-04-30",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 394,
+      "first": "2019-04-30",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -20308,19 +19482,19 @@
       "first": "2019-04-30",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 394
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -20335,18 +19509,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -20358,9 +19532,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -20439,14 +19613,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 394,
+      "first": "2019-04-30",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 394,
+      "first": "2019-04-30",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -20458,9 +19632,9 @@
       "first": "2019-04-30",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 394
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -20609,12 +19783,12 @@
     },
     "pe": {
      "before": {
-      "count": 1860,
+      "count": 1861,
       "first": "2019-04-15",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1860,
+      "count": 1861,
       "first": "2019-04-15",
       "last": "2026-12-14"
      },
@@ -20630,7 +19804,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -20659,13 +19833,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -20680,18 +19854,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -20703,9 +19877,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -21004,13 +20178,13 @@
     },
     "dy": {
      "before": {
-      "count": 26,
-      "first": "2026-11-09",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 26,
-      "first": "2026-11-09",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -21025,18 +20199,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 15
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -21048,9 +20222,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -21299,12 +20473,12 @@
     },
     "pe": {
      "before": {
-      "count": 1369,
+      "count": 1370,
       "first": "2021-04-21",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1369,
+      "count": 1370,
       "first": "2021-04-21",
       "last": "2026-12-14"
      },
@@ -21320,7 +20494,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -21349,13 +20523,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -21370,18 +20544,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -21393,9 +20567,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -21474,14 +20648,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 24,
+      "first": "2018-12-28",
+      "last": "2026-09-30"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 24,
+      "first": "2018-12-28",
+      "last": "2026-09-30"
      },
      "after": {
       "status": "ok",
@@ -21493,9 +20667,9 @@
       "first": "2018-12-28",
       "last": "2026-09-30"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 24
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -21549,14 +20723,14 @@
     },
     "np": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 24,
+      "first": "2018-12-28",
+      "last": "2026-09-30"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 24,
+      "first": "2018-12-28",
+      "last": "2026-09-30"
      },
      "after": {
       "status": "ok",
@@ -21568,9 +20742,9 @@
       "first": "2018-12-28",
       "last": "2026-09-30"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 24
+     "delta": 0
     },
     "componentNum": {
      "before": 50,
@@ -21669,14 +20843,14 @@
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -21688,19 +20862,19 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 516
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 26,
-      "first": "2026-11-09",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 26,
-      "first": "2026-11-09",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -21715,18 +20889,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 15
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -21738,9 +20912,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -21819,14 +20993,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -21838,9 +21012,9 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 516
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -21989,12 +21163,12 @@
     },
     "pe": {
      "before": {
-      "count": 1860,
+      "count": 1861,
       "first": "2019-04-15",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 1860,
+      "count": 1861,
       "first": "2019-04-15",
       "last": "2026-12-14"
      },
@@ -22010,7 +21184,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -22039,13 +21213,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -22060,18 +21234,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -22083,9 +21257,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -22334,12 +21508,12 @@
     },
     "pe": {
      "before": {
-      "count": 2755,
+      "count": 2756,
       "first": "2015-08-10",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2755,
+      "count": 2756,
       "first": "2015-08-10",
       "last": "2026-12-14"
      },
@@ -22355,7 +21529,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -22384,13 +21558,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -22405,18 +21579,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -22428,9 +21602,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -22704,14 +21878,14 @@
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -22723,19 +21897,19 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 516
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 26,
-      "first": "2026-11-09",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 26,
-      "first": "2026-11-09",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -22750,18 +21924,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 15
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -22773,9 +21947,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -22854,14 +22028,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -22873,9 +22047,9 @@
       "first": "2019-10-29",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 369
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -22969,7 +22143,7 @@
   },
   {
    "code": "930653.CSI",
-   "name": "食品饮料",
+   "name": "中证食品饮料",
    "included": true,
    "fields": {
     "price": {
@@ -23024,12 +22198,12 @@
     },
     "pe": {
      "before": {
-      "count": 2812,
+      "count": 2813,
       "first": "2015-05-20",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2812,
+      "count": 2813,
       "first": "2015-05-20",
       "last": "2026-12-14"
      },
@@ -23045,7 +22219,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -23074,13 +22248,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -23095,18 +22269,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23118,9 +22292,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -23369,14 +22543,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2794,
+      "first": "2015-06-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2794,
+      "first": "2015-06-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23388,20 +22562,20 @@
       "first": "2015-06-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2794
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23413,20 +22587,20 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 516
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23438,20 +22612,20 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 41
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23463,9 +22637,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -23544,14 +22718,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-29",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23563,9 +22737,9 @@
       "first": "2019-10-29",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 369
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -23643,7 +22817,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 31,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -23652,14 +22826,14 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
   },
   {
    "code": "000819.SH",
-   "name": "有色金属",
+   "name": "中证有色金属",
    "included": true,
    "fields": {
     "price": {
@@ -23714,14 +22888,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-07-08",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-07-08",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23733,9 +22907,9 @@
       "first": "2011-07-08",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 3691
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -23764,14 +22938,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23783,20 +22957,20 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 41
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -23808,9 +22982,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -23988,7 +23162,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -23997,7 +23171,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -24059,12 +23233,12 @@
     },
     "pe": {
      "before": {
-      "count": 2859,
+      "count": 2860,
       "first": "2015-03-12",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2859,
+      "count": 2860,
       "first": "2015-03-12",
       "last": "2026-12-14"
      },
@@ -24080,7 +23254,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -24109,13 +23283,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -24130,18 +23304,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24153,9 +23327,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -24404,14 +23578,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 3691,
+      "first": "2011-06-28",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24423,9 +23597,9 @@
       "first": "2011-06-28",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 3691
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -24454,14 +23628,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24473,20 +23647,20 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 41
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24498,9 +23672,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -24678,7 +23852,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -24687,7 +23861,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -24749,14 +23923,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2943,
+      "first": "2014-11-06",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2943,
+      "first": "2014-11-06",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24768,9 +23942,9 @@
       "first": "2014-11-06",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2943
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -24799,14 +23973,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24818,20 +23992,20 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 41
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -24843,9 +24017,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -25023,7 +24197,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -25032,7 +24206,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -25094,12 +24268,12 @@
     },
     "pe": {
      "before": {
-      "count": 2160,
+      "count": 2161,
       "first": "2018-01-16",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 2160,
+      "count": 2161,
       "first": "2018-01-16",
       "last": "2026-12-14"
      },
@@ -25115,7 +24289,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -25144,13 +24318,13 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -25165,18 +24339,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25188,9 +24362,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -25439,12 +24613,12 @@
     },
     "pe": {
      "before": {
-      "count": 3166,
+      "count": 3167,
       "first": "2013-12-05",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 3166,
+      "count": 3167,
       "first": "2013-12-05",
       "last": "2026-12-14"
      },
@@ -25460,18 +24634,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25483,19 +24657,19 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 516
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
+      "count": 41,
+      "first": "2026-10-19",
       "last": "2026-12-14"
      },
      "after": {
@@ -25510,18 +24684,18 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 21
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25533,9 +24707,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -25614,14 +24788,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-30",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-10-30",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25633,9 +24807,9 @@
       "first": "2019-10-30",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 369
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -25784,14 +24958,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2778,
+      "first": "2015-07-08",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 2778,
+      "first": "2015-07-08",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25803,9 +24977,9 @@
       "first": "2015-07-08",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 2778
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -25834,14 +25008,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 41,
+      "first": "2026-10-19",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25853,20 +25027,20 @@
       "first": "2026-10-19",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 41
+     "delta": 0
     },
     "mcap": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-16",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -25878,9 +25052,9 @@
       "first": "2026-11-16",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 17
+     "delta": 0
     },
     "amt": {
      "before": {
@@ -26058,7 +25232,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 19,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -26067,7 +25241,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -26134,9 +25308,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 52,
+      "first": "2026-10-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -26159,9 +25333,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26184,9 +25358,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 52,
+      "first": "2026-10-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -26234,9 +25408,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 51,
+      "first": "2026-10-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26309,9 +25483,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 368,
+      "first": "2019-11-05",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26479,9 +25653,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 330,
+      "first": "2020-07-27",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26504,9 +25678,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 330,
+      "first": "2020-07-27",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26529,9 +25703,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 18,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26579,9 +25753,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 51,
+      "first": "2026-10-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26654,9 +25828,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 330,
+      "first": "2020-07-27",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26824,9 +25998,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 52,
+      "first": "2026-10-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -26849,9 +26023,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26874,9 +26048,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 52,
+      "first": "2026-10-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -26924,9 +26098,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 51,
+      "first": "2026-10-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -26999,9 +26173,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 369,
+      "first": "2019-11-01",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27164,14 +26338,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 32,
+      "first": "2026-11-02",
+      "last": "2026-12-15"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 32,
+      "first": "2026-11-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -27183,9 +26357,9 @@
       "first": "2026-11-02",
       "last": "2026-12-15"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 32
+     "delta": 0
     },
     "pb": {
      "before": {
@@ -27214,14 +26388,14 @@
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 32,
+      "first": "2026-11-02",
+      "last": "2026-12-15"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 32,
+      "first": "2026-11-02",
+      "last": "2026-12-15"
      },
      "after": {
       "status": "ok",
@@ -27233,9 +26407,9 @@
       "first": "2026-11-02",
       "last": "2026-12-15"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 32
+     "delta": 0
     },
     "mcap": {
      "before": {
@@ -27264,14 +26438,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27283,9 +26457,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -27438,7 +26612,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -27447,7 +26621,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -27509,14 +26683,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 416,
+      "first": "2018-11-21",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 416,
+      "first": "2018-11-21",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27528,20 +26702,20 @@
       "first": "2018-11-21",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 416
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 416,
+      "first": "2018-11-21",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 416,
+      "first": "2018-11-21",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27553,20 +26727,20 @@
       "first": "2018-11-21",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 416
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27578,9 +26752,9 @@
       "first": "2026-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 1
+     "delta": 0
     },
     "mcap": {
      "before": {
@@ -27609,14 +26783,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27628,9 +26802,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -27684,14 +26858,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 416,
+      "first": "2018-11-21",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 416,
+      "first": "2018-11-21",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27703,9 +26877,9 @@
       "first": "2018-11-21",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 416
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -27783,7 +26957,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 31,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -27792,7 +26966,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -27954,14 +27128,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27973,9 +27147,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -28128,7 +27302,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -28137,7 +27311,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -28299,14 +27473,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -28318,9 +27492,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -28473,7 +27647,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -28482,7 +27656,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -28644,14 +27818,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -28663,9 +27837,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -28818,7 +27992,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 88,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -28827,7 +28001,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -28989,14 +28163,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -29008,9 +28182,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -29163,7 +28337,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 40,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -29172,7 +28346,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -29334,14 +28508,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -29353,9 +28527,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -29508,7 +28682,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 30,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -29517,7 +28691,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -29679,14 +28853,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -29698,9 +28872,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -29853,7 +29027,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 40,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -29862,7 +29036,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -30024,14 +29198,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -30043,9 +29217,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -30198,7 +29372,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -30207,7 +29381,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -30543,7 +29717,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -30552,7 +29726,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -30714,14 +29888,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -30733,9 +29907,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -30888,7 +30062,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 40,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -30897,7 +30071,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -31059,14 +30233,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -31078,9 +30252,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -31233,7 +30407,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 50,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -31242,7 +30416,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -31404,14 +30578,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -31423,9 +30597,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -31578,7 +30752,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 30,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -31587,7 +30761,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -31749,14 +30923,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -31768,9 +30942,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -31923,7 +31097,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 31,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -31932,7 +31106,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -32094,14 +31268,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -32113,9 +31287,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -32268,7 +31442,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 31,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -32277,7 +31451,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -32439,14 +31613,14 @@
     },
     "amt": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 31,
+      "first": "2026-11-02",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -32458,9 +31632,9 @@
       "first": "2026-11-02",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 31
+     "delta": 0
     },
     "turn": {
      "before": {
@@ -32613,7 +31787,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 91,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -32622,7 +31796,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -32689,9 +31863,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
      "after": {
       "status": "ok",
@@ -32714,9 +31888,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 516,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -32739,9 +31913,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
      "after": {
       "status": "ok",
@@ -32864,9 +32038,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 419,
+      "first": "2018-11-06",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -33031,14 +32205,14 @@
     },
     "pe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
      "after": {
       "status": "ok",
@@ -33050,20 +32224,20 @@
       "first": "2026-11-13",
       "last": "2026-12-11"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 5
+     "delta": 0
     },
     "pb": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 514,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 514,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -33075,20 +32249,20 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 514
+     "delta": 0
     },
     "dy": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
      "after": {
       "status": "ok",
@@ -33100,9 +32274,9 @@
       "first": "2026-11-13",
       "last": "2026-12-11"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 5
+     "delta": 0
     },
     "mcap": {
      "before": {
@@ -33206,14 +32380,14 @@
     },
     "roe": {
      "before": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 514,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 514,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -33225,9 +32399,9 @@
       "first": "2016-12-14",
       "last": "2026-12-14"
      },
-     "filled": true,
+     "filled": false,
      "lost": false,
-     "delta": 514
+     "delta": 0
     },
     "bps": {
      "before": {
@@ -33305,7 +32479,7 @@
      "delta": 0
     },
     "componentNum": {
-     "before": null,
+     "before": 101,
      "after": {
       "status": "ok",
       "provider": "supplemental",
@@ -33314,7 +32488,7 @@
       "reason": "",
       "rejected": []
      },
-     "filled": true,
+     "filled": false,
      "lost": false
     }
    }
@@ -33381,9 +32555,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -33431,9 +32605,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 0,
-      "first": null,
-      "last": null
+      "count": 17,
+      "first": "2026-11-13",
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -34709,7 +33883,7 @@
   },
   {
    "code": "801050.SI",
-   "name": "有色金属",
+   "name": "申万有色金属",
    "included": true,
    "fields": {
     "price": {
@@ -35750,7 +34924,7 @@
   },
   {
    "code": "801120.SI",
-   "name": "食品饮料",
+   "name": "申万食品饮料",
    "included": true,
    "fields": {
     "price": {

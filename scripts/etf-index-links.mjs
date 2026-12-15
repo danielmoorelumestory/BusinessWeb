@@ -78,7 +78,7 @@ export function bundleIndices(text) {
 }
 
 /** 指数全景里显示的名字：申万行业加「申万」前缀，免得「电子」「汽车」这类名字看不出是哪个指数。 */
-const displayName = index => (index.code.endsWith('.SI') ? `申万${index.name}` : index.name)
+const displayName = index => (index.code.endsWith('.SI') && !index.name.startsWith('申万') ? `申万${index.name}` : index.name)
 
 /**
  * rows：[{code, name, index, indexName}]（两所清单合并）；indices：指数全景清单。

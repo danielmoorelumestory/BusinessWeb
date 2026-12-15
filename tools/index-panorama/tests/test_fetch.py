@@ -600,13 +600,15 @@ class TestTencentTurnover(unittest.TestCase):
         by = {m["code"]: m for m in fd.INDICES}
         for code, tsym in [("000010.SH", "sh000010"), ("000009.SH", "sh000009"), ("399004.SZ", "sz399004"),
                            ("399005.SZ", "sz399005"), ("399106.SZ", "sz399106"), ("399330.SZ", "sz399330"),
-                           ("000002.SH", "sh000002"), ("000003.SH", "sh000003"), ("399101.SZ", "sz399101"),
+                           ("399101.SZ", "sz399101"),
                            ("399997.SZ", "sz399997"), ("399989.SZ", "sz399989"), ("399976.SZ", "sz399976")]:
             self.assertEqual(by[code]["tsym"], tsym)
             self.assertEqual(by[code]["market"], "A")
         self.assertEqual(by["399004.SZ"]["name"], "深证100R")  # 全收益指数，不冒充 399330 深证100
         self.assertEqual(len({m["code"] for m in fd.INDICES}), len(fd.INDICES))
-        self.assertTrue(by["000003.SH"].get("amt_block"))
+        # 上证A指/上证B指 2026-12-15 应用户要求删去
+        self.assertNotIn("000002.SH", by)
+        self.assertNotIn("000003.SH", by)
         # 深证成指/创业板指的换手改为自算（腾讯是综指口径，见 providers/cni_turn.py），不再整列留空
         self.assertTrue(by["399001.SZ"].get("cni_turn") and by["399006.SZ"].get("cni_turn"))
         self.assertFalse(by["399001.SZ"].get("turn_block") or by["399006.SZ"].get("turn_block"))

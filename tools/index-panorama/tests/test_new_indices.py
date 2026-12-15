@@ -81,8 +81,8 @@ class TestIndexList(unittest.TestCase):
     def test_metadata(self):
         # 63 只（2026-11-16 网站版）+ 2026-12-05 本地合入 40 只（9 只宽基 + 31 只申万一级行业）+ 2026-12-14 宽基 8 只
         # + 2026-12-15 恒生系列 16 只（同日纳斯达克综指换成纳斯达克100，数量不变）
-        self.assertEqual(len(fd.INDICES), 127)
-        self.assertEqual(len(BY), 127, "代码不得重复")
+        self.assertEqual(len(fd.INDICES), 125)  # 12-15 补 16 只恒生系列后删上证A指/上证B指
+        self.assertEqual(len(BY), 125, "代码不得重复")
         csi = [m["csi"] for m in fd.INDICES if m.get("csi")]
         self.assertEqual(len(csi), len(set(csi)), "同一中证指数不得重复收录")
         for m in fd.INDICES:
