@@ -296,7 +296,7 @@
       '<div class="tools"><span class="seg" role="group" aria-label="排序">' + sortSeg + '</span></div></div>' +
       '<p class="cs">同一天横向比较：谁强谁弱、谁贵谁便宜。点行进入详情，再次点击排序可反向。</p>' +
       '<div class="rank-filter"><span class="seg" role="group" aria-label="按分类筛选">' + catSeg + '</span></div>';
-    if (!st.indices.length) return '<section class="card" aria-labelledby="hRank">' + head + emptyBox('暂无指数数据', '数据包未加载或为空，可通过顶部“导入 CSV”补充本次会话数据。') + '</section>';
+    if (!st.indices.length) return '<section class="card" aria-labelledby="hRank">' + head + emptyBox('暂无指数数据', '数据包未加载或为空，可通过顶部“导入 CSV”补充数据。') + '</section>';
     if (!rows.length) return '<section class="card" aria-labelledby="hRank">' + head + emptyBox(st.cat === 'fav' ? '还没有收藏' : '该分类暂无指数', st.cat === 'fav' ? '点击行首或左侧导航的 ☆ 收藏常看的指数。' : '') + '</section>';
     var body = rows.map(function (r) {
       var s = r.s, on = !!favs[s.code];

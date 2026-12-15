@@ -129,7 +129,7 @@ provider 缓存由各自 owner 生成（`providers/domestic.py`、`providers/sup
 
 ## CSV 补充
 
-缺失字段（PB、ROE 等）可以在页面上“导入 CSV”临时补充，只在本次会话有效。表头：
+缺失字段（PB、ROE 等）可以在页面上“导入 CSV”补充。导入的原始 CSV 文本保存在本机浏览器的 IndexedDB（库 `pano-imports`、表 `files`，键为文件名），下次打开页面先按数据包渲染，再按导入顺序自动重放；不上传，别人看不到。同名文件再次导入替换上一次的；对话框里「清除本机导入数据」清空后重新加载即恢复原始数据。浏览器不支持或存储写入失败时，导入仍在本次打开期间生效，并提示需重新导入；重放时某个文件校验不通过会跳过并在页面提示。表头：
 
 ```
 code,name,category,date,price,chg,pe,pb,dy,mcap,amt,turn,eps,roe,bps,volume

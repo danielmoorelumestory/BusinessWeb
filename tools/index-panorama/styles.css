@@ -450,7 +450,13 @@ table.corr td .n { display: block; font-size: 9px; opacity: .75; font-weight: 40
 .import-result .ok { color: var(--down); font-weight: 600; }
 .import-result .bad { color: var(--up); font-weight: 600; }
 .import-result ul { margin: 6px 0; padding-left: 18px; }
-.dialog-actions { display: flex; justify-content: flex-end; margin-top: 12px; }
+.import-saved { font-size: 12.5px; margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.import-saved:empty { display: none; }
+.import-saved .saved-list { margin: 4px 0 0; padding-left: 18px; max-height: 140px; overflow-y: auto; color: var(--text-2); }
+.import-saved .bad { color: var(--up); }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.btn.btn-danger { border-color: var(--up); color: var(--up); font-weight: 700; }
+#importClearBtn[hidden] { display: none; }
 .dialog[open].fallback-open { position: fixed; inset: 10vh auto auto 50%; transform: translateX(-50%); z-index: 50; }
 
 /* ---------- 响应式 ---------- */
