@@ -20,7 +20,7 @@ INDICES = [
     dict(code="HSI.HK", name="恒生指数", market="HK", tsym="hkHSI", csi=None, floor="1964-07-31"),
     dict(code="HSTECH.HK", name="恒生科技", market="HK", tsym="hkHSTECH", csi=None, floor="2014-12-31"),
     dict(code="SPX.US", name="标普500", market="US", tsym="us.INX", csi=None, floor="1957-03-04"),
-    dict(code="IXIC.US", name="纳斯达克综指", market="US", tsym="us.IXIC", csi=None, floor="1971-02-05"),
+    dict(code="NDX.US", name="纳斯达克100", market="US", tsym="us.NDX", csi=None, floor="1985-01-31"),
 ]
 
 
@@ -51,8 +51,9 @@ WSJ_HTML = ('<html><meta name="description" content="P/E data based on as-report
             '<script>{"x":{"type":"mdc_peAndYields","data":{"timestamp":"Friday","tradeDate":"2026-11-13T00:00:00",'
             '"instruments":[{"ticker":"RIXF","name":"NASDAQ 100 Index","priceEarningsRatio":"29.55","yield":"0.59"},'
             '{"ticker":"INX","name":"S&P 500 Index","priceEarningsRatio":"23.25","yield":"1.09"}]}}}</script></html>')
-NASDAQ_HTML = ("<div>COMP NASDAQ Composite 11/13/2026 1D 1M</div><div>Quick Facts</div>"
-               "<div># of Components</div><div>3,395</div>")
+# 与官方 Overview/NDX 页去标签后的文字结构一致（2026-12-15 实测：“NASDAQ-100 NDX DATA AS OF 12/14/2026 … # of Components 101”）
+NASDAQ_HTML = ("<div>NASDAQ-100</div><div>NDX DATA AS OF 11/13/2026</div><div>25,951.63</div><div>Quick Facts</div>"
+               "<div># of Components</div><div>101</div>")
 
 
 ECB_XML = (b'<?xml version="1.0" encoding="UTF-8"?><gesmes:Envelope xmlns:gesmes="http://www.gesmes.org/xml/2002-08-01" '
@@ -173,9 +174,9 @@ class TestPure(unittest.TestCase):
         b = sp.extract_wsj_blocks(WSJ_HTML)
         self.assertEqual(len(b), 1)
         self.assertEqual([x["ticker"] for x in b[0]["instruments"]], ["RIXF", "INX"])
-        n = sp.parse_nasdaq_overview(NASDAQ_HTML, "COMP")
-        self.assertEqual((n["components"], n["date"]), (3395, "2026-11-13"))
-        self.assertIsNone(sp.parse_nasdaq_overview("<p>nothing</p>", "COMP"))
+        n = sp.parse_nasdaq_overview(NASDAQ_HTML, "NDX")
+        self.assertEqual((n["components"], n["date"]), (101, "2026-11-13"))
+        self.assertIsNone(sp.parse_nasdaq_overview("<p>nothing</p>", "NDX"))
 
     def test_monthly_xlsx(self):
         title, pts = sp.parse_hsi_monthly(xlsx_bytes("T", [(45989, 13.15), (46022, 13.21)]))
@@ -237,11 +238,12 @@ class TestCollect(Base):
         tech = s["HSTECH.HK"]["fields"]
         self.assertEqual(tech["pe"]["status"], "unavailable")
         self.assertEqual(tech["amt"]["d"], [])
-        # 美股：S&P 用 INX；Nasdaq Composite 不得用 Nasdaq 100 替代
+        # 美股：S&P 用 INX；纳斯达克100 用 WSJ 页面里的 RIXF（NASDAQ 100 Index），成分数取 Nasdaq 官方 Overview/NDX
         self.assertEqual(s["SPX.US"]["fields"]["pe"]["v"], [23.25])
-        self.assertEqual(s["IXIC.US"]["fields"]["pe"]["status"], "unavailable")
-        self.assertIn("Nasdaq 100", s["IXIC.US"]["fields"]["pe"]["reason"])
-        self.assertEqual(s["IXIC.US"]["componentNum"]["value"], 3395)
+        self.assertEqual(s["NDX.US"]["fields"]["pe"]["v"], [29.55])
+        self.assertEqual(s["NDX.US"]["fields"]["dy"]["v"], [0.59])
+        self.assertEqual(s["NDX.US"]["fields"]["pb"]["status"], "unavailable")
+        self.assertEqual(s["NDX.US"]["componentNum"]["value"], 101)
         for code in ("000300.SH", "HSI.HK", "SPX.US"):
             for k in ("eps", "bps", "roe", "turn"):
                 self.assertEqual(s[code]["fields"][k]["status"], "unavailable")
@@ -307,7 +309,7 @@ class TestRound2Fixes(Base):
         srcs = {e["source"] for e in second["errors"]}
         self.assertTrue({"csi_feature", "cnindex_list", "hsi_dailyReport", "ecb_eurofxref", "wsj_peyields",
                          "nasdaq_overview", "shiller"} <= srcs, srcs)
-        for code in ("000300.SH", "399001.SZ", "HSI.HK", "SPX.US", "IXIC.US"):
+        for code in ("000300.SH", "399001.SZ", "HSI.HK", "SPX.US", "NDX.US"):
             self.assertEqual(second["series"][code]["fields"], first["series"][code]["fields"])
             self.assertEqual(second["series"][code].get("extras"), first["series"][code].get("extras"))
 

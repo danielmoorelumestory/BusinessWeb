@@ -141,6 +141,10 @@ code,name,category,date,price,chg,pe,pb,dy,mcap,amt,turn,eps,roe,bps,volume
 - **pe / pb 整列替换**：只要 CSV 为某个代码提供了任一非空 pe（或 pb），该指数的这一列就整列换成 CSV 的观测，原来源（如中证 peg）该列其余日期全部清空，来源改标“用户导入CSV，未经核验”。这是为了避免跨口径估值拼接。CSV 没给 pe/pb 时原列不受影响。
 - 其他字段（price/chg/dy/mcap/amt/turn/eps/roe/bps/volume）按日期合并：导入的非空值覆盖同日值，空单元格保留原值，新日期追加。
 
+## 2026-12-15 纳斯达克综指换成纳斯达克100：仍 111 只
+
+用户要求美股品种与投资数据网一致、纳斯达克综指换成纳斯达克100（`NDX.US`，腾讯 `us.NDX`，floor 1985-01-31 基日）。综指在本项目没有任何公开估值、国内也没有跟踪综指的 ETF；纳斯达克100 照标普500 配置：PE/股息率取 WSJ peyields 的 RIXF（NASDAQ 100 Index）单期快照（已有 raw 5 期起累积），PB/ROE 取蛋卷 NDX 周频（2016-12 起 514 期），成分数取 Nasdaq 官方 Overview/NDX（101）；原站 EPS 名册无 NDX.GI，保持缺失。ETF 目录里 12 只纳指 ETF 改为直接跟踪（原先只作综指的主题相关）。做法：隔离副本只为 NDX 联网，三份 provider JSON 在原位置把 IXIC.US 换成 NDX.US、其余 110 只逐键不变；bundle_gate 只报预期的「指数减少：IXIC.US」，发布用 `publish --allow-regression`（之后线上包已无 IXIC，夜间刷新不再比到它）。详见 `reports/us-ndx-swap-1215.md`。
+
 ## 2026-12-14 宽基谱系补 8 只：共 111 只
 
 用户要求补常见 ETF 宽基（北证50 不要）：中证A500、中证A50、中证200、科创100、科创综指、科创创业50、创业板50、深证50，均归「宽基谱系」。做法与 11-16 扩展相同：隔离副本里只为新指数联网，provider JSON 只追加新条目，旧 103 只在数据包中逐键不变；bundle_gate 0 问题、manager_audit 通过。逐只来源、覆盖与限制见 `reports/broad-index-expansion-1214.md`。要点：中证编制的 6 只 PE 为中证滚动市盈率（发布较晚，样本 500~3691）、无 PB；创业板50、深证50 的 PE/PB 只有国证官网最新单期、自 2026-12-11 起累积；深证50 腾讯日K只从 2023-10-18 起；科创综指（000680）官方说明为含分红口径。ETF 目录同步重建（71 只），科创综指中证官网相关产品为空，以上交所登记为准，跟踪 000681 价格版的 ETF 列为相关产品。

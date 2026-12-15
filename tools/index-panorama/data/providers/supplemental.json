@@ -20786,7 +20786,7 @@
     }
    }
   },
-  "IXIC.US": {
+  "NDX.US": {
    "fields": {
     "mcap": {
      "d": [],
@@ -20854,17 +20854,29 @@
      "reason": "未找到官方免费指数每股净资产"
     },
     "pe": {
-     "d": [],
-     "v": [],
+     "d": [
+      "2026-11-13",
+      "2026-11-20",
+      "2026-11-27",
+      "2026-12-04",
+      "2026-12-11"
+     ],
+     "v": [
+      29.55,
+      27.37,
+      27.05,
+      29.27,
+      27.65
+     ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
       "url": "https://www.wsj.com/market-data/stocks/peyields",
       "unit": "倍",
-      "method": "WSJ“P/E RATIO”当日列（trailing 12 months，as-reported earnings）；单期快照，逐次运行累积，不能据此给长期分位"
+      "method": "WSJ“P/E RATIO”当日列（trailing 12 months，as-reported earnings）；页面注：P/E data based on as-reported earnings; estimate data based on operating earnings.；单期快照，逐次运行累积，不能据此给长期分位"
      },
      "frequency": "snapshot",
-     "status": "unavailable",
-     "reason": "WSJ peyields 页面只有 Nasdaq 100，没有 Nasdaq Composite，不能替代；Nasdaq 官方指数页无估值；未找到其他免费公开的 COMP 估值"
+     "status": "ok",
+     "reason": ""
     },
     "pb": {
      "d": [],
@@ -20880,17 +20892,29 @@
      "reason": "WSJ/Nasdaq 公开页不提供指数 PB；S&P DJI 官网与 eps 表 403（不绕过）"
     },
     "dy": {
-     "d": [],
-     "v": [],
+     "d": [
+      "2026-11-13",
+      "2026-11-20",
+      "2026-11-27",
+      "2026-12-04",
+      "2026-12-11"
+     ],
+     "v": [
+      0.59,
+      0.63,
+      0.72,
+      0.68,
+      0.72
+     ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
       "url": "https://www.wsj.com/market-data/stocks/peyields",
       "unit": "%",
-      "method": "WSJ“DIV YIELD”当日列（trailing 12 months）；单期快照，逐次运行累积，不能据此给长期分位"
+      "method": "WSJ“DIV YIELD”当日列（trailing 12 months）；页面注：P/E data based on as-reported earnings; estimate data based on operating earnings.；单期快照，逐次运行累积，不能据此给长期分位"
      },
      "frequency": "snapshot",
-     "status": "unavailable",
-     "reason": "WSJ peyields 页面只有 Nasdaq 100，没有 Nasdaq Composite，不能替代；Nasdaq 官方指数页无估值；未找到其他免费公开的 COMP 估值"
+     "status": "ok",
+     "reason": ""
     },
     "amt": {
      "d": [],
@@ -20920,11 +20944,11 @@
     }
    },
    "componentNum": {
-    "value": 3385,
-    "date": "2026-12-11",
+    "value": 101,
+    "date": "2026-12-14",
     "source": {
      "label": "Nasdaq Global Indexes 官方指数页",
-     "url": "https://indexes.nasdaqomx.com/Index/Overview/COMP",
+     "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX",
      "method": "Quick Facts “# of Components”"
     },
     "status": "ok",

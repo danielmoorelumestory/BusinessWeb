@@ -1,7 +1,7 @@
 # 指数全景 · ETF 官方映射报告
 
-- 核验快照时间：2026-12-14T13:43:20Z（非实时；重新执行 `fetch`+`build` 才会更新）
-- 指数 71 只；有直接跟踪 ETF 的 63 只；tracks 产品 444 条；related_theme 10 条。
+- 核验快照时间：2026-12-15T07:01:42Z（非实时；重新执行 `fetch`+`build` 才会更新）
+- 指数 71 只；有直接跟踪 ETF 的 64 只；tracks 产品 457 条；related_theme 7 条。
 - 生成：`python etf_catalog.py fetch --cache <dir> && python etf_catalog.py build --cache <dir>`；离线校验：`python etf_catalog.py validate`、`python -m unittest tests/test_etf_catalog.py`。
 - 产出：`data/etf_catalog.json`、`etf-catalog.js`（`window.PANO_ETFS=` 同内容）。不构成投资建议，列表顺序为交易所+代码，与收益无关。
 
@@ -11,12 +11,12 @@
 2. **指数公司交叉核对**：中证系指数要求中证官网“相关产品”（`/csindex-home/index-list/queryByIndexCode/<code>`）中该产品 fundType=ETF；两者不一致不收。国证/恒生/标普/道琼斯/纳斯达克指数以交易所登记为准（未逐只查招募说明书，见“未验证项”）。
 3. 排除：ETF 联接、LOF、普通指数/主动基金、名称含“增强”的增强 ETF、境外上市 ETF。
 4. `benchmarkCode` 保留官方原码：中证指数官方为无后缀代码（如本地 `000922.CSI` ↔ 官方 `000922`，`399967.SZ` ↔ `399967`），前端按去后缀比较；别名以条目 `benchmarkAliases` 显式声明：`DJI.US` ↔ 上交所登记 `DJIA`；深交所对中证系宽基登记深市镜像代码 `399300`(沪深300)/`399905`(中证500)/`399903`(中证100)/`399906`(中证800)，产品 benchmarkCode 保留交易所登记原码，且这些产品均经中证官网相关产品在主代码下交叉核对。
-5. related_theme 仅人工声明（000994 → 931235 中证电信；399997 → 399987 中证酒；IXIC → NDX 纳斯达克100），不计入直接跟踪。
+5. related_theme 仅人工声明（000994 → 931235 中证电信；399997 → 399987 中证酒；000680 → 000681 科创综指价格版），不计入直接跟踪。
 
 ## 000994.SH 全指通信（优先项）
 
 - 官方全称：中证全指通信服务指数；中证官网相关产品接口返回 `data: []`。
-- 上交所 967 只 / 深交所 781 只 ETF 清单中无跟踪代码 000994 的产品。**结论：无已核实的直接跟踪 ETF。**
+- 上交所 968 只 / 深交所 781 只 ETF 清单中无跟踪代码 000994 的产品。**结论：无已核实的直接跟踪 ETF。**
 - 515880 通信ETF国泰 跟踪 931160 中证全指通信设备；515050 通信ETF华夏 跟踪 931079 中证5G通信 —— 均非 000994，已分别归入新增指数 931160/931079 的 tracks。
 - 000994 下仅列 related_theme：中证电信 931235 的产品（上交所 INDEX_CODE=931235），relationNote 说明关系。
 
@@ -347,11 +347,20 @@
   - `513500` 标普500ETF博时（SH，博时基金管理有限公司）— 直接跟踪 SPX 标准普尔500指数；证据：上交所 INDEX_CODE=SPX；[上交所ETF基本信息 513500（跟踪指数 SPX 标准普尔500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513500)
   - `513650` 标普500ETF南方（SH，南方基金管理股份有限公司）— 直接跟踪 SPX 标准普尔500指数；证据：上交所 INDEX_CODE=SPX；[上交所ETF基本信息 513650（跟踪指数 SPX 标普500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513650)
 
-### IXIC.US 纳斯达克综指（基准 IXIC）
-- 两所 ETF 清单中无跟踪纳斯达克综合指数的产品；“纳指ETF”跟踪的是纳斯达克100（NDX），仅作主题相关列示。
-  - `513100` 纳指ETF国泰（SH，国泰基金管理有限公司）— 主题相关 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513100（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513100)；说明：跟踪纳斯达克100指数（纳斯达克综指中市值最大的约100只非金融股），非综指跟踪产品
-  - `513110` 纳指ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 主题相关 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513110（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513110)；说明：跟踪纳斯达克100指数（纳斯达克综指中市值最大的约100只非金融股），非综指跟踪产品
-  - `513300` 纳斯达克ETF华夏（SH，华夏基金管理有限公司）— 主题相关 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513300（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513300)；说明：跟踪纳斯达克100指数（纳斯达克综指中市值最大的约100只非金融股），非综指跟踪产品
+### NDX.US 纳斯达克100（基准 NDX）
+- 两所当前ETF清单中跟踪 NDX 的场内ETF共 12 只（非中证编制指数，以交易所登记为准）。
+  - `513100` 纳指ETF国泰（SH，国泰基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513100（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513100)
+  - `513110` 纳指ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513110（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513110)
+  - `513300` 纳斯达克ETF华夏（SH，华夏基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513300（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513300)
+  - `513390` 纳指100ETF博时（SH，博时基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513390（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513390)
+  - `513870` 纳指ETF富国（SH，富国基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：上交所 INDEX_CODE=NDX；[上交所ETF基本信息 513870（跟踪指数 NDX 纳斯达克100指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513870)
+  - `159501` 纳指ETF嘉实（SZ，嘉实基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159501（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159513` 纳斯达克100ETF大成（SZ，大成基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159513（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159632` 纳斯达克ETF华安（SZ，华安基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159632（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159659` 纳斯达克100ETF招商（SZ，招商基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159659（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159660` 纳指ETF汇添富（SZ，汇添富基金管理股份有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159660（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159696` 纳指ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159696（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159941` 纳指ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 NDX 纳斯达克100指数；证据：深交所 拟合指数=NDX；[深交所基金子网ETF列表 159941（拟合指数 NDX）](https://fund.szse.cn/marketdata/fundslist/index.html)
 
 ### DJI.US 道琼斯工业（基准 DJIA）
 - 本地代码 DJI 与上交所登记的 DJIA 为同一指数（道琼斯工业平均指数），在 benchmarkAliases 中显式声明。
@@ -562,10 +571,11 @@
 - 未找到已核实的直接跟踪 399809 的场内ETF（中证官网相关产品与两所清单均无）。
 
 ### 000510.SH 中证A500（基准 000510）
-- 两所当前ETF清单中跟踪 000510 的场内ETF共 32 只，均经中证官网相关产品交叉核对。
+- 两所当前ETF清单中跟踪 000510 的场内ETF共 33 只，均经中证官网相关产品交叉核对。
   - `512020` A500ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 512020（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512020)
   - `512050` A500ETF华夏（SH，华夏基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 512050（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512050)
   - `512080` A500ETF中金（SH，中金基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 512080（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=512080)
+  - `560430` A500ETF中银证券（SH，中银国际证券股份有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560430（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560430)
   - `560510` 中证A500ETF泰康（SH，泰康基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560510（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560510)
   - `560530` 中证A500ETF摩根（SH，摩根基金管理（中国）有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560530（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560530)
   - `560610` A500ETF招商（SH，招商基金管理有限公司）— 直接跟踪 000510 中证A500指数；证据：上交所 INDEX_CODE=000510；中证官网相关产品同列；[上交所ETF基本信息 560610（跟踪指数 000510 中证A500指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=560610)
@@ -693,7 +703,6 @@
 
 - 931160.CSI 158110 天弘中证全指通信设备交易型开放式指数证券投资基金：中证官网列为ETF，但不在两所当前ETF清单（未上市/已退市/境外），未收录
 - 931151.CSI 562210 华宝中证光伏产业交易型开放式指数证券投资基金：中证官网列为ETF，但不在两所当前ETF清单（未上市/已退市/境外），未收录
-- 000510.SH 560430 中银证券中证A500交易型开放式指数证券投资基金：中证官网列为ETF，但不在两所当前ETF清单（未上市/已退市/境外），未收录
 
 ## 未验证项与风险
 

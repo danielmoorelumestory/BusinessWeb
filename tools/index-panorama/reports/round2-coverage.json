@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T13:33:04Z",
+ "generatedAt": "2026-12-15T06:53:06Z",
  "asOf": "2026-12-14",
  "mode": "enrich-only",
  "before": {
   "baseline": "reports/round2-baseline.json",
   "baselineAsOf": "2026-11-13",
-  "previousBundleGeneratedAt": "2026-12-14T13:30:17Z"
+  "previousBundleGeneratedAt": "2026-12-15T06:51:51Z"
  },
  "providers": {
   "domestic": {
@@ -13,7 +13,7 @@
    "path": "data/providers/domestic.json",
    "retrievedAt": "2026-12-14T12:42:18Z",
    "codes": 111,
-   "okFields": 195,
+   "okFields": 197,
    "errors": [],
    "rejected": [],
    "unknownCodes": []
@@ -23,7 +23,7 @@
    "path": "data/providers/supplemental.json",
    "retrievedAt": "2026-12-14T12:42:19Z",
    "codes": 111,
-   "okFields": 85,
+   "okFields": 87,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
@@ -85,10 +85,12 @@
  },
  "summary": {
   "price": {
-   "beforeNonEmpty": 111,
+   "beforeNonEmpty": 112,
    "afterNonEmpty": 111,
    "filled": [],
-   "lost": []
+   "lost": [
+    "IXIC.US"
+   ]
   },
   "chg": {
    "beforeNonEmpty": 111,
@@ -98,7 +100,7 @@
   },
   "pe": {
    "beforeNonEmpty": 60,
-   "afterNonEmpty": 105,
+   "afterNonEmpty": 106,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -144,13 +146,14 @@
     "HSTECH.HK",
     "HSCEI.HK",
     "SPX.US",
+    "NDX.US",
     "DJI.US"
    ],
    "lost": []
   },
   "pb": {
    "beforeNonEmpty": 31,
-   "afterNonEmpty": 62,
+   "afterNonEmpty": 63,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -182,13 +185,14 @@
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "SPX.US"
+    "SPX.US",
+    "NDX.US"
    ],
    "lost": []
   },
   "dy": {
-   "beforeNonEmpty": 40,
-   "afterNonEmpty": 102,
+   "beforeNonEmpty": 38,
+   "afterNonEmpty": 103,
    "filled": [
     "000001.SH",
     "399001.SZ",
@@ -203,9 +207,11 @@
     "000985.SH",
     "932000.CSI",
     "000510.SH",
+    "930050.CSI",
     "000904.SH",
     "000698.SH",
     "000680.SH",
+    "931643.CSI",
     "000922.CSI",
     "000932.SH",
     "399967.SZ",
@@ -251,6 +257,7 @@
     "HSTECH.HK",
     "HSCEI.HK",
     "SPX.US",
+    "NDX.US",
     "DJI.US"
    ],
    "lost": []
@@ -406,7 +413,7 @@
   },
   "roe": {
    "beforeNonEmpty": 0,
-   "afterNonEmpty": 28,
+   "afterNonEmpty": 29,
    "filled": [
     "399001.SZ",
     "399006.SZ",
@@ -435,7 +442,8 @@
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "SPX.US"
+    "SPX.US",
+    "NDX.US"
    ],
    "lost": []
   },
@@ -509,7 +517,7 @@
     "HSI.HK",
     "HSTECH.HK",
     "HSCEI.HK",
-    "IXIC.US"
+    "NDX.US"
    ],
    "lost": []
   }
@@ -8561,14 +8569,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -8580,9 +8588,9 @@
       "first": "2026-11-17",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 0
+     "delta": 20
     },
     "mcap": {
      "before": {
@@ -9941,14 +9949,14 @@
     },
     "dy": {
      "before": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "previousBundle": {
-      "count": 20,
-      "first": "2026-11-17",
-      "last": "2026-12-14"
+      "count": 0,
+      "first": null,
+      "last": null
      },
      "after": {
       "status": "ok",
@@ -9960,9 +9968,9 @@
       "first": "2026-11-17",
       "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 0
+     "delta": 20
     },
     "mcap": {
      "before": {
@@ -27432,45 +27440,45 @@
    }
   },
   {
-   "code": "IXIC.US",
-   "name": "纳斯达克综指",
+   "code": "NDX.US",
+   "name": "纳斯达克100",
    "included": true,
    "fields": {
     "price": {
      "before": {
-      "count": 5503,
+      "count": 5512,
       "first": "2005-01-03",
-      "last": "2026-11-13"
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 5522,
+      "count": 5512,
       "first": "2005-01-03",
-      "last": "2026-12-11"
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
-      "provider": "cache+tencent",
+      "provider": "tencent",
       "frequency": "daily",
       "unit": "点",
       "reason": "",
-      "count": 5522,
+      "count": 5512,
       "first": "2005-01-03",
-      "last": "2026-12-11"
+      "last": "2026-12-14"
      },
      "filled": false,
      "lost": false,
-     "delta": 19
+     "delta": 0
     },
     "chg": {
      "before": {
-      "count": 5521,
+      "count": 5511,
       "first": "2005-01-04",
-      "last": "2026-12-11"
+      "last": "2026-12-14"
      },
      "previousBundle": {
-      "count": 5521,
+      "count": 5511,
       "first": "2005-01-04",
-      "last": "2026-12-11"
+      "last": "2026-12-14"
      },
      "after": {
       "status": "ok",
@@ -27478,9 +27486,9 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 5521,
+      "count": 5511,
       "first": "2005-01-04",
-      "last": "2026-12-11"
+      "last": "2026-12-14"
      },
      "filled": false,
      "lost": false,
@@ -27498,18 +27506,18 @@
       "last": null
      },
      "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 蛋卷估值列表只有 NDX（纳斯达克100），不是纳斯达克综合指数 IXIC，不能替代；IXIC 无蛋卷映射。；supplemental: WSJ peyields 页面只有 Nasdaq 100，没有 Nasdaq Composite，不能替代；Nasdaq 官方指数页无估值；未找到其他免费公开的 COMP 估值",
-      "count": 0,
-      "first": null,
-      "last": null
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "倍",
+      "reason": "",
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 0
+     "delta": 5
     },
     "pb": {
      "before": {
@@ -27523,18 +27531,18 @@
       "last": null
      },
      "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 蛋卷估值列表只有 NDX（纳斯达克100），不是纳斯达克综合指数 IXIC，不能替代；IXIC 无蛋卷映射。；supplemental: WSJ/Nasdaq 公开页不提供指数 PB；S&P DJI 官网与 eps 表 403（不绕过）",
-      "count": 0,
-      "first": null,
-      "last": null
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "weekly",
+      "unit": "倍",
+      "reason": "",
+      "count": 514,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 0
+     "delta": 514
     },
     "dy": {
      "before": {
@@ -27548,18 +27556,18 @@
       "last": null
      },
      "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 蛋卷估值列表只有 NDX（纳斯达克100），不是纳斯达克综合指数 IXIC，不能替代；IXIC 无蛋卷映射。；supplemental: WSJ peyields 页面只有 Nasdaq 100，没有 Nasdaq Composite，不能替代；Nasdaq 官方指数页无估值；未找到其他免费公开的 COMP 估值",
-      "count": 0,
-      "first": null,
-      "last": null
+      "status": "ok",
+      "provider": "supplemental",
+      "frequency": "single",
+      "unit": "%",
+      "reason": "",
+      "count": 5,
+      "first": "2026-11-13",
+      "last": "2026-12-11"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 0
+     "delta": 5
     },
     "mcap": {
      "before": {
@@ -27652,7 +27660,7 @@
       "provider": null,
       "frequency": null,
       "unit": null,
-      "reason": "supplemental: 未找到每股口径的官方免费 EPS；Shiller 数据集 E 为指数点位口径盈利且止于历史，已放 extras.earningsPts 供 manager 决定 schema，不塞入 eps；original_eps: 原站 ixSeries('all') 返回 1211 个日期但 eps 全为空（原站该指数无每股盈利），保留缺失，不伪造",
+      "reason": "supplemental: 未找到每股口径的官方免费 EPS；Shiller 数据集 E 为指数点位口径盈利且止于历史，已放 extras.earningsPts 供 manager 决定 schema，不塞入 eps；original_eps: 原站指数全景名册没有该指数（已核对 ixPanel roster），保留缺失，不用其他来源替代",
       "count": 0,
       "first": null,
       "last": null
@@ -27673,18 +27681,18 @@
       "last": null
      },
      "after": {
-      "status": "unavailable",
-      "provider": null,
-      "frequency": null,
-      "unit": null,
-      "reason": "domestic: 蛋卷估值列表只有 NDX（纳斯达克100），不是纳斯达克综合指数 IXIC，不能替代；IXIC 无蛋卷映射。；supplemental: 未找到官方免费指数 ROE；禁止用 PB/PE 合成",
-      "count": 0,
-      "first": null,
-      "last": null
+      "status": "ok",
+      "provider": "domestic",
+      "frequency": "weekly",
+      "unit": "%",
+      "reason": "",
+      "count": 514,
+      "first": "2016-12-14",
+      "last": "2026-12-14"
      },
-     "filled": false,
+     "filled": true,
      "lost": false,
-     "delta": 0
+     "delta": 514
     },
     "bps": {
      "before": {
@@ -27766,8 +27774,8 @@
      "after": {
       "status": "ok",
       "provider": "supplemental",
-      "date": "2026-12-11",
-      "value": 3385,
+      "date": "2026-12-14",
+      "value": 101,
       "reason": "",
       "rejected": []
      },
@@ -38874,6 +38882,256 @@
       "rejected": [
        "supplemental: 中证 index-feature / 国证 indexList 均无该指数有日期的样本数缓存"
       ]
+     },
+     "filled": false,
+     "lost": false
+    }
+   }
+  },
+  {
+   "code": "IXIC.US",
+   "name": "纳斯达克综指",
+   "included": false,
+   "fields": {
+    "price": {
+     "before": {
+      "count": 5503,
+      "first": "2005-01-03",
+      "last": "2026-11-13"
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": true,
+     "delta": -5503
+    },
+    "chg": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "pb": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "dy": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "mcap": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "amt": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "turn": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "eps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "roe": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "bps": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "volume": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "np": {
+     "before": {
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "previousBundle": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入",
+      "count": 0,
+      "first": null,
+      "last": null
+     },
+     "filled": false,
+     "lost": false,
+     "delta": 0
+    },
+    "componentNum": {
+     "before": null,
+     "after": {
+      "status": "unavailable",
+      "reason": "指数未纳入"
      },
      "filled": false,
      "lost": false

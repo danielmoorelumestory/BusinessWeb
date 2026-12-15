@@ -21,10 +21,9 @@
   3. 恒生指数公司官网：每日报告 idx_*.csv（股息率%、市盈率倍，仅 HSI/HSCEI 等系列提供）、
      Index Performance Summary *.xls（指数成交额，百万港元）、成分股 rt 接口（成分股数）、
      月末加权 PE/DY xlsx（仅作 extras）。官网只保留约 30 个交易日日报，逐次运行累积。
-  4. WSJ Market Data “P/Es & Yields on Major Indexes”（页面免登录）：DJIA、S&P 500 的
-     trailing 12 个月 as-reported P/E 与股息率；页面无 Nasdaq Composite（只有 Nasdaq 100，
-     不得替代）。
-  5. Nasdaq Global Indexes 官方指数页：Nasdaq Composite “# of Components”。
+  4. WSJ Market Data “P/Es & Yields on Major Indexes”（页面免登录）：DJIA、S&P 500、NASDAQ 100（ticker RIXF）的
+     trailing 12 个月 as-reported P/E 与股息率（2026-12-15 起纳斯达克综指换成纳斯达克100）。
+  5. Nasdaq Global Indexes 官方指数页：Nasdaq-100 “# of Components”。
   6. Robert Shiller 公开数据集 ie_data.xls（Yale）：S&P Composite 月度 P/D/E，仅放 extras，
      其 E 为“指数点位口径盈利”，按 ROUND2 不写入每股 eps 字段。
 
@@ -88,8 +87,8 @@ HSI_MAP = {
     "HSCEI.HK": ("hscei", "00014.00", "Hang Seng China Enterprises Index"),
 }
 # 美股：本项目 code -> WSJ peyields ticker（None 表示页面不提供该指数）
-WSJ_MAP = {"SPX.US": "INX", "DJI.US": "DJI", "IXIC.US": None}
-NASDAQ_MAP = {"IXIC.US": "COMP"}
+WSJ_MAP = {"SPX.US": "INX", "DJI.US": "DJI", "NDX.US": "RIXF"}  # WSJ 页面里 NASDAQ 100 Index 的 ticker 是 RIXF
+NASDAQ_MAP = {"NDX.US": "NDX"}
 
 
 class FetchError(Exception):
@@ -791,8 +790,7 @@ def build_us(meta: dict, raw: str, as_of: str) -> tuple[dict, dict, dict]:
     for k, pts, unit, meth in (("pe", pe, "倍", "WSJ“P/E RATIO”当日列（trailing 12 months，as-reported earnings）"),
                                ("dy", dy, "%", "WSJ“DIV YIELD”当日列（trailing 12 months）")):
         dd, vv = series_from_points(pts, as_of)
-        why = ("WSJ peyields 页面只有 Nasdaq 100，没有 Nasdaq Composite，不能替代；Nasdaq 官方指数页无估值；未找到其他免费公开的 COMP 估值"
-               if tick is None else "WSJ peyields 无缓存")
+        why = ("WSJ peyields 页面不提供该指数" if tick is None else "WSJ peyields 无缓存")
         fields[k] = field_obj(dd, vv, label="WSJ Market Data · P/Es & Yields on Major Indexes", url=WSJ_URL, unit=unit,
                               method=meth + (f"；页面注：{foot}" if foot else "") + "；单期快照，逐次运行累积，不能据此给长期分位",
                               frequency="snapshot", reason=why)

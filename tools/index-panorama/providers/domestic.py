@@ -55,18 +55,17 @@ DJ_PAGE = "https://danjuanfunds.com/dj-valuation-table-detail/{sym}"
 FIELDS = ("pe", "pb", "dy", "roe")
 
 # 海外目标：蛋卷估值列表实际 index_code 映射（2026-11-15 实测 /djapi/index_eva/dj 63 项）。
-# 只补 supplemental 官方来源仍缺的字段，不碰其已有的官方 PE/DY。IXIC 蛋卷仅有 NDX（纳指100），不能代替综指；DJI 未覆盖。
-OVERSEAS_DJ_SYM = {"HSI.HK": "HKHSI", "HSTECH.HK": "HKHSTECH", "HSCEI.HK": "HKHSCEI", "SPX.US": "SP500"}
+# 只补 supplemental 官方来源仍缺的字段，不碰其已有的官方 PE/DY。NDX 与 SPX 同：PE/DY 用 WSJ 官方快照，蛋卷补 PB/ROE；DJI 未覆盖。
+OVERSEAS_DJ_SYM = {"HSI.HK": "HKHSI", "HSTECH.HK": "HKHSTECH", "HSCEI.HK": "HKHSCEI", "SPX.US": "SP500", "NDX.US": "NDX"}
 OVERSEAS_PLAN = {
     "HSI.HK": {"pb": "danjuan_pb", "roe": "danjuan_roe"},
     "HSCEI.HK": {"pb": "danjuan_pb", "roe": "danjuan_roe"},
     "HSTECH.HK": {"pe": "danjuan_pe", "pb": "danjuan_pb", "dy": "danjuan_dy", "roe": "danjuan_roe"},
     "SPX.US": {"pb": "danjuan_pb", "roe": "danjuan_roe"},
-    "IXIC.US": {"pe": None, "pb": None, "dy": None, "roe": None},
+    "NDX.US": {"pb": "danjuan_pb", "roe": "danjuan_roe"},
     "DJI.US": {"pb": None, "roe": None},
 }
 OVERSEAS_MISSING = {
-    "IXIC.US": "蛋卷估值列表只有 NDX（纳斯达克100），不是纳斯达克综合指数 IXIC，不能替代；IXIC 无蛋卷映射。",
     "DJI.US": "蛋卷估值列表（63 项）不含道琼斯工业指数，pb/roe 无公开匿名同指数来源。",
 }
 
@@ -370,7 +369,7 @@ def dj_sym(code: str) -> str:
         return DJ_SYM_OVERRIDE[code]
     num, suf = code.split(".")
     pre = {"SH": "SH", "SZ": "SZ", "CSI": "SH"}.get(suf)
-    return pre + num if pre else ""  # 无蛋卷映射（如 IXIC/DJI）
+    return pre + num if pre else ""  # 无蛋卷映射（如 DJI）
 
 
 class Collector:

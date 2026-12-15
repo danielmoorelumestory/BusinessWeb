@@ -46,7 +46,7 @@ META = [
     dict(code="000300.SH", name="沪深300", market="A", csi="000300", floor="2004-12-31"),
     dict(code="000986.SH", name="全指能源", market="A", csi="000986", floor="2004-12-31"),
     dict(code="HSI.HK", name="恒生指数", market="HK", csi=None, floor="1964-07-31"),
-    dict(code="IXIC.US", name="纳斯达克综指", market="US", csi=None, floor="1971-02-05"),
+    dict(code="NDX.US", name="纳斯达克100", market="US", csi=None, floor="1985-01-31"),
 ]
 
 
@@ -152,7 +152,9 @@ class ParseTests(unittest.TestCase):
         # 海外只补 supplemental 缺口：HSI 已有官方 PE/DY，不得出现在计划里
         self.assertEqual(p["HSI.HK"], {"pb": "danjuan_pb", "roe": "danjuan_roe"})
         self.assertEqual(dm.dj_sym("HSI.HK"), "HKHSI")
-        self.assertEqual(dm.plan_for(dict(code="IXIC.US", market="US"))["pe"], None)  # 不用 NDX 代替
+        # 纳斯达克100 同标普500：PE/DY 由 supplemental（WSJ）提供，蛋卷只补 PB/ROE
+        self.assertEqual(p["NDX.US"], {"pb": "danjuan_pb", "roe": "danjuan_roe"})
+        self.assertEqual(dm.dj_sym("NDX.US"), "NDX")
         self.assertIsNone(p["000986.SH"]["pb"])
 
 

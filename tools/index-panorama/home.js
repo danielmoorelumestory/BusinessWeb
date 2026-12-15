@@ -29,7 +29,7 @@
     { k: '大盘核心', codes: ['000016.SH', '000300.SH', '000010.SH', '000001.SH', '000903.SH', '000906.SH'] },
     { k: '中小盘', codes: ['000905.SH', '000852.SH', '000009.SH', '399001.SZ', '399004.SZ', '399005.SZ', '399106.SZ'] },
     { k: '成长板块', codes: ['399006.SZ', '000688.SH'] },
-    { k: '风格与跨境', codes: ['000922.CSI', 'HSI.HK', 'HSTECH.HK', 'IXIC.US'] }
+    { k: '风格与跨境', codes: ['000922.CSI', 'HSI.HK', 'HSTECH.HK', 'NDX.US'] }
   ];
   var SORTS = [['default', '默认'], ['chg', '按涨跌'], ['pct', '按PE分位'], ['pbpct', '按PB分位'], ['dy', '按股息率']];
   // 市值口径：只认来源声明的 sources.mcap.marketCapBasis（与详情页同一判定），未声明不默认“总市值”

@@ -182,7 +182,9 @@ INDICES = [
     dict(code="HSTECH.HK", name="恒生科技", category="跨境对照", description="港股科技龙头", tsym="hkHSTECH", csi=None, cache="x_hstech.csv", floor="2014-12-31", market="HK"),
     dict(code="HSCEI.HK", name="恒生国企", category="跨境对照", description="H股国企", tsym="hkHSCEI", csi=None, cache="x_hscei.csv", floor="1994-07-08", market="HK"),
     dict(code="SPX.US", name="标普500", category="跨境对照", description="美股大盘", tsym="us.INX", csi=None, cache="x_spx.csv", floor="1957-03-04", market="US"),
-    dict(code="IXIC.US", name="纳斯达克综指", category="跨境对照", description="美股科技成长", tsym="us.IXIC", csi=None, cache="x_ixic.csv", floor="1971-02-05", market="US"),
+    # 2026-12-15 用户要求：纳斯达克综指换成纳斯达克100（与投资数据网美股品种一致；综指无公开估值、无国内跟踪 ETF）。
+    # 腾讯 us.NDX 日K自 2000-01-03 起，无本地缓存；floor 为 NDX 基日 1985-01-31。
+    dict(code="NDX.US", name="纳斯达克100", category="跨境对照", description="美股科技龙头（纳斯达克市值最大的约100只非金融股）", tsym="us.NDX", csi=None, cache=None, floor="1985-01-31", market="US"),
     dict(code="DJI.US", name="道琼斯工业", category="跨境对照", description="美股蓝筹30", tsym="us.DJI", csi=None, cache="x_dji.csv", floor="1896-05-26", market="US"),
 ]
 INDICES.extend(industry_sw.index_metas())

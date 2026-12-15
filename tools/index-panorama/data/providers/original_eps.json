@@ -26958,13 +26958,13 @@
     }
    }
   },
-  "IXIC.US": {
+  "NDX.US": {
    "fields": {
     "eps": {
      "d": [],
      "v": [],
      "status": "unavailable",
-     "reason": "原站 ixSeries('all') 返回 1211 个日期但 eps 全为空（原站该指数无每股盈利），保留缺失，不伪造",
+     "reason": "原站指数全景名册没有该指数（已核对 ixPanel roster），保留缺失，不用其他来源替代",
      "frequency": "",
      "source": {
       "label": "李神奇数据网（lishenqi.vip 指数全景，计算口径未核实）",

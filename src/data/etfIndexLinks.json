@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:13:29.624Z",
+  "generatedAt": "2026-12-15T07:03:04.546Z",
   "source": "上交所 ETF 清单 INDEX_CODE、深交所基金子网 ETF 列表「拟合指数」；相近指数为人工指定（scripts/etf-index-links.mjs RELATED）",
   "links": {
     "158006": {
@@ -78,6 +78,11 @@
     "159008": {
       "index": "399975.SZ",
       "name": "证券公司",
+      "relation": "tracks"
+    },
+    "159012": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
       "relation": "tracks"
     },
     "159030": {
@@ -278,6 +283,11 @@
       "relation": "related",
       "tracked": "000813 中证细分化工产业主题指数"
     },
+    "159136": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
     "159146": {
       "index": "H30199.CSI",
       "name": "全指电力",
@@ -286,6 +296,11 @@
     "159147": {
       "index": "931719.CSI",
       "name": "电池",
+      "relation": "tracks"
+    },
+    "159150": {
+      "index": "399850.SZ",
+      "name": "深证50",
       "relation": "tracks"
     },
     "159153": {
@@ -432,6 +447,11 @@
       "name": "机器人",
       "relation": "tracks"
     },
+    "159215": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "159216": {
       "index": "399330.SZ",
       "name": "深证100",
@@ -442,9 +462,19 @@
       "name": "深证100",
       "relation": "tracks"
     },
+    "159226": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "159238": {
       "index": "000300.SH",
       "name": "沪深300",
+      "relation": "tracks"
+    },
+    "159240": {
+      "index": "000510.SH",
+      "name": "中证A500",
       "relation": "tracks"
     },
     "159247": {
@@ -455,6 +485,11 @@
     "159248": {
       "index": "930713.CSI",
       "name": "人工智能",
+      "relation": "tracks"
+    },
+    "159249": {
+      "index": "000510.SH",
+      "name": "中证A500",
       "relation": "tracks"
     },
     "159251": {
@@ -481,6 +516,11 @@
     "159271": {
       "index": "HSI.HK",
       "name": "恒生指数",
+      "relation": "tracks"
+    },
+    "159298": {
+      "index": "399673.SZ",
+      "name": "创业板50",
       "relation": "tracks"
     },
     "159299": {
@@ -545,6 +585,136 @@
       "name": "中证500",
       "relation": "tracks"
     },
+    "159338": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159339": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159350": {
+      "index": "399850.SZ",
+      "name": "深证50",
+      "relation": "tracks"
+    },
+    "159351": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159352": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159353": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159356": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159357": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159358": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159359": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159360": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159361": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159362": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159367": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159369": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159370": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159371": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159372": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159373": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159375": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159376": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159379": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159380": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159383": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159386": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159390": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
     "159393": {
       "index": "000300.SH",
       "name": "沪深300",
@@ -555,9 +725,19 @@
       "name": "中证500",
       "relation": "tracks"
     },
+    "159501": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
     "159505": {
       "index": "399303.SZ",
       "name": "国证2000",
+      "relation": "tracks"
+    },
+    "159513": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
       "relation": "tracks"
     },
     "159517": {
@@ -696,6 +876,36 @@
       "name": "全指软件",
       "relation": "tracks"
     },
+    "159591": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "159592": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "159593": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "159595": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "159596": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "159603": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
     "159609": {
       "index": "931151.CSI",
       "name": "光伏产业",
@@ -741,6 +951,11 @@
       "name": "中证A100",
       "relation": "tracks"
     },
+    "159632": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
     "159633": {
       "index": "000852.SH",
       "name": "中证1000",
@@ -763,6 +978,16 @@
       "relation": "related",
       "tracked": "930641 中证中药指数"
     },
+    "159659": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
+    "159660": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
     "159661": {
       "index": "000903.SH",
       "name": "中证A100",
@@ -772,13 +997,13 @@
       "index": "801890.SI",
       "name": "申万机械设备",
       "relation": "related",
-      "tracked": "931866"
+      "tracked": "931866 中证机床指数"
     },
     "159667": {
       "index": "801890.SI",
       "name": "申万机械设备",
       "relation": "related",
-      "tracked": "931866"
+      "tracked": "931866 中证机床指数"
     },
     "159672": {
       "index": "000932.SH",
@@ -815,6 +1040,16 @@
       "name": "中证1000",
       "relation": "tracks"
     },
+    "159681": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
+    "159682": {
+      "index": "399673.SZ",
+      "name": "创业板50",
+      "relation": "tracks"
+    },
     "159685": {
       "index": "000852.SH",
       "name": "中证1000",
@@ -828,6 +1063,11 @@
     "159689": {
       "index": "000932.SH",
       "name": "中证消费",
+      "relation": "tracks"
+    },
+    "159696": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
       "relation": "tracks"
     },
     "159698": {
@@ -935,6 +1175,26 @@
       "name": "电池",
       "relation": "related",
       "tracked": "980032 新能电池"
+    },
+    "159780": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "159781": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "159782": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "159783": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
     },
     "159787": {
       "index": "801710.SI",
@@ -1239,6 +1499,11 @@
       "name": "全指金融",
       "relation": "tracks"
     },
+    "159941": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
     "159943": {
       "index": "399001.SZ",
       "name": "深证成指",
@@ -1257,6 +1522,11 @@
     "159948": {
       "index": "399006.SZ",
       "name": "创业板指",
+      "relation": "tracks"
+    },
+    "159949": {
+      "index": "399673.SZ",
+      "name": "创业板50",
       "relation": "tracks"
     },
     "159952": {
@@ -1531,6 +1801,21 @@
       "relation": "related",
       "tracked": "000913 沪深300医药卫生指数"
     },
+    "512020": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "512030": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "512050": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "512060": {
       "index": "000903.SH",
       "name": "中证A100",
@@ -1541,6 +1826,11 @@
       "name": "申万非银金融",
       "relation": "related",
       "tracked": "H30035 沪深300非银行金融指数"
+    },
+    "512080": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
     },
     "512100": {
       "index": "000852.SH",
@@ -1560,6 +1850,21 @@
     "512200": {
       "index": "931775.CSI",
       "name": "全指房地产",
+      "relation": "tracks"
+    },
+    "512240": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "512250": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "512370": {
+      "index": "000510.SH",
+      "name": "中证A500",
       "relation": "tracks"
     },
     "512400": {
@@ -1737,6 +2042,16 @@
       "relation": "related",
       "tracked": "H30533 中证海外中国互联网50指数"
     },
+    "513100": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
+    "513110": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
     "513130": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
@@ -1763,6 +2078,11 @@
       "name": "恒生科技",
       "relation": "tracks"
     },
+    "513300": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
+    },
     "513310": {
       "index": "H30184.CSI",
       "name": "全指半导体",
@@ -1772,6 +2092,11 @@
     "513380": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
+      "relation": "tracks"
+    },
+    "513390": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
       "relation": "tracks"
     },
     "513500": {
@@ -1810,6 +2135,11 @@
       "name": "恒生科技",
       "relation": "related",
       "tracked": "931637 中证港股通互联网指数"
+    },
+    "513870": {
+      "index": "NDX.US",
+      "name": "纳斯达克100",
+      "relation": "tracks"
     },
     "513890": {
       "index": "HSTECH.HK",
@@ -2443,6 +2773,11 @@
       "name": "光伏产业",
       "relation": "tracks"
     },
+    "560350": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
     "560360": {
       "index": "H30202.CSI",
       "name": "全指软件",
@@ -2462,6 +2797,11 @@
     "560410": {
       "index": "931719.CSI",
       "name": "电池",
+      "relation": "tracks"
+    },
+    "560430": {
+      "index": "000510.SH",
+      "name": "中证A500",
       "relation": "tracks"
     },
     "560450": {
@@ -2485,6 +2825,16 @@
       "relation": "related",
       "tracked": "H11059 中证工业有色金属主题指数"
     },
+    "560510": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "560530": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "560580": {
       "index": "H30199.CSI",
       "name": "全指电力",
@@ -2493,6 +2843,11 @@
     "560590": {
       "index": "000852.SH",
       "name": "中证1000",
+      "relation": "tracks"
+    },
+    "560610": {
+      "index": "000510.SH",
+      "name": "中证A500",
       "relation": "tracks"
     },
     "560620": {
@@ -2520,6 +2875,11 @@
       "name": "红利低波",
       "relation": "tracks"
     },
+    "560750": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "560770": {
       "index": "H30590.CSI",
       "name": "机器人",
@@ -2530,6 +2890,11 @@
       "name": "全指软件",
       "relation": "related",
       "tracked": "930601 中证软件服务指数"
+    },
+    "560820": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
     },
     "560830": {
       "index": "H30199.CSI",
@@ -2584,6 +2949,11 @@
       "name": "沪深300",
       "relation": "tracks"
     },
+    "561090": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "561120": {
       "index": "930697.CSI",
       "name": "全指家电",
@@ -2602,6 +2972,11 @@
     "561200": {
       "index": "000903.SH",
       "name": "中证A100",
+      "relation": "tracks"
+    },
+    "561230": {
+      "index": "930050.CSI",
+      "name": "中证A50",
       "relation": "tracks"
     },
     "561280": {
@@ -2669,6 +3044,11 @@
     "561700": {
       "index": "H30199.CSI",
       "name": "全指电力",
+      "relation": "tracks"
+    },
+    "561750": {
+      "index": "930050.CSI",
+      "name": "中证A50",
       "relation": "tracks"
     },
     "561770": {
@@ -2776,6 +3156,11 @@
       "relation": "related",
       "tracked": "H30217 中证全指医疗器械指数"
     },
+    "562630": {
+      "index": "931160.CSI",
+      "name": "全指通信设备",
+      "relation": "tracks"
+    },
     "562660": {
       "index": "932000.CSI",
       "name": "中证2000",
@@ -2813,6 +3198,11 @@
       "name": "电池",
       "relation": "tracks"
     },
+    "562890": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
     "562930": {
       "index": "H30202.CSI",
       "name": "全指软件",
@@ -2834,6 +3224,11 @@
       "name": "中证500",
       "relation": "tracks"
     },
+    "563080": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
     "563090": {
       "index": "000016.SH",
       "name": "上证50",
@@ -2844,9 +3239,29 @@
       "name": "中证2000",
       "relation": "tracks"
     },
+    "563220": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "563300": {
       "index": "932000.CSI",
       "name": "中证2000",
+      "relation": "tracks"
+    },
+    "563350": {
+      "index": "930050.CSI",
+      "name": "中证A50",
+      "relation": "tracks"
+    },
+    "563360": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "563500": {
+      "index": "000510.SH",
+      "name": "中证A500",
       "relation": "tracks"
     },
     "563520": {
@@ -2854,11 +3269,36 @@
       "name": "沪深300",
       "relation": "tracks"
     },
+    "563550": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "563570": {
       "index": "801750.SI",
       "name": "申万计算机",
       "relation": "related",
       "tracked": "930986 中证金融科技主题指数"
+    },
+    "563600": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "563630": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "563650": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "563660": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
     },
     "563670": {
       "index": "801750.SI",
@@ -2876,6 +3316,21 @@
       "name": "中证500",
       "relation": "tracks"
     },
+    "563800": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "563860": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
+    "563880": {
+      "index": "000510.SH",
+      "name": "中证A500",
+      "relation": "tracks"
+    },
     "563930": {
       "index": "000001.SH",
       "name": "上证指数",
@@ -2884,6 +3339,11 @@
     "588000": {
       "index": "000688.SH",
       "name": "科创50",
+      "relation": "tracks"
+    },
+    "588030": {
+      "index": "000698.SH",
+      "name": "科创100",
       "relation": "tracks"
     },
     "588040": {
@@ -2911,6 +3371,11 @@
       "name": "科创50",
       "relation": "tracks"
     },
+    "588120": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
     "588150": {
       "index": "000688.SH",
       "name": "科创50",
@@ -2927,11 +3392,26 @@
       "name": "科创50",
       "relation": "tracks"
     },
+    "588190": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
     "588200": {
       "index": "990001.CSI",
       "name": "半导体芯片",
       "relation": "related",
       "tracked": "000685 上证科创板芯片指数"
+    },
+    "588210": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
+    "588220": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
     },
     "588280": {
       "index": "000688.SH",
@@ -2944,9 +3424,54 @@
       "relation": "related",
       "tracked": "000685 上证科创板芯片指数"
     },
+    "588300": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588310": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588320": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588330": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588350": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588360": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
     "588370": {
       "index": "000688.SH",
       "name": "科创50",
+      "relation": "tracks"
+    },
+    "588380": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588390": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588400": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
       "relation": "tracks"
     },
     "588450": {
@@ -2957,6 +3482,36 @@
     "588460": {
       "index": "000688.SH",
       "name": "科创50",
+      "relation": "tracks"
+    },
+    "588500": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
+    "588550": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "588660": {
+      "index": "931643.CSI",
+      "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "588670": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "588680": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
+    "588690": {
+      "index": "000680.SH",
+      "name": "科创综指",
       "relation": "tracks"
     },
     "588710": {
@@ -2976,6 +3531,11 @@
       "relation": "related",
       "tracked": "000685 上证科创板芯片指数"
     },
+    "588800": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
     "588810": {
       "index": "990001.CSI",
       "name": "半导体芯片",
@@ -2992,11 +3552,21 @@
       "name": "科创50",
       "relation": "tracks"
     },
+    "588880": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
     "588890": {
       "index": "990001.CSI",
       "name": "半导体芯片",
       "relation": "related",
       "tracked": "000685 上证科创板芯片指数"
+    },
+    "588900": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
     },
     "588920": {
       "index": "990001.CSI",
@@ -3014,17 +3584,32 @@
       "name": "科创50",
       "relation": "tracks"
     },
+    "588980": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
     "588990": {
       "index": "990001.CSI",
       "name": "半导体芯片",
       "relation": "related",
       "tracked": "000685 上证科创板芯片指数"
     },
+    "589000": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
     "589020": {
       "index": "H30184.CSI",
       "name": "全指半导体",
       "relation": "related",
       "tracked": "950125 上证科创板半导体材料设备主题指数"
+    },
+    "589080": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
     },
     "589100": {
       "index": "990001.CSI",
@@ -3055,14 +3640,84 @@
       "relation": "related",
       "tracked": "000685 上证科创板芯片指数"
     },
+    "589270": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
+    "589280": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589300": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
     "589360": {
       "index": "000688.SH",
       "name": "科创50",
       "relation": "tracks"
     },
+    "589630": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589660": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589680": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589770": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589800": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
     "589850": {
       "index": "000688.SH",
       "name": "科创50",
+      "relation": "tracks"
+    },
+    "589860": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589880": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589900": {
+      "index": "000680.SH",
+      "name": "科创综指",
+      "relation": "tracks"
+    },
+    "589950": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
+    "589980": {
+      "index": "000698.SH",
+      "name": "科创100",
+      "relation": "tracks"
+    },
+    "589990": {
+      "index": "000680.SH",
+      "name": "科创综指",
       "relation": "tracks"
     }
   }
