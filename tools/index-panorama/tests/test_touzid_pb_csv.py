@@ -11,7 +11,8 @@ HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
 import touzid_pb_csv as T  # noqa: E402
 
-LOOKUP = {"399673": ("399673.SZ", "创业板50"), "H30184": ("H30184.CSI", "全指半导体"), "000906": ("000906.SH", "中证800")}
+LOOKUP = {"399673": ("399673.SZ", "创业板50"), "H30184": ("H30184.CSI", "全指半导体"), "000906": ("000906.SH", "中证800"),
+          "HSHCI": ("HSHCI.HK", "恒生医疗保健"), "DJI": ("DJI.US", "道琼斯工业")}
 
 
 def make_xlsx(path, header, rows, inline=False):
@@ -36,6 +37,7 @@ def make_xlsx(path, header, rows, inline=False):
 
 
 HEADER = ["日期", "代码", "股票名称", "PB-S", "危险值", "中位值", "机会值", "收盘点位", "分位点"]
+PE_HEADER = ["日期", "代码", "股票名称", "PE-TTM-S", "危险值", "中位值", "机会值", "收盘点位", "分位点"]
 
 
 def row(d, sym, pb):
@@ -69,11 +71,63 @@ class Convert(unittest.TestCase):
         make_xlsx(self.p("h.xlsx"), HEADER, [row("2026-12-14", "csH30184", "5.1")], inline=True)
         self.assertEqual(T.parse_export(self.p("h.xlsx"), LOOKUP)["code"], "H30184.CSI")
 
-    def test_pe_export_rejected_with_hint(self):
-        hdr = ["日期", "代码", "股票名称", "PE-TTM-S", "危险值", "中位值", "机会值", "收盘点位", "分位点"]
-        make_xlsx(self.p("pe.xlsx"), hdr, [row("2026-12-14", "sz399673", "20.7")])
-        with self.assertRaisesRegex(T.ExportError, "PE-TTM-S"):
-            T.parse_export(self.p("pe.xlsx"), LOOKUP)
+    def test_pe_export_parsed_and_loss_or_near_zero_earnings_dropped(self):
+        make_xlsx(self.p("pe.xlsx"), PE_HEADER, [row("2026-12-15", "HKHSHCI", "26.55"), row("2026-12-12", "HKHSHCI", "-3142.37"),
+                                                 row("2026-12-11", "HKHSHCI", "0"), row("2026-12-10", "HKHSHCI", "147057.81")])
+        e = T.parse_export(self.p("pe.xlsx"), LOOKUP)
+        self.assertEqual((e["code"], e["field"]), ("HSHCI.HK", "pe"))
+        self.assertEqual(e["obs"], {"2026-12-15": 26.55})
+        self.assertEqual((e["skipped"], e["nonpos"], e["toohigh"]), (3, 2, 1))
+
+    def test_pe_cap_does_not_apply_to_pb(self):
+        make_xlsx(self.p("pe.xlsx"), PE_HEADER, [row("2026-12-15", "HKHSHCI", "500"), row("2026-12-14", "HKHSHCI", "500.01")])
+        self.assertEqual(T.parse_export(self.p("pe.xlsx"), LOOKUP)["obs"], {"2026-12-15": 500.0})
+        make_xlsx(self.p("pb.xlsx"), HEADER, [row("2026-12-15", "HKHSHCI", "900")])
+        self.assertEqual(T.parse_export(self.p("pb.xlsx"), LOOKUP)["obs"], {"2026-12-15": 900.0})
+
+    def test_ps_or_dividend_export_rejected_with_hint(self):
+        hdr = ["日期", "代码", "股票名称", "PS-TTM-S", "危险值", "中位值", "机会值", "收盘点位", "分位点"]
+        make_xlsx(self.p("ps.xlsx"), hdr, [row("2026-12-14", "sz399673", "2.7")])
+        with self.assertRaisesRegex(T.ExportError, "PS-TTM-S"):
+            T.parse_export(self.p("ps.xlsx"), LOOKUP)
+
+    def test_us_code_mapping(self):
+        make_xlsx(self.p("dji.xlsx"), HEADER, [row("2026-12-14", "US.DJI", "6.29")])
+        self.assertEqual(T.parse_export(self.p("dji.xlsx"), LOOKUP)["code"], "DJI.US")
+        self.assertEqual(T.symbol_key("HKHSHCI"), "HSHCI")
+        self.assertEqual(T.symbol_key("US.INX"), "SPX")
+
+    def test_pe_and_pb_merged_by_date_with_blank_cells(self):
+        make_xlsx(self.p("pb.xlsx"), HEADER, [row("2026-12-15", "HKHSHCI", "2.6"), row("2026-12-12", "HKHSHCI", "2.5")])
+        make_xlsx(self.p("pe.xlsx"), PE_HEADER, [row("2026-12-15", "HKHSHCI", "26.55"), row("2026-12-11", "HKHSHCI", "26.1")])
+        make_xlsx(self.p("dji.xlsx"), HEADER, [row("2026-12-14", "US.DJI", "6.29")])
+        exports, older, errors = T.build([self.p("pb.xlsx"), self.p("pe.xlsx"), self.p("dji.xlsx")], LOOKUP)
+        self.assertEqual(([(e["code"], e["field"]) for e in exports], older, errors),
+                         ([("DJI.US", "pb"), ("HSHCI.HK", "pe"), ("HSHCI.HK", "pb")], [], []))
+        out = self.p("out.csv")
+        self.assertEqual(T.write_csv(exports, out), 4)
+        with open(out, encoding="utf-8") as f:
+            rows = list(csv.reader(f))
+        self.assertEqual(rows, [["code", "name", "date", "pe", "pb"],
+                                ["DJI.US", "道琼斯工业", "2026-12-14", "", "6.29"],
+                                ["HSHCI.HK", "恒生医疗保健", "2026-12-11", "26.1", ""],
+                                ["HSHCI.HK", "恒生医疗保健", "2026-12-12", "", "2.5"],
+                                ["HSHCI.HK", "恒生医疗保健", "2026-12-15", "26.55", "2.6"]])
+
+    def test_pe_only_fills_gaps_unless_allowed(self):
+        make_xlsx(self.p("pe.xlsx"), PE_HEADER, [row("2026-12-14", "sz399673", "20.7")])
+        exports, _, errors = T.build([self.p("pe.xlsx")], LOOKUP, keep_pe={"399673.SZ"})
+        self.assertEqual(exports, [])
+        self.assertRegex(errors[0][1], "已有 PE")
+        exports, _, errors = T.build([self.p("pe.xlsx")], LOOKUP, keep_pe=None)
+        self.assertEqual(([e["field"] for e in exports], errors), (["pe"], []))
+
+    def test_existing_pe_codes_from_manifest(self):
+        codes = T.existing_pe_codes()
+        if not codes:
+            self.skipTest("缺 data/manifest.json")
+        self.assertIn("000300.SH", codes)
+        self.assertNotIn("HSHCI.HK", codes)
 
     def test_unknown_code_and_bad_values(self):
         make_xlsx(self.p("u.xlsx"), HEADER, [row("2026-12-14", "sh000999", "1.2")])

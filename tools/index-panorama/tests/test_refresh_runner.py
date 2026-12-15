@@ -373,6 +373,8 @@ class TestCommitPaths(unittest.TestCase):
         self.assertIn("data-bundle.js", paths)
         self.assertIn("data/providers/original_eps_raw/capture.json", paths)
         self.assertTrue(any(p.startswith("data/providers/domestic_raw/accum_") for p in paths))
+        # 恒生 IPS 成交额官网只留约 30 个交易日，必须逐日提交累积，否则窗口移走后 amt 中间日期丢失
+        self.assertTrue(any(p.startswith("data/providers/supplemental_raw/hsi/ips/") for p in paths))
         for p in paths:
             self.assertFalse("shiller" in p or "/csi_pe_" in p or "/dj_pb_" in p or "refresh-work" in p
                              or "refresh-backups" in p or p.endswith(".log"), p)

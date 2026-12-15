@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:03:04.546Z",
+  "generatedAt": "2026-12-15T08:26:22.033Z",
   "source": "上交所 ETF 清单 INDEX_CODE、深交所基金子网 ETF 列表「拟合指数」；相近指数为人工指定（scripts/etf-index-links.mjs RELATED）",
   "links": {
     "158006": {
@@ -80,9 +80,19 @@
       "name": "证券公司",
       "relation": "tracks"
     },
+    "159010": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
+      "relation": "tracks"
+    },
     "159012": {
       "index": "931643.CSI",
       "name": "科创创业50",
+      "relation": "tracks"
+    },
+    "159015": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
       "relation": "tracks"
     },
     "159030": {
@@ -242,11 +252,26 @@
       "relation": "related",
       "tracked": "987008 港股通科技"
     },
+    "159102": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
+    },
     "159103": {
       "index": "801750.SI",
       "name": "申万计算机",
       "relation": "related",
       "tracked": "930986 中证金融科技主题指数"
+    },
+    "159105": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
+    },
+    "159120": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
+      "relation": "tracks"
     },
     "159123": {
       "index": "931151.CSI",
@@ -271,11 +296,21 @@
       "relation": "related",
       "tracked": "000813 中证细分化工产业主题指数"
     },
+    "159130": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
+    },
     "159131": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
       "relation": "related",
       "tracked": "930967 中证港股通信息技术综合指数"
+    },
+    "159132": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
     },
     "159133": {
       "index": "801030.SI",
@@ -283,9 +318,19 @@
       "relation": "related",
       "tracked": "000813 中证细分化工产业主题指数"
     },
+    "159135": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
+      "relation": "tracks"
+    },
     "159136": {
       "index": "930050.CSI",
       "name": "中证A50",
+      "relation": "tracks"
+    },
+    "159143": {
+      "index": "HSSCSOY.HK",
+      "name": "恒生港股通央企红利",
       "relation": "tracks"
     },
     "159146": {
@@ -301,6 +346,11 @@
     "159150": {
       "index": "399850.SZ",
       "name": "深证50",
+      "relation": "tracks"
+    },
+    "159152": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
       "relation": "tracks"
     },
     "159153": {
@@ -352,6 +402,11 @@
       "name": "申万有色金属",
       "relation": "related",
       "tracked": "H11059 中证工业有色金属主题指数"
+    },
+    "159169": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
     },
     "159171": {
       "index": "801050.SI",
@@ -420,6 +475,11 @@
       "name": "恒生科技",
       "relation": "related",
       "tracked": "930967 中证港股通信息技术综合指数"
+    },
+    "159202": {
+      "index": "HSIII.HK",
+      "name": "恒生互联网科技",
+      "relation": "tracks"
     },
     "159205": {
       "index": "399006.SZ",
@@ -513,6 +573,11 @@
       "name": "证券公司",
       "relation": "tracks"
     },
+    "159262": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
+      "relation": "tracks"
+    },
     "159271": {
       "index": "HSI.HK",
       "name": "恒生指数",
@@ -539,6 +604,11 @@
       "name": "全指公用",
       "relation": "tracks"
     },
+    "159303": {
+      "index": "HSHCI.HK",
+      "name": "恒生医疗保健",
+      "relation": "tracks"
+    },
     "159305": {
       "index": "931719.CSI",
       "name": "电池",
@@ -551,11 +621,26 @@
       "relation": "related",
       "tracked": "931230 中证汽车零部件主题指数"
     },
+    "159312": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
+    },
     "159315": {
       "index": "801050.SI",
       "name": "申万有色金属",
       "relation": "related",
       "tracked": "931238 中证沪深港黄金产业股票指数"
+    },
+    "159316": {
+      "index": "HSSCID.HK",
+      "name": "恒生港股通创新药",
+      "relation": "tracks"
+    },
+    "159318": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
     },
     "159321": {
       "index": "801050.SI",
@@ -648,6 +733,11 @@
     "159362": {
       "index": "000510.SH",
       "name": "中证A500",
+      "relation": "tracks"
+    },
+    "159365": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
       "relation": "tracks"
     },
     "159367": {
@@ -796,6 +886,11 @@
       "name": "国证2000",
       "relation": "tracks"
     },
+    "159545": {
+      "index": "HSHYLV.HK",
+      "name": "恒生港股通红利低波",
+      "relation": "tracks"
+    },
     "159547": {
       "index": "H30269.CSI",
       "name": "红利低波",
@@ -824,6 +919,11 @@
     "159556": {
       "index": "932000.CSI",
       "name": "中证2000",
+      "relation": "tracks"
+    },
+    "159557": {
+      "index": "HSHCI.HK",
+      "name": "恒生医疗保健",
       "relation": "tracks"
     },
     "159562": {
@@ -919,6 +1019,11 @@
     "159611": {
       "index": "H30199.CSI",
       "name": "全指电力",
+      "relation": "tracks"
+    },
+    "159615": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
       "relation": "tracks"
     },
     "159618": {
@@ -1060,6 +1165,11 @@
       "name": "中证A100",
       "relation": "tracks"
     },
+    "159688": {
+      "index": "HSIII.HK",
+      "name": "恒生互联网科技",
+      "relation": "tracks"
+    },
     "159689": {
       "index": "000932.SH",
       "name": "中证消费",
@@ -1075,6 +1185,11 @@
       "name": "申万农林牧渔",
       "relation": "related",
       "tracked": "399365 国证粮食"
+    },
+    "159699": {
+      "index": "HSCGSI.HK",
+      "name": "恒生消费",
+      "relation": "tracks"
     },
     "159706": {
       "index": "399330.SZ",
@@ -1101,6 +1216,11 @@
     "159721": {
       "index": "399330.SZ",
       "name": "深证100",
+      "relation": "tracks"
+    },
+    "159726": {
+      "index": "HSMCHYI.HK",
+      "name": "恒生港股通内地红利",
       "relation": "tracks"
     },
     "159732": {
@@ -1422,6 +1542,11 @@
       "name": "申万计算机",
       "relation": "related",
       "tracked": "930851 中证云计算与大数据主题指数"
+    },
+    "159892": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
     },
     "159898": {
       "index": "399989.SZ",
@@ -2042,6 +2167,11 @@
       "relation": "related",
       "tracked": "H30533 中证海外中国互联网50指数"
     },
+    "513060": {
+      "index": "HSHCI.HK",
+      "name": "恒生医疗保健",
+      "relation": "tracks"
+    },
     "513100": {
       "index": "NDX.US",
       "name": "纳斯达克100",
@@ -2055,6 +2185,16 @@
     "513130": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
+      "relation": "tracks"
+    },
+    "513160": {
+      "index": "HSSCT.HK",
+      "name": "恒生港股通中国科技",
+      "relation": "tracks"
+    },
+    "513170": {
+      "index": "HSCSOE.HK",
+      "name": "恒生中国央企",
       "relation": "tracks"
     },
     "513180": {
@@ -2088,6 +2228,16 @@
       "name": "全指半导体",
       "relation": "related",
       "tracked": "931790 中证韩交所中韩半导体指数"
+    },
+    "513320": {
+      "index": "HSSCNE.HK",
+      "name": "恒生港股通新经济",
+      "relation": "tracks"
+    },
+    "513330": {
+      "index": "HSIII.HK",
+      "name": "恒生互联网科技",
+      "relation": "tracks"
     },
     "513380": {
       "index": "HSTECH.HK",
@@ -2124,6 +2274,11 @@
       "name": "恒生指数",
       "relation": "tracks"
     },
+    "513690": {
+      "index": "HSSCHKY.HK",
+      "name": "恒生港股通红利",
+      "relation": "tracks"
+    },
     "513720": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
@@ -2144,6 +2299,26 @@
     "513890": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
+      "relation": "tracks"
+    },
+    "513920": {
+      "index": "HSSCSOY.HK",
+      "name": "恒生港股通央企红利",
+      "relation": "tracks"
+    },
+    "513930": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
+    },
+    "513950": {
+      "index": "HSHYLV.HK",
+      "name": "恒生港股通红利低波",
+      "relation": "tracks"
+    },
+    "513970": {
+      "index": "HSCGSI.HK",
+      "name": "恒生消费",
       "relation": "tracks"
     },
     "515000": {
@@ -2559,6 +2734,11 @@
       "name": "生物科技",
       "relation": "tracks"
     },
+    "517380": {
+      "index": "HSSSHID.HK",
+      "name": "恒生沪深港创新药50",
+      "relation": "tracks"
+    },
     "517400": {
       "index": "801050.SI",
       "name": "申万有色金属",
@@ -2571,6 +2751,21 @@
       "relation": "related",
       "tracked": "931238 中证沪深港黄金产业股票指数"
     },
+    "520500": {
+      "index": "HSIDI.HK",
+      "name": "恒生创新药",
+      "relation": "tracks"
+    },
+    "520520": {
+      "index": "HSCGSI.HK",
+      "name": "恒生消费",
+      "relation": "tracks"
+    },
+    "520550": {
+      "index": "HSHYLV.HK",
+      "name": "恒生港股通红利低波",
+      "relation": "tracks"
+    },
     "520570": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
@@ -2579,6 +2774,11 @@
     "520590": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
+      "relation": "tracks"
+    },
+    "520620": {
+      "index": "HSCGSI.HK",
+      "name": "恒生消费",
       "relation": "tracks"
     },
     "520630": {
@@ -2592,6 +2792,11 @@
       "name": "恒生科技",
       "relation": "related",
       "tracked": "931637 中证港股通互联网指数"
+    },
+    "520670": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
+      "relation": "tracks"
     },
     "520710": {
       "index": "HSTECH.HK",
@@ -2611,11 +2816,36 @@
       "relation": "related",
       "tracked": "930967 中证港股通信息技术综合指数"
     },
+    "520760": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
+    },
+    "520770": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
+    },
     "520790": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
       "relation": "related",
       "tracked": "931637 中证港股通互联网指数"
+    },
+    "520820": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
+    },
+    "520840": {
+      "index": "HSSCITI.HK",
+      "name": "恒生港股通科技",
+      "relation": "tracks"
+    },
+    "520890": {
+      "index": "HSHYLV.HK",
+      "name": "恒生港股通红利低波",
+      "relation": "tracks"
     },
     "520910": {
       "index": "HSTECH.HK",
@@ -2626,6 +2856,26 @@
     "520920": {
       "index": "HSTECH.HK",
       "name": "恒生科技",
+      "relation": "tracks"
+    },
+    "520930": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
+    },
+    "520940": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
+    },
+    "520960": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
+    },
+    "520980": {
+      "index": "HSSCT.HK",
+      "name": "恒生港股通中国科技",
       "relation": "tracks"
     },
     "526000": {
@@ -2651,6 +2901,16 @@
       "name": "恒生科技",
       "relation": "related",
       "tracked": "930967 中证港股通信息技术综合指数"
+    },
+    "526070": {
+      "index": "HSISC.HK",
+      "name": "恒指港股通",
+      "relation": "tracks"
+    },
+    "526080": {
+      "index": "HSBIO.HK",
+      "name": "恒生生物科技",
+      "relation": "tracks"
     },
     "530000": {
       "index": "000016.SH",

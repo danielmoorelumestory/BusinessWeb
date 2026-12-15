@@ -82,6 +82,10 @@ for _c, _n in [("000986", "全指能源"), ("000987", "全指材料"), ("000988"
 _t("HSI.HK", "恒生指数", csi=False)
 _t("HSTECH.HK", "恒生科技", csi=False)
 _t("HSCEI.HK", "恒生国企", csi=False)
+# 2026-12-15 跨境按“有场内 ETF”补 16 只恒生系列（两所 ETF 清单登记的 INDEX_CODE 即恒生系列代码）
+for _c, _n in [("HSHYLV.HK", "恒生港股通红利低波"), ("HSSCNE.HK", "恒生港股通新经济"), ("HSMCHYI.HK", "恒生港股通内地红利"), ("HSSCHKY.HK", "恒生港股通红利"), ("HSHCI.HK", "恒生医疗保健"), ("HSIDI.HK", "恒生创新药"), ("HSBIO.HK", "恒生生物科技"), ("HSSCSOY.HK", "恒生港股通央企红利"), ("HSCSOE.HK", "恒生中国央企"), ("HSSSHID.HK", "恒生沪深港创新药50"), ("HSSCID.HK", "恒生港股通创新药"), ("HSCGSI.HK", "恒生消费"), ("HSIII.HK", "恒生互联网科技"), ("HSSCITI.HK", "恒生港股通科技"), ("HSSCT.HK", "恒生港股通中国科技")]:
+    _t(_c, _n, csi=False)
+_t("HSISC.HK", "恒指港股通", csi=False, aliases=["HSISC.HK"])  # 上交所 526070 登记为 HSISC.HK，其余登记 HSISC
 _t("SPX.US", "标普500", csi=False)
 _t("NDX.US", "纳斯达克100", csi=False)  # 2026-12-15 由纳斯达克综指换成纳斯达克100；两所登记基准码即 NDX
 _t("DJI.US", "道琼斯工业", bench="DJIA", csi=False, aliases=["DJIA"])
@@ -123,6 +127,7 @@ NOTES: dict[str, str] = {
     "000680.SH": ("中证官网相关产品为空，跟踪关系以上交所 ETF 清单登记为准。本指数官方说明样本分红计入指数收益；"
                   "另有一批“科创综指ETF”登记跟踪 000681 上证科创板综合价格指数（同一样本、不含分红），列为相关产品。"),
     "DJI.US": "本地代码 DJI 与上交所登记的 DJIA 为同一指数（道琼斯工业平均指数），在 benchmarkAliases 中显式声明。",
+    "HSISC.HK": "上交所对 526070 登记的跟踪指数代码为 HSISC.HK（带后缀），与其余产品登记的 HSISC 为同一指数（恒指港股通指数），在 benchmarkAliases 中显式声明。",
 }
 
 

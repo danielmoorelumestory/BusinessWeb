@@ -288,6 +288,60 @@ class TestCollect(Base):
         self.run_collect(net)
         self.assertFalse([u for u in net.calls if "idx_13Nov26.csv" in u or "ips_13Nov26" in u])
 
+    def test_ips_reextracted_once_after_new_targets(self):
+        # 12-15 前落盘的 IPS 文件无 targets 键（当时只找 3 只）：新增指数后重抽一次并记下 targets，此后不再重抽
+        old_file = os.path.join(self.raw, "hsi", "ips", "2026-11-13.json")
+        os.makedirs(os.path.dirname(old_file))
+        with open(old_file, "w", encoding="utf-8") as f:
+            json.dump({"note": "旧文件", "rows": fake_ips(b"")}, f)
+        net = FakeNet()
+        self.run_collect(net)
+        self.assertTrue([u for u in net.calls if "ips_13Nov26" in u])
+        with open(old_file, encoding="utf-8") as f:
+            saved = json.load(f)
+        self.assertEqual(saved["targets"], sorted(v[2] for v in sp.HSI_MAP.values()))
+        net = FakeNet()
+        self.run_collect(net)
+        self.assertFalse([u for u in net.calls if "ips_13Nov26" in u])
+
+    def test_cons_count_without_detail_dated_by_latest_daily_report(self):
+        # 新增恒生系列官网不公开成分明细（viewConsDetail 为空）：数量照收，日期取该系列最新日报交易日并注明
+        def net(url, **kw):
+            if "data=dailyReport&seriesCode=hshci" in url:
+                return json.dumps([{"seriesCode": "hshci", "reportList": [{"reportType": "idx", "reportDate": [
+                    {"url": "/r/hshci/idx_13Nov26.csv", "date": "2026-11-13"},
+                    {"url": "/r/hshci/idx_12Nov26.csv", "date": "2026-11-12"}]}]}]).encode()
+            if "hshci/idx_1" in url:
+                d = "20261113" if "13Nov" in url else "20261112"
+                return idx_csv([[d, "Hang Seng Healthcare Index 恒生醫療保健指數", "HKD", "3535.74"]], with_val=False)
+            if "constituent/metadata" in url and "seriesCode=hshci&" in url:
+                return json.dumps({"data": {"numOfConsList": [{"indexName": "Hang Seng Healthcare Index", "count": 88}],
+                                            "viewConsDetail": {}}}).encode()
+            raise sp.FetchError(f"HTTP 404 {url}")
+        dl = sp.Downloader(self.raw, net)
+        dl.hsi(["hshci"])
+        self.assertEqual(dl.errors, [])
+        with open(os.path.join(self.raw, "hsi", "cons", "hshci_2026-11-13.json"), encoding="utf-8") as f:
+            self.assertEqual(json.load(f)["dateBasis"], "dailyReport")
+        meta = dict(code="HSHCI.HK", name="恒生医疗保健", market="HK", tsym=None, csi=None, floor="2015-08-17")
+        comp = sp.collect([meta], AS_OF, offline=True, raw_dir=self.raw, out_path=None)["series"]["HSHCI.HK"]["componentNum"]
+        self.assertEqual((comp["value"], comp["date"]), (88, "2026-11-13"))
+        self.assertIn("不公开该指数成分明细", comp["source"]["method"])
+
+    def test_new_hk_series_skip_monthly_and_explain_missing_pe(self):
+        net = FakeNet()
+        sp.Downloader(self.raw, net).hsi(["hshci"])
+        self.assertFalse([u for u in net.calls if "historical_" in u], "官网无这 16 只的月末 PE/DY 文件，不得每晚请求")
+        idx = os.path.join(self.raw, "hsi", "idx", "hshci_2026-11-13.csv")
+        os.makedirs(os.path.dirname(idx), exist_ok=True)
+        with open(idx, "wb") as f:
+            f.write(idx_csv([["20261113", "Hang Seng Healthcare Index 恒生醫療保健指數", "HKD", "3535.74"]], with_val=False))
+        meta = dict(code="HSHCI.HK", name="恒生医疗保健", market="HK", tsym=None, csi=None, floor="2015-08-17")
+        res = sp.collect([meta], AS_OF, offline=True, raw_dir=self.raw, out_path=None)
+        pe = res["series"]["HSHCI.HK"]["fields"]["pe"]
+        self.assertEqual(pe["status"], "unavailable")
+        self.assertIn("不含 PE/股息率列", pe["reason"])
+
 
 class TestRound2Fixes(Base):
     def snapshot(self):

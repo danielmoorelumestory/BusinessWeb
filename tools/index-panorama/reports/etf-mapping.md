@@ -1,7 +1,7 @@
 # 指数全景 · ETF 官方映射报告
 
 - 核验快照时间：2026-12-15T07:01:42Z（非实时；重新执行 `fetch`+`build` 才会更新）
-- 指数 71 只；有直接跟踪 ETF 的 64 只；tracks 产品 457 条；related_theme 7 条。
+- 指数 87 只；有直接跟踪 ETF 的 80 只；tracks 产品 509 条；related_theme 7 条。
 - 生成：`python etf_catalog.py fetch --cache <dir> && python etf_catalog.py build --cache <dir>`；离线校验：`python etf_catalog.py validate`、`python -m unittest tests/test_etf_catalog.py`。
 - 产出：`data/etf_catalog.json`、`etf-catalog.js`（`window.PANO_ETFS=` 同内容）。不构成投资建议，列表顺序为交易所+代码，与收益无关。
 
@@ -341,6 +341,106 @@
   - `159850` 恒生国企ETF华夏（SZ，华夏基金管理有限公司）— 直接跟踪 HSCEI 恒生中国企业指数；证据：深交所 拟合指数=HSCEI；[深交所基金子网ETF列表 159850（拟合指数 HSCEI）](https://fund.szse.cn/marketdata/fundslist/index.html)
   - `159954` 恒生中国企业ETF南方（SZ，南方基金管理股份有限公司）— 直接跟踪 HSCEI 恒生中国企业指数；证据：深交所 拟合指数=HSCEI；[深交所基金子网ETF列表 159954（拟合指数 HSCEI）](https://fund.szse.cn/marketdata/fundslist/index.html)
   - `159960` 恒生中国企业ETF平安（SZ，平安基金管理有限公司）— 直接跟踪 HSCEI 恒生中国企业指数；证据：深交所 拟合指数=HSCEI；[深交所基金子网ETF列表 159960（拟合指数 HSCEI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSHYLV.HK 恒生港股通红利低波（基准 HSHYLV）
+- 两所当前ETF清单中跟踪 HSHYLV 的场内ETF共 4 只（非中证编制指数，以交易所登记为准）。
+  - `513950` 恒生红利ETF富国（SH，富国基金管理有限公司）— 直接跟踪 HSHYLV 恒生港股通高股息低波动指数；证据：上交所 INDEX_CODE=HSHYLV；[上交所ETF基本信息 513950（跟踪指数 HSHYLV 恒生港股通高股息低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513950)
+  - `520550` 港股红利低波ETF招商（SH，招商基金管理有限公司）— 直接跟踪 HSHYLV 恒生港股通高股息低波动指数；证据：上交所 INDEX_CODE=HSHYLV；[上交所ETF基本信息 520550（跟踪指数 HSHYLV 恒生港股通高股息低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520550)
+  - `520890` 港股通红利低波ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 HSHYLV 恒生港股通高股息低波动指数；证据：上交所 INDEX_CODE=HSHYLV；[上交所ETF基本信息 520890（跟踪指数 HSHYLV 恒生港股通高股息低波动指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520890)
+  - `159545` 港股通红利低波ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 HSHYLV 恒生港股通高股息低波动指数；证据：深交所 拟合指数=HSHYLV；[深交所基金子网ETF列表 159545（拟合指数 HSHYLV）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSSCNE.HK 恒生港股通新经济（基准 HSSCNE）
+- 两所当前ETF清单中跟踪 HSSCNE 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `513320` 港股通新经济ETF易方达（SH，易方达基金管理有限公司）— 直接跟踪 HSSCNE 恒生港股通新经济指数；证据：上交所 INDEX_CODE=HSSCNE；[上交所ETF基本信息 513320（跟踪指数 HSSCNE 恒生港股通新经济指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513320)
+
+### HSMCHYI.HK 恒生港股通内地红利（基准 HSMCHYI）
+- 两所当前ETF清单中跟踪 HSMCHYI 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `159726` 港股通红利ETF华夏（SZ，华夏基金管理有限公司）— 直接跟踪 HSMCHYI HSMCHYI；证据：深交所 拟合指数=HSMCHYI；[深交所基金子网ETF列表 159726（拟合指数 HSMCHYI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSSCHKY.HK 恒生港股通红利（基准 HSSCHKY）
+- 两所当前ETF清单中跟踪 HSSCHKY 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `513690` 港股红利ETF博时（SH，博时基金管理有限公司）— 直接跟踪 HSSCHKY 恒生港股通高股息率指数；证据：上交所 INDEX_CODE=HSSCHKY；[上交所ETF基本信息 513690（跟踪指数 HSSCHKY 恒生港股通高股息率指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513690)
+
+### HSHCI.HK 恒生医疗保健（基准 HSHCI）
+- 两所当前ETF清单中跟踪 HSHCI 的场内ETF共 3 只（非中证编制指数，以交易所登记为准）。
+  - `513060` 恒生医疗ETF博时（SH，博时基金管理有限公司）— 直接跟踪 HSHCI 恒生医疗保健指数；证据：上交所 INDEX_CODE=HSHCI；[上交所ETF基本信息 513060（跟踪指数 HSHCI 恒生医疗保健指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513060)
+  - `159303` 恒生医疗ETF大成（SZ，大成基金管理有限公司）— 直接跟踪 HSHCI 恒生医疗保健指数；证据：深交所 拟合指数=HSHCI；[深交所基金子网ETF列表 159303（拟合指数 HSHCI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159557` 恒生医疗ETF嘉实（SZ，嘉实基金管理有限公司）— 直接跟踪 HSHCI 恒生医疗保健指数；证据：深交所 拟合指数=HSHCI；[深交所基金子网ETF列表 159557（拟合指数 HSHCI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSIDI.HK 恒生创新药（基准 HSIDI）
+- 两所当前ETF清单中跟踪 HSIDI 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `520500` 恒生创新药ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 HSIDI 恒生创新药指数；证据：上交所 INDEX_CODE=HSIDI；[上交所ETF基本信息 520500（跟踪指数 HSIDI 恒生创新药指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520500)
+
+### HSBIO.HK 恒生生物科技（基准 HSBIO）
+- 两所当前ETF清单中跟踪 HSBIO 的场内ETF共 11 只（非中证编制指数，以交易所登记为准）。
+  - `513930` 恒生生物科技ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：上交所 INDEX_CODE=HSBIO；[上交所ETF基本信息 513930（跟踪指数 HSBIO 恒生生物科技指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513930)
+  - `520760` 恒生生物科技ETF摩根（SH，摩根基金管理（中国）有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：上交所 INDEX_CODE=HSBIO；[上交所ETF基本信息 520760（跟踪指数 HSBIO 恒生生物科技指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520760)
+  - `520930` 恒生生物科技ETF国泰（SH，国泰基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：上交所 INDEX_CODE=HSBIO；[上交所ETF基本信息 520930（跟踪指数 HSBIO 恒生生物科技指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520930)
+  - `526080` 恒生生物科技ETF东财（SH，东财基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：上交所 INDEX_CODE=HSBIO；[上交所ETF基本信息 526080（跟踪指数 HSBIO 恒生生物科技指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=526080)
+  - `159102` 港股通生物科技ETF华安（SZ，华安基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159102（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159105` 恒生生物科技ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159105（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159130` 恒生生物科技ETF鹏华（SZ，鹏华基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159130（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159132` 恒生生物科技ETF富国（SZ，富国基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159132（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159169` 恒生生物科技ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159169（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159615` 恒生生物科技ETF南方（SZ，南方基金管理股份有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159615（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159892` 恒生医药ETF华夏（SZ，华夏基金管理有限公司）— 直接跟踪 HSBIO 恒生生物科技指数；证据：深交所 拟合指数=HSBIO；[深交所基金子网ETF列表 159892（拟合指数 HSBIO）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSSCSOY.HK 恒生港股通央企红利（基准 HSSCSOY）
+- 两所当前ETF清单中跟踪 HSSCSOY 的场内ETF共 2 只（非中证编制指数，以交易所登记为准）。
+  - `513920` 港股通央企红利ETF华安（SH，华安基金管理有限公司）— 直接跟踪 HSSCSOY 恒生港股通中国央企红利指数；证据：上交所 INDEX_CODE=HSSCSOY；[上交所ETF基本信息 513920（跟踪指数 HSSCSOY 恒生港股通中国央企红利指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513920)
+  - `159143` 港股通央企红利ETF平安（SZ，平安基金管理有限公司）— 直接跟踪 HSSCSOY 恒生港股通中国央企红利指数；证据：深交所 拟合指数=HSSCSOY；[深交所基金子网ETF列表 159143（拟合指数 HSSCSOY）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSCSOE.HK 恒生中国央企（基准 HSCSOE）
+- 两所当前ETF清单中跟踪 HSCSOE 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `513170` 恒生央企ETF鹏华（SH，鹏华基金管理有限公司）— 直接跟踪 HSCSOE 恒生中国央企；证据：上交所 INDEX_CODE=HSCSOE；[上交所ETF基本信息 513170（跟踪指数 HSCSOE 恒生中国央企）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513170)
+
+### HSSSHID.HK 恒生沪深港创新药50（基准 HSSSHID）
+- 两所当前ETF清单中跟踪 HSSSHID 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `517380` 创新药ETF天弘（SH，天弘基金管理有限公司）— 直接跟踪 HSSSHID 恒生沪深港创新药精选50指数；证据：上交所 INDEX_CODE=HSSSHID；[上交所ETF基本信息 517380（跟踪指数 HSSSHID 恒生沪深港创新药精选50指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=517380)
+
+### HSSCID.HK 恒生港股通创新药（基准 HSSCID）
+- 两所当前ETF清单中跟踪 HSSCID 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。
+  - `159316` 港股通创新药ETF易方达（SZ，易方达基金管理有限公司）— 直接跟踪 HSSCID HSSCID；证据：深交所 拟合指数=HSSCID；[深交所基金子网ETF列表 159316（拟合指数 HSSCID）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSCGSI.HK 恒生消费（基准 HSCGSI）
+- 两所当前ETF清单中跟踪 HSCGSI 的场内ETF共 4 只（非中证编制指数，以交易所登记为准）。
+  - `513970` 恒生消费ETF景顺（SH，景顺长城基金管理有限公司）— 直接跟踪 HSCGSI 恒生消费指数；证据：上交所 INDEX_CODE=HSCGSI；[上交所ETF基本信息 513970（跟踪指数 HSCGSI 恒生消费指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513970)
+  - `520520` 恒生消费ETF华泰柏瑞（SH，华泰柏瑞基金管理有限公司）— 直接跟踪 HSCGSI 恒生消费指数；证据：上交所 INDEX_CODE=HSCGSI；[上交所ETF基本信息 520520（跟踪指数 HSCGSI 恒生消费指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520520)
+  - `520620` 恒生消费ETF嘉实（SH，嘉实基金管理有限公司）— 直接跟踪 HSCGSI 恒生消费指数；证据：上交所 INDEX_CODE=HSCGSI；[上交所ETF基本信息 520620（跟踪指数 HSCGSI 恒生消费指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520620)
+  - `159699` 恒生消费ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 HSCGSI 恒生消费指数；证据：深交所 拟合指数=HSCGSI；[深交所基金子网ETF列表 159699（拟合指数 HSCGSI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSIII.HK 恒生互联网科技（基准 HSIII）
+- 两所当前ETF清单中跟踪 HSIII 的场内ETF共 3 只（非中证编制指数，以交易所登记为准）。
+  - `513330` 恒生互联网ETF华夏（SH，华夏基金管理有限公司）— 直接跟踪 HSIII 恒生互联网科技业指数；证据：上交所 INDEX_CODE=HSIII；[上交所ETF基本信息 513330（跟踪指数 HSIII 恒生互联网科技业指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513330)
+  - `159202` 恒生互联网ETF万家（SZ，万家基金管理有限公司）— 直接跟踪 HSIII 恒生互联网科技业指数；证据：深交所 拟合指数=HSIII；[深交所基金子网ETF列表 159202（拟合指数 HSIII）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159688` 恒生互联网ETF华安（SZ，华安基金管理有限公司）— 直接跟踪 HSIII 恒生互联网科技业指数；证据：深交所 拟合指数=HSIII；[深交所基金子网ETF列表 159688（拟合指数 HSIII）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSSCITI.HK 恒生港股通科技（基准 HSSCITI）
+- 两所当前ETF清单中跟踪 HSSCITI 的场内ETF共 8 只（非中证编制指数，以交易所登记为准）。
+  - `520670` 港股通科技ETF嘉实（SH，嘉实基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：上交所 INDEX_CODE=HSSCITI；[上交所ETF基本信息 520670（跟踪指数 HSSCITI 恒生港股通科技主题指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520670)
+  - `520840` 港股通恒生科技ETF华安（SH，华安基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：上交所 INDEX_CODE=HSSCITI；[上交所ETF基本信息 520840（跟踪指数 HSSCITI 恒生港股通科技主题指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520840)
+  - `159010` 港股通科技ETF博时（SZ，博时基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：深交所 拟合指数=HSSCITI；[深交所基金子网ETF列表 159010（拟合指数 HSSCITI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159015` 恒生港股通科技ETF国联（SZ，国联基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：深交所 拟合指数=HSSCITI；[深交所基金子网ETF列表 159015（拟合指数 HSSCITI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159120` 港股通科技ETF国联安（SZ，国联安基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：深交所 拟合指数=HSSCITI；[深交所基金子网ETF列表 159120（拟合指数 HSSCITI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159135` 港股通科技ETF前海开源（SZ，前海开源基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：深交所 拟合指数=HSSCITI；[深交所基金子网ETF列表 159135（拟合指数 HSSCITI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159152` 港股通科技ETF平安（SZ，平安基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：深交所 拟合指数=HSSCITI；[深交所基金子网ETF列表 159152（拟合指数 HSSCITI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159262` 港股通科技ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 HSSCITI 恒生港股通科技主题指数；证据：深交所 拟合指数=HSSCITI；[深交所基金子网ETF列表 159262（拟合指数 HSSCITI）](https://fund.szse.cn/marketdata/fundslist/index.html)
+
+### HSSCT.HK 恒生港股通中国科技（基准 HSSCT）
+- 两所当前ETF清单中跟踪 HSSCT 的场内ETF共 2 只（非中证编制指数，以交易所登记为准）。
+  - `513160` 港股科技ETF银华（SH，银华基金管理股份有限公司）— 直接跟踪 HSSCT 恒生港股通中国科技指数；证据：上交所 INDEX_CODE=HSSCT；[上交所ETF基本信息 513160（跟踪指数 HSSCT 恒生港股通中国科技指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513160)
+  - `520980` 港股通科技ETF汇添富（SH，汇添富基金管理股份有限公司）— 直接跟踪 HSSCT 恒生港股通中国科技指数；证据：上交所 INDEX_CODE=HSSCT；[上交所ETF基本信息 520980（跟踪指数 HSSCT 恒生港股通中国科技指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520980)
+
+### HSISC.HK 恒指港股通（基准 HSISC）
+- 上交所对 526070 登记的跟踪指数代码为 HSISC.HK（带后缀），与其余产品登记的 HSISC 为同一指数（恒指港股通指数），在 benchmarkAliases 中显式声明。
+  - `520770` 恒指港股通ETF建信（SH，建信基金管理有限责任公司）— 直接跟踪 HSISC 恒指港股通指数；证据：上交所 INDEX_CODE=HSISC；[上交所ETF基本信息 520770（跟踪指数 HSISC 恒指港股通指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520770)
+  - `520820` 恒指港股通ETF汇添富（SH，汇添富基金管理股份有限公司）— 直接跟踪 HSISC 恒指港股通指数；证据：上交所 INDEX_CODE=HSISC；[上交所ETF基本信息 520820（跟踪指数 HSISC 恒指港股通指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520820)
+  - `520940` 港股通恒生ETF华安（SH，华安基金管理有限公司）— 直接跟踪 HSISC 恒指港股通指数；证据：上交所 INDEX_CODE=HSISC；[上交所ETF基本信息 520940（跟踪指数 HSISC 恒指港股通指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520940)
+  - `520960` 恒指港股通ETF嘉实（SH，嘉实基金管理有限公司）— 直接跟踪 HSISC 恒指港股通指数；证据：上交所 INDEX_CODE=HSISC；[上交所ETF基本信息 520960（跟踪指数 HSISC 恒指港股通指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520960)
+  - `526070` 恒指港股通ETF博时（SH，博时基金管理有限公司）— 直接跟踪 HSISC.HK 恒指港股通指数；证据：上交所 INDEX_CODE=HSISC.HK；[上交所ETF基本信息 526070（跟踪指数 HSISC.HK 恒指港股通指数）](https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=526070)
+  - `159312` 恒指港股通ETF广发（SZ，广发基金管理有限公司）— 直接跟踪 HSISC 恒指港股通指数；证据：深交所 拟合指数=HSISC；[深交所基金子网ETF列表 159312（拟合指数 HSISC）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159318` 恒指港股通ETF银华（SZ，银华基金管理股份有限公司）— 直接跟踪 HSISC 恒指港股通指数；证据：深交所 拟合指数=HSISC；[深交所基金子网ETF列表 159318（拟合指数 HSISC）](https://fund.szse.cn/marketdata/fundslist/index.html)
+  - `159365` 恒指港股通ETF富国（SZ，富国基金管理有限公司）— 直接跟踪 HSISC 恒指港股通指数；证据：深交所 拟合指数=HSISC；[深交所基金子网ETF列表 159365（拟合指数 HSISC）](https://fund.szse.cn/marketdata/fundslist/index.html)
 
 ### SPX.US 标普500（基准 SPX）
 - 两所当前ETF清单中跟踪 SPX 的场内ETF共 2 只（非中证编制指数，以交易所登记为准）。

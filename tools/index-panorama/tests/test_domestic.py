@@ -155,6 +155,11 @@ class ParseTests(unittest.TestCase):
         # 纳斯达克100 同标普500：PE/DY 由 supplemental（WSJ）提供，蛋卷只补 PB/ROE
         self.assertEqual(p["NDX.US"], {"pb": "danjuan_pb", "roe": "danjuan_roe"})
         self.assertEqual(dm.dj_sym("NDX.US"), "NDX")
+        # 2026-12-15 恒生港股通新经济：官方日报无 PE/股息率列，四项都取蛋卷 HKHSSCNE（同 HSTECH）；同批其余恒生系列不在蛋卷列表
+        self.assertEqual(dm.plan_for(dict(code="HSSCNE.HK", market="HK")),
+                         {"pe": "danjuan_pe", "pb": "danjuan_pb", "dy": "danjuan_dy", "roe": "danjuan_roe"})
+        self.assertEqual(dm.dj_sym("HSSCNE.HK"), "HKHSSCNE")
+        self.assertNotIn("HSHCI.HK", dm.OVERSEAS_PLAN)
         self.assertIsNone(p["000986.SH"]["pb"])
 
 

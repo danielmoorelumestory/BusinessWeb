@@ -1,21 +1,21 @@
 {
   "outcome": "passed",
-  "bundleSha256": "67130747c0f175f0890a8df7ee127e98cb059ed1974ae671c89d98c97349712c",
+  "bundleSha256": "4b50a8a06e92fbdf2201a3cd9a26f219d47a441d3acbaee85db6e985ca260c32",
   "asOf": "2026-12-14",
-  "indices": 111,
-  "statsAndDrawdownCases": 7215,
+  "indices": 127,
+  "statsAndDrawdownCases": 8255,
   "correlationCells": 9,
   "comparisonCommonDays": 2358,
   "weeklyReturnPairs": 502,
   "sourceSpotChecks": 4,
   "fieldObservationCounts": {
-    "pe": 309854,
-    "pb": 137658,
-    "dy": 125999,
+    "pe": 310301,
+    "pb": 138074,
+    "dy": 126031,
     "mcap": 119772,
     "turn": 234387,
     "eps": 12425,
-    "roe": 10680,
+    "roe": 11096,
     "bps": 0
   },
   "limits": [

@@ -99,6 +99,75 @@ class TestRequestErrors(unittest.TestCase):
             self.assertEqual(_read(path), before)
 
 
+def hsi_payload(code, pts, rc="0"):
+    return json.dumps({"code": rc, "message": "success",
+                       "data": [{"indexCode": code, "valueHistory": [{"date": d, "close": c} for d, c in pts]}]}).encode()
+
+
+class TestHsiPrices(unittest.TestCase):
+    """腾讯无日K的恒生系列：点位取恒生官网 valueHistoryPub（近 5 年），与 store 合并逐次累积。"""
+    META = dict(code="HSHCI.HK", tsym=None, csi=None, cache=None, market="HK", floor="2015-08-17", hsi="02017.00")
+
+    def test_parse_sorted_and_drops_bad_closes(self):
+        rows = fd.parse_hsi_value_history(hsi_payload("02017.00", [("2026-12-12", "3535.74"), ("2026-12-11", "3602.1"),
+                                                                  ("2026-12-10", ""), ("2026-12-09", "-1")]), "02017.00")
+        self.assertEqual([(r["date"], r["close"], r["src"]) for r in rows],
+                         [("2026-12-11", 3602.1, "hsi"), ("2026-12-12", 3535.74, "hsi")])
+        self.assertIsNone(rows[0]["volume"])
+
+    def test_parse_rejects_wrong_index_and_bad_response(self):
+        for body in (hsi_payload("02018.00", [("2026-12-12", "1")]), hsi_payload("02017.00", [], rc="1"),
+                     b"<html>error</html>", b'{"code":"0","data":{}}'):
+            with self.assertRaises(fd.FetchError):
+                fd.parse_hsi_value_history(body, "02017.00")
+
+    def test_update_merges_and_keeps_older_stored_days(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(fd, "STORE", tmp):
+            path = fd.store_path("price", self.META["code"])
+            fd.write_store(path, [{"date": "2020-01-02", "close": 100.0, "src": "hsi"},
+                                  {"date": "2026-12-11", "close": 1.0, "src": "hsi"}], fd.PRICE_COLS)
+            calls = []
+
+            def get(url, **k):
+                calls.append(url)
+                return hsi_payload("02017.00", [("2015-08-14", "9"), ("2026-12-11", "3602.1"), ("2026-12-12", "3535.74"),
+                                                ("2026-12-16", "1")])
+
+            rows, warns = fd.update_prices(self.META, "2026-12-14", get, offline=False)
+            self.assertEqual(warns, [])
+            self.assertEqual(calls, [fd.HSI_VALUE_HISTORY_URL.format(code="02017.00")])
+            self.assertEqual([(r["date"], r["close"]) for r in rows],
+                             [("2020-01-02", 100.0), ("2026-12-11", 3602.1), ("2026-12-12", 3535.74)])
+            self.assertEqual([r["date"] for r in fd.load_store(path, fd.PRICE_COLS, fd.PRICE_NUM)],
+                             ["2020-01-02", "2026-12-11", "2026-12-12"])
+
+    def test_failure_and_offline_keep_store(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(fd, "STORE", tmp):
+            path = fd.store_path("price", self.META["code"])
+            fd.write_store(path, [{"date": "2026-12-11", "close": 3602.1, "src": "hsi"}], fd.PRICE_COLS)
+            before = _read(path)
+
+            def fail(*a, **k):
+                raise fd.FetchError("down")
+
+            rows, warns = fd.update_prices(self.META, "2026-12-14", fail, offline=False)
+            self.assertEqual([r["date"] for r in rows], ["2026-12-11"])
+            self.assertTrue(any("保留已有数据" in w for w in warns))
+            rows, warns = fd.update_prices(self.META, "2026-12-14",
+                                           lambda *a, **k: (_ for _ in ()).throw(AssertionError("offline 不得联网")), offline=True)
+            self.assertEqual(([r["date"] for r in rows], warns), (["2026-12-11"], []))
+            self.assertEqual(_read(path), before)
+
+    def test_price_source_label_and_currency(self):
+        rows = [{"date": "2026-12-11", "close": 8400.0, "src": "hsi"}, {"date": "2026-12-14", "close": 8469.8, "src": "hsi"}]
+        by = {m["code"]: m for m in fd.INDICES}
+        src = fd.build_series(by["HSSSHID.HK"], rows, [], [], "2005-01-01", [])["sources"]["price"]
+        self.assertEqual(src["label"], "恒生指数公司官网")
+        self.assertTrue(src["url"].endswith("seriesCode=hssshid"))
+        self.assertIn("人民币计价", src["method"])
+        self.assertIn("港元", fd.build_series(by["HSHCI.HK"], rows, [], [], "2005-01-01", [])["sources"]["price"]["method"])
+
+
 class TestEmptyData(unittest.TestCase):
     def test_tencent_empty_and_missing_symbol(self):
         self.assertEqual(fd.parse_tencent(tencent_payload("sh932000", []), "sh932000", "A"), [])

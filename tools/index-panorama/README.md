@@ -141,6 +141,16 @@ code,name,category,date,price,chg,pe,pb,dy,mcap,amt,turn,eps,roe,bps,volume
 - **pe / pb 整列替换**：只要 CSV 为某个代码提供了任一非空 pe（或 pb），该指数的这一列就整列换成 CSV 的观测，原来源（如中证 peg）该列其余日期全部清空，来源改标“用户导入CSV，未经核验”。这是为了避免跨口径估值拼接。CSV 没给 pe/pb 时原列不受影响。
 - 其他字段（price/chg/dy/mcap/amt/turn/eps/roe/bps/volume）按日期合并：导入的非空值覆盖同日值，空单元格保留原值，新日期追加。
 
+投资数据网会员导出转换（仅本机自用，不进仓库、不公开）：在其「价值分析」页把「市净率(PB)」或「滚动市盈率(PE-TTM)」图设为「加权平均值 + 20年 + 日」后点「导出EXCEL」，再用 `touzid_pb_csv.py` 转成导入 CSV（默认读 `~/Downloads/*-pb-*.xlsx` 与 `*-pettm-*.xlsx`）。代码列 `sz399673`/`csH30184`/`HKHSHCI` 去前两位、`US.DJI` 去 `US.`（`US.INX` 即标普500 → `SPX`）后对上本项目代码；同一指数同一字段只用最新文件；PE、PB 按日期并到一行。PE 只补缺：数据包里已有 PE 的指数（中证、国证、恒生官方、WSJ 等）不收 PE 导出，确需换成投资数据网长历史时加 `--replace-pe` 另出一个文件导入（页面按文件名保存，可单独替换）。PE ≤ 0（亏损期）和 PE > 500（盈利接近 0，图会被尖峰压扁）跳过，不参与分位；PB ≤ 0 跳过。
+
+## 2026-12-15 跨境按“有场内 ETF”补 16 只恒生系列：共 127 只
+
+用户要求跨境按投资数据网的港股/美股列表、只留有场内 ETF 的（以两所 ETF 清单登记的跟踪指数为准；投资数据网“场内|场外”数只列前 10 只基金，且把恒生生物科技记为 0、把恒生综合小型/中型股、恒生中国(香港上市)25、纳斯达克综指记为有场内，与交易所登记不符，不采用）。美股 3 只不变；港股由 3 只扩到 19 只，新增：港股通红利低波（HSHYLV）、港股通新经济（HSSCNE）、港股通内地红利（HSMCHYI）、港股通红利（HSSCHKY）、医疗保健（HSHCI）、创新药（HSIDI）、生物科技（HSBIO）、港股通央企红利（HSSCSOY）、中国央企（HSCSOE）、沪深港创新药50（HSSSHID，人民币计价）、港股通创新药（HSSCID）、消费（HSCGSI）、互联网科技（HSIII）、港股通科技（HSSCITI）、港股通中国科技（HSSCT）、恒指港股通（HSISC）。
+
+数据很薄：腾讯无这些指数日K，点位取恒生官网详情页走势图的公开接口 `valueHistoryPub`（只给近 5 年，2021-12-13 起，逐次累积；同接口的恒生指数与腾讯 store 1230 日逐日一致）；官方日报 idx csv 只有 HSHYLV 带 PE/股息率，其余只有点位；月末 PE/DY 文件这 16 只都没有（`HSI_NO_MONTHLY`，不再每晚请求）；HSSCNE 的 PE/PB/ROE 取蛋卷 HKHSSCNE 周频（2018-11 起），股息率蛋卷单期累积；成交额取官方 IPS 的 Index Turnover（约 30 个交易日起累积，HSSSHID 为人民币计价暂不取）；成分数取官网 numOfConsList（这 16 只官网不公开成分明细，日期取该系列最新日报交易日并注明）。
+
+同时修了一个会在约 12-29 拦下夜间发布的旧问题：恒生 IPS raw 原先不随夜间刷新提交，只靠 11-16 手工提交的 10-01~11-13 与官网约 30 日窗口衔接，窗口移过 11-14 后 HSI/HSCEI/HSTECH 成交额中间日期会丢、bundle_gate 判“区间内丢失”；现 `COMMIT_PATTERNS` 加 `hsi/ips/*` 逐日提交。IPS 文件记下当次查找的 targets，新增指数后官网仍保留的日期重抽一次。详见 `reports/cross-border-hk-1215.md`。
+
 ## 2026-12-15 纳斯达克综指换成纳斯达克100：仍 111 只
 
 用户要求美股品种与投资数据网一致、纳斯达克综指换成纳斯达克100（`NDX.US`，腾讯 `us.NDX`，floor 1985-01-31 基日）。综指在本项目没有任何公开估值、国内也没有跟踪综指的 ETF；纳斯达克100 照标普500 配置：PE/股息率取 WSJ peyields 的 RIXF（NASDAQ 100 Index）单期快照（已有 raw 5 期起累积），PB/ROE 取蛋卷 NDX 周频（2016-12 起 514 期），成分数取 Nasdaq 官方 Overview/NDX（101）；原站 EPS 名册无 NDX.GI，保持缺失。ETF 目录里 12 只纳指 ETF 改为直接跟踪（原先只作综指的主题相关）。做法：隔离副本只为 NDX 联网，三份 provider JSON 在原位置把 IXIC.US 换成 NDX.US、其余 110 只逐键不变；bundle_gate 只报预期的「指数减少：IXIC.US」，发布用 `publish --allow-regression`（之后线上包已无 IXIC，夜间刷新不再比到它）。详见 `reports/us-ndx-swap-1215.md`。

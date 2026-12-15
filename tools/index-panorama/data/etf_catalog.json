@@ -3085,6 +3085,745 @@
     }
    ]
   },
+  "HSHYLV.HK": {
+   "name": "恒生港股通红利低波",
+   "benchmarkCode": "HSHYLV",
+   "notes": "两所当前ETF清单中跟踪 HSHYLV 的场内ETF共 4 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513950",
+     "name": "恒生红利ETF富国",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHYLV",
+     "benchmarkName": "恒生港股通高股息低波动指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513950",
+     "sourceTitle": "上交所ETF基本信息 513950（跟踪指数 HSHYLV 恒生港股通高股息低波动指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "富国基金管理有限公司"
+    },
+    {
+     "code": "520550",
+     "name": "港股红利低波ETF招商",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHYLV",
+     "benchmarkName": "恒生港股通高股息低波动指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520550",
+     "sourceTitle": "上交所ETF基本信息 520550（跟踪指数 HSHYLV 恒生港股通高股息低波动指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "招商基金管理有限公司"
+    },
+    {
+     "code": "520890",
+     "name": "港股通红利低波ETF华泰柏瑞",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHYLV",
+     "benchmarkName": "恒生港股通高股息低波动指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520890",
+     "sourceTitle": "上交所ETF基本信息 520890（跟踪指数 HSHYLV 恒生港股通高股息低波动指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华泰柏瑞基金管理有限公司"
+    },
+    {
+     "code": "159545",
+     "name": "港股通红利低波ETF易方达",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHYLV",
+     "benchmarkName": "恒生港股通高股息低波动指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159545（拟合指数 HSHYLV）",
+     "verifiedAt": "2026-12-15",
+     "manager": "易方达基金管理有限公司"
+    }
+   ]
+  },
+  "HSSCNE.HK": {
+   "name": "恒生港股通新经济",
+   "benchmarkCode": "HSSCNE",
+   "notes": "两所当前ETF清单中跟踪 HSSCNE 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513320",
+     "name": "港股通新经济ETF易方达",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCNE",
+     "benchmarkName": "恒生港股通新经济指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513320",
+     "sourceTitle": "上交所ETF基本信息 513320（跟踪指数 HSSCNE 恒生港股通新经济指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "易方达基金管理有限公司"
+    }
+   ]
+  },
+  "HSMCHYI.HK": {
+   "name": "恒生港股通内地红利",
+   "benchmarkCode": "HSMCHYI",
+   "notes": "两所当前ETF清单中跟踪 HSMCHYI 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "159726",
+     "name": "港股通红利ETF华夏",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSMCHYI",
+     "benchmarkName": "HSMCHYI",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159726（拟合指数 HSMCHYI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华夏基金管理有限公司"
+    }
+   ]
+  },
+  "HSSCHKY.HK": {
+   "name": "恒生港股通红利",
+   "benchmarkCode": "HSSCHKY",
+   "notes": "两所当前ETF清单中跟踪 HSSCHKY 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513690",
+     "name": "港股红利ETF博时",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCHKY",
+     "benchmarkName": "恒生港股通高股息率指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513690",
+     "sourceTitle": "上交所ETF基本信息 513690（跟踪指数 HSSCHKY 恒生港股通高股息率指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "博时基金管理有限公司"
+    }
+   ]
+  },
+  "HSHCI.HK": {
+   "name": "恒生医疗保健",
+   "benchmarkCode": "HSHCI",
+   "notes": "两所当前ETF清单中跟踪 HSHCI 的场内ETF共 3 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513060",
+     "name": "恒生医疗ETF博时",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHCI",
+     "benchmarkName": "恒生医疗保健指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513060",
+     "sourceTitle": "上交所ETF基本信息 513060（跟踪指数 HSHCI 恒生医疗保健指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "博时基金管理有限公司"
+    },
+    {
+     "code": "159303",
+     "name": "恒生医疗ETF大成",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHCI",
+     "benchmarkName": "恒生医疗保健指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159303（拟合指数 HSHCI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "大成基金管理有限公司"
+    },
+    {
+     "code": "159557",
+     "name": "恒生医疗ETF嘉实",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSHCI",
+     "benchmarkName": "恒生医疗保健指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159557（拟合指数 HSHCI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "嘉实基金管理有限公司"
+    }
+   ]
+  },
+  "HSIDI.HK": {
+   "name": "恒生创新药",
+   "benchmarkCode": "HSIDI",
+   "notes": "两所当前ETF清单中跟踪 HSIDI 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "520500",
+     "name": "恒生创新药ETF华泰柏瑞",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSIDI",
+     "benchmarkName": "恒生创新药指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520500",
+     "sourceTitle": "上交所ETF基本信息 520500（跟踪指数 HSIDI 恒生创新药指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华泰柏瑞基金管理有限公司"
+    }
+   ]
+  },
+  "HSBIO.HK": {
+   "name": "恒生生物科技",
+   "benchmarkCode": "HSBIO",
+   "notes": "两所当前ETF清单中跟踪 HSBIO 的场内ETF共 11 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513930",
+     "name": "恒生生物科技ETF华泰柏瑞",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513930",
+     "sourceTitle": "上交所ETF基本信息 513930（跟踪指数 HSBIO 恒生生物科技指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华泰柏瑞基金管理有限公司"
+    },
+    {
+     "code": "520760",
+     "name": "恒生生物科技ETF摩根",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520760",
+     "sourceTitle": "上交所ETF基本信息 520760（跟踪指数 HSBIO 恒生生物科技指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "摩根基金管理（中国）有限公司"
+    },
+    {
+     "code": "520930",
+     "name": "恒生生物科技ETF国泰",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520930",
+     "sourceTitle": "上交所ETF基本信息 520930（跟踪指数 HSBIO 恒生生物科技指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "国泰基金管理有限公司"
+    },
+    {
+     "code": "526080",
+     "name": "恒生生物科技ETF东财",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=526080",
+     "sourceTitle": "上交所ETF基本信息 526080（跟踪指数 HSBIO 恒生生物科技指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "东财基金管理有限公司"
+    },
+    {
+     "code": "159102",
+     "name": "港股通生物科技ETF华安",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159102（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华安基金管理有限公司"
+    },
+    {
+     "code": "159105",
+     "name": "恒生生物科技ETF易方达",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159105（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "易方达基金管理有限公司"
+    },
+    {
+     "code": "159130",
+     "name": "恒生生物科技ETF鹏华",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159130（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "鹏华基金管理有限公司"
+    },
+    {
+     "code": "159132",
+     "name": "恒生生物科技ETF富国",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159132（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "富国基金管理有限公司"
+    },
+    {
+     "code": "159169",
+     "name": "恒生生物科技ETF广发",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159169（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "广发基金管理有限公司"
+    },
+    {
+     "code": "159615",
+     "name": "恒生生物科技ETF南方",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159615（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "南方基金管理股份有限公司"
+    },
+    {
+     "code": "159892",
+     "name": "恒生医药ETF华夏",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSBIO",
+     "benchmarkName": "恒生生物科技指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159892（拟合指数 HSBIO）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华夏基金管理有限公司"
+    }
+   ]
+  },
+  "HSSCSOY.HK": {
+   "name": "恒生港股通央企红利",
+   "benchmarkCode": "HSSCSOY",
+   "notes": "两所当前ETF清单中跟踪 HSSCSOY 的场内ETF共 2 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513920",
+     "name": "港股通央企红利ETF华安",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCSOY",
+     "benchmarkName": "恒生港股通中国央企红利指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513920",
+     "sourceTitle": "上交所ETF基本信息 513920（跟踪指数 HSSCSOY 恒生港股通中国央企红利指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华安基金管理有限公司"
+    },
+    {
+     "code": "159143",
+     "name": "港股通央企红利ETF平安",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCSOY",
+     "benchmarkName": "恒生港股通中国央企红利指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159143（拟合指数 HSSCSOY）",
+     "verifiedAt": "2026-12-15",
+     "manager": "平安基金管理有限公司"
+    }
+   ]
+  },
+  "HSCSOE.HK": {
+   "name": "恒生中国央企",
+   "benchmarkCode": "HSCSOE",
+   "notes": "两所当前ETF清单中跟踪 HSCSOE 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513170",
+     "name": "恒生央企ETF鹏华",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSCSOE",
+     "benchmarkName": "恒生中国央企",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513170",
+     "sourceTitle": "上交所ETF基本信息 513170（跟踪指数 HSCSOE 恒生中国央企）",
+     "verifiedAt": "2026-12-15",
+     "manager": "鹏华基金管理有限公司"
+    }
+   ]
+  },
+  "HSSSHID.HK": {
+   "name": "恒生沪深港创新药50",
+   "benchmarkCode": "HSSSHID",
+   "notes": "两所当前ETF清单中跟踪 HSSSHID 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "517380",
+     "name": "创新药ETF天弘",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSSHID",
+     "benchmarkName": "恒生沪深港创新药精选50指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=517380",
+     "sourceTitle": "上交所ETF基本信息 517380（跟踪指数 HSSSHID 恒生沪深港创新药精选50指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "天弘基金管理有限公司"
+    }
+   ]
+  },
+  "HSSCID.HK": {
+   "name": "恒生港股通创新药",
+   "benchmarkCode": "HSSCID",
+   "notes": "两所当前ETF清单中跟踪 HSSCID 的场内ETF共 1 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "159316",
+     "name": "港股通创新药ETF易方达",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCID",
+     "benchmarkName": "HSSCID",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159316（拟合指数 HSSCID）",
+     "verifiedAt": "2026-12-15",
+     "manager": "易方达基金管理有限公司"
+    }
+   ]
+  },
+  "HSCGSI.HK": {
+   "name": "恒生消费",
+   "benchmarkCode": "HSCGSI",
+   "notes": "两所当前ETF清单中跟踪 HSCGSI 的场内ETF共 4 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513970",
+     "name": "恒生消费ETF景顺",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSCGSI",
+     "benchmarkName": "恒生消费指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513970",
+     "sourceTitle": "上交所ETF基本信息 513970（跟踪指数 HSCGSI 恒生消费指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "景顺长城基金管理有限公司"
+    },
+    {
+     "code": "520520",
+     "name": "恒生消费ETF华泰柏瑞",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSCGSI",
+     "benchmarkName": "恒生消费指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520520",
+     "sourceTitle": "上交所ETF基本信息 520520（跟踪指数 HSCGSI 恒生消费指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华泰柏瑞基金管理有限公司"
+    },
+    {
+     "code": "520620",
+     "name": "恒生消费ETF嘉实",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSCGSI",
+     "benchmarkName": "恒生消费指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520620",
+     "sourceTitle": "上交所ETF基本信息 520620（跟踪指数 HSCGSI 恒生消费指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "嘉实基金管理有限公司"
+    },
+    {
+     "code": "159699",
+     "name": "恒生消费ETF广发",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSCGSI",
+     "benchmarkName": "恒生消费指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159699（拟合指数 HSCGSI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "广发基金管理有限公司"
+    }
+   ]
+  },
+  "HSIII.HK": {
+   "name": "恒生互联网科技",
+   "benchmarkCode": "HSIII",
+   "notes": "两所当前ETF清单中跟踪 HSIII 的场内ETF共 3 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513330",
+     "name": "恒生互联网ETF华夏",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSIII",
+     "benchmarkName": "恒生互联网科技业指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513330",
+     "sourceTitle": "上交所ETF基本信息 513330（跟踪指数 HSIII 恒生互联网科技业指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华夏基金管理有限公司"
+    },
+    {
+     "code": "159202",
+     "name": "恒生互联网ETF万家",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSIII",
+     "benchmarkName": "恒生互联网科技业指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159202（拟合指数 HSIII）",
+     "verifiedAt": "2026-12-15",
+     "manager": "万家基金管理有限公司"
+    },
+    {
+     "code": "159688",
+     "name": "恒生互联网ETF华安",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSIII",
+     "benchmarkName": "恒生互联网科技业指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159688（拟合指数 HSIII）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华安基金管理有限公司"
+    }
+   ]
+  },
+  "HSSCITI.HK": {
+   "name": "恒生港股通科技",
+   "benchmarkCode": "HSSCITI",
+   "notes": "两所当前ETF清单中跟踪 HSSCITI 的场内ETF共 8 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "520670",
+     "name": "港股通科技ETF嘉实",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520670",
+     "sourceTitle": "上交所ETF基本信息 520670（跟踪指数 HSSCITI 恒生港股通科技主题指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "嘉实基金管理有限公司"
+    },
+    {
+     "code": "520840",
+     "name": "港股通恒生科技ETF华安",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520840",
+     "sourceTitle": "上交所ETF基本信息 520840（跟踪指数 HSSCITI 恒生港股通科技主题指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华安基金管理有限公司"
+    },
+    {
+     "code": "159010",
+     "name": "港股通科技ETF博时",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159010（拟合指数 HSSCITI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "博时基金管理有限公司"
+    },
+    {
+     "code": "159015",
+     "name": "恒生港股通科技ETF国联",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159015（拟合指数 HSSCITI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "国联基金管理有限公司"
+    },
+    {
+     "code": "159120",
+     "name": "港股通科技ETF国联安",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159120（拟合指数 HSSCITI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "国联安基金管理有限公司"
+    },
+    {
+     "code": "159135",
+     "name": "港股通科技ETF前海开源",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159135（拟合指数 HSSCITI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "前海开源基金管理有限公司"
+    },
+    {
+     "code": "159152",
+     "name": "港股通科技ETF平安",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159152（拟合指数 HSSCITI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "平安基金管理有限公司"
+    },
+    {
+     "code": "159262",
+     "name": "港股通科技ETF广发",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCITI",
+     "benchmarkName": "恒生港股通科技主题指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159262（拟合指数 HSSCITI）",
+     "verifiedAt": "2026-12-15",
+     "manager": "广发基金管理有限公司"
+    }
+   ]
+  },
+  "HSSCT.HK": {
+   "name": "恒生港股通中国科技",
+   "benchmarkCode": "HSSCT",
+   "notes": "两所当前ETF清单中跟踪 HSSCT 的场内ETF共 2 只（非中证编制指数，以交易所登记为准）。",
+   "products": [
+    {
+     "code": "513160",
+     "name": "港股科技ETF银华",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCT",
+     "benchmarkName": "恒生港股通中国科技指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513160",
+     "sourceTitle": "上交所ETF基本信息 513160（跟踪指数 HSSCT 恒生港股通中国科技指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "银华基金管理股份有限公司"
+    },
+    {
+     "code": "520980",
+     "name": "港股通科技ETF汇添富",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSSCT",
+     "benchmarkName": "恒生港股通中国科技指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520980",
+     "sourceTitle": "上交所ETF基本信息 520980（跟踪指数 HSSCT 恒生港股通中国科技指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "汇添富基金管理股份有限公司"
+    }
+   ]
+  },
+  "HSISC.HK": {
+   "name": "恒指港股通",
+   "benchmarkCode": "HSISC",
+   "notes": "上交所对 526070 登记的跟踪指数代码为 HSISC.HK（带后缀），与其余产品登记的 HSISC 为同一指数（恒指港股通指数），在 benchmarkAliases 中显式声明。",
+   "products": [
+    {
+     "code": "520770",
+     "name": "恒指港股通ETF建信",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520770",
+     "sourceTitle": "上交所ETF基本信息 520770（跟踪指数 HSISC 恒指港股通指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "建信基金管理有限责任公司"
+    },
+    {
+     "code": "520820",
+     "name": "恒指港股通ETF汇添富",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520820",
+     "sourceTitle": "上交所ETF基本信息 520820（跟踪指数 HSISC 恒指港股通指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "汇添富基金管理股份有限公司"
+    },
+    {
+     "code": "520940",
+     "name": "港股通恒生ETF华安",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520940",
+     "sourceTitle": "上交所ETF基本信息 520940（跟踪指数 HSISC 恒指港股通指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "华安基金管理有限公司"
+    },
+    {
+     "code": "520960",
+     "name": "恒指港股通ETF嘉实",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=520960",
+     "sourceTitle": "上交所ETF基本信息 520960（跟踪指数 HSISC 恒指港股通指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "嘉实基金管理有限公司"
+    },
+    {
+     "code": "526070",
+     "name": "恒指港股通ETF博时",
+     "exchange": "SH",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC.HK",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=526070",
+     "sourceTitle": "上交所ETF基本信息 526070（跟踪指数 HSISC.HK 恒指港股通指数）",
+     "verifiedAt": "2026-12-15",
+     "manager": "博时基金管理有限公司"
+    },
+    {
+     "code": "159312",
+     "name": "恒指港股通ETF广发",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159312（拟合指数 HSISC）",
+     "verifiedAt": "2026-12-15",
+     "manager": "广发基金管理有限公司"
+    },
+    {
+     "code": "159318",
+     "name": "恒指港股通ETF银华",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159318（拟合指数 HSISC）",
+     "verifiedAt": "2026-12-15",
+     "manager": "银华基金管理股份有限公司"
+    },
+    {
+     "code": "159365",
+     "name": "恒指港股通ETF富国",
+     "exchange": "SZ",
+     "relationship": "tracks",
+     "benchmarkCode": "HSISC",
+     "benchmarkName": "恒指港股通指数",
+     "sourceUrl": "https://fund.szse.cn/marketdata/fundslist/index.html",
+     "sourceTitle": "深交所基金子网ETF列表 159365（拟合指数 HSISC）",
+     "verifiedAt": "2026-12-15",
+     "manager": "富国基金管理有限公司"
+    }
+   ],
+   "benchmarkAliases": [
+    "HSISC.HK"
+   ]
+  },
   "SPX.US": {
    "name": "标普500",
    "benchmarkCode": "SPX",

@@ -2674,6 +2674,726 @@
     }
    }
   },
+  "000510.SH": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-14"
+     ],
+     "v": [
+      252302.13
+     ],
+     "source": {
+      "label": "中证指数官网·指数特征",
+      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000510",
+      "unit": "亿元",
+      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 500,
+    "date": "2026-12-14",
+    "source": {
+     "label": "中证指数官网·指数特征",
+     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000510",
+     "method": "index-feature consNum（官网“样本数量”）"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "930050.CSI": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-14"
+     ],
+     "v": [
+      92341.88
+     ],
+     "source": {
+      "label": "中证指数官网·指数特征",
+      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/930050",
+      "unit": "亿元",
+      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "中证指数官网·指数特征",
+     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/930050",
+     "method": "index-feature consNum（官网“样本数量”）"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "000904.SH": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-14"
+     ],
+     "v": [
+      82531.73
+     ],
+     "source": {
+      "label": "中证指数官网·指数特征",
+      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000904",
+      "unit": "亿元",
+      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 200,
+    "date": "2026-12-14",
+    "source": {
+     "label": "中证指数官网·指数特征",
+     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000904",
+     "method": "index-feature consNum（官网“样本数量”）"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "000698.SH": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-14"
+     ],
+     "v": [
+      12841.65
+     ],
+     "source": {
+      "label": "中证指数官网·指数特征",
+      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000698",
+      "unit": "亿元",
+      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 100,
+    "date": "2026-12-14",
+    "source": {
+     "label": "中证指数官网·指数特征",
+     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000698",
+     "method": "index-feature consNum（官网“样本数量”）"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "000680.SH": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-14"
+     ],
+     "v": [
+      55512.64
+     ],
+     "source": {
+      "label": "中证指数官网·指数特征",
+      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000680",
+      "unit": "亿元",
+      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 588,
+    "date": "2026-12-14",
+    "source": {
+     "label": "中证指数官网·指数特征",
+     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000680",
+     "method": "index-feature consNum（官网“样本数量”）"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "931643.CSI": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-14"
+     ],
+     "v": [
+      43115.99
+     ],
+     "source": {
+      "label": "中证指数官网·指数特征",
+      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/931643",
+      "unit": "亿元",
+      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "中证指数官网·指数特征",
+     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/931643",
+     "method": "index-feature consNum（官网“样本数量”）"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "399673.SZ": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-11"
+     ],
+     "v": [
+      47862.94
+     ],
+     "source": {
+      "label": "国证指数官网·指数列表",
+      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
+      "unit": "亿元",
+      "method": "cnindex indexList totalMarketValue（元）÷1e8＝样本总市值（亿元），非自由流通；自由流通市值另存 extras.mcapFreeFloat；响应无日期，以同站日行情收盘点位精确匹配定日；逐次运行累积",
+      "marketCapBasis": "total"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-11",
+    "source": {
+     "label": "国证指数官网·指数列表",
+     "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399673",
+     "method": "cnindex indexList samplesize（样本数）；日期由日行情收盘点位匹配"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "mcapFreeFloat": {
+     "d": [
+      "2026-12-11"
+     ],
+     "v": [
+      29781.56
+     ],
+     "source": {
+      "label": "国证指数官网·指数列表",
+      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
+      "unit": "亿元",
+      "method": "cnindex indexList freeMarketValue（元）÷1e8，自由流通市值",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "399850.SZ": {
+   "fields": {
+    "mcap": {
+     "d": [
+      "2026-12-11"
+     ],
+     "v": [
+      83068.77
+     ],
+     "source": {
+      "label": "国证指数官网·指数列表",
+      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
+      "unit": "亿元",
+      "method": "cnindex indexList totalMarketValue（元）÷1e8＝样本总市值（亿元），非自由流通；自由流通市值另存 extras.mcapFreeFloat；响应无日期，以同站日行情收盘点位精确匹配定日；逐次运行累积",
+      "marketCapBasis": "total"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-11",
+    "source": {
+     "label": "国证指数官网·指数列表",
+     "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399850",
+     "method": "cnindex indexList samplesize（样本数）；日期由日行情收盘点位匹配"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "mcapFreeFloat": {
+     "d": [
+      "2026-12-11"
+     ],
+     "v": [
+      48026.46
+     ],
+     "source": {
+      "label": "国证指数官网·指数列表",
+      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
+      "unit": "亿元",
+      "method": "cnindex indexList freeMarketValue（元）÷1e8，自由流通市值",
+      "marketCapBasis": "free_float"
+     },
+     "frequency": "snapshot",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
   "000922.CSI": {
    "fields": {
     "mcap": {
@@ -9585,6 +10305,4727 @@
       "method": "官方月末文件“MONTH-END WEIGHTED AVERAGE DIVIDEND YIELD (%)”，仅最近12个月；与日报同口径但不同频率，未拼接进主字段"
      },
      "frequency": "monthly",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSHYLV.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      6.85,
+      6.94,
+      6.97,
+      7.0,
+      6.99,
+      6.98,
+      7.02,
+      7.01,
+      6.94,
+      6.9,
+      6.96,
+      6.97,
+      6.98,
+      6.92,
+      6.82,
+      6.76,
+      6.69,
+      6.66,
+      6.7,
+      6.73,
+      6.76,
+      6.8,
+      6.75,
+      6.73,
+      6.65,
+      6.7,
+      6.73,
+      6.74,
+      6.73,
+      6.74,
+      6.84
+     ],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshylv",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      6.78,
+      6.68,
+      6.66,
+      6.63,
+      6.64,
+      6.65,
+      6.61,
+      6.62,
+      6.69,
+      6.73,
+      6.66,
+      6.66,
+      6.65,
+      6.71,
+      6.81,
+      6.86,
+      6.93,
+      6.97,
+      6.93,
+      6.9,
+      6.86,
+      6.82,
+      6.87,
+      6.89,
+      6.97,
+      6.92,
+      6.9,
+      6.89,
+      6.89,
+      6.88,
+      6.78
+     ],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshylv",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      138.44,
+      116.77,
+      102.1,
+      150.99,
+      87.28,
+      73.51,
+      92.54,
+      70.86,
+      77.11,
+      72.03,
+      81.41,
+      79.1,
+      73.01,
+      87.96,
+      103.54,
+      95.45,
+      137.47,
+      83.84,
+      80.71,
+      120.13,
+      151.61,
+      88.94,
+      81.85,
+      69.93,
+      89.14,
+      71.99,
+      70.0,
+      68.8,
+      69.38,
+      97.66
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshylv",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshylv",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      163.38,
+      137.31,
+      120.06,
+      177.64,
+      102.54,
+      86.39,
+      108.83,
+      83.34,
+      90.72,
+      84.71,
+      95.83,
+      93.1,
+      85.93,
+      103.52,
+      121.55,
+      112.3,
+      161.75,
+      98.44,
+      94.98,
+      141.32,
+      178.5,
+      104.6,
+      96.3,
+      82.26,
+      104.69,
+      84.61,
+      82.14,
+      80.69,
+      81.43,
+      114.5,
+      97.85
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshylv",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSSCNE.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscne",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsscne 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscne",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsscne 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      442.1,
+      423.05,
+      493.6,
+      962.53,
+      649.7,
+      386.09,
+      425.02,
+      435.03,
+      563.43,
+      572.39,
+      445.24,
+      581.25,
+      437.4,
+      747.23,
+      659.18,
+      598.6,
+      579.4,
+      589.74,
+      466.39,
+      727.27,
+      829.97,
+      499.37,
+      473.84,
+      443.95,
+      800.15,
+      499.14,
+      482.15,
+      363.42,
+      418.13,
+      607.35
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscne",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 31,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscne",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      521.75,
+      497.46,
+      580.41,
+      1132.4,
+      763.27,
+      453.72,
+      499.86,
+      511.65,
+      662.84,
+      673.12,
+      524.08,
+      684.14,
+      514.78,
+      879.37,
+      773.81,
+      704.25,
+      681.75,
+      692.42,
+      548.82,
+      855.56,
+      977.18,
+      587.27,
+      557.5,
+      522.23,
+      939.68,
+      586.62,
+      565.8,
+      426.21,
+      490.76,
+      712.1,
+      525.38
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscne",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSMCHYI.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsmchyi",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsmchyi 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsmchyi",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsmchyi 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      299.81,
+      284.46,
+      245.82,
+      348.08,
+      208.62,
+      174.58,
+      192.41,
+      179.82,
+      177.07,
+      177.88,
+      189.49,
+      193.42,
+      186.74,
+      208.39,
+      249.26,
+      220.59,
+      226.73,
+      209.92,
+      190.99,
+      271.89,
+      388.04,
+      211.17,
+      188.15,
+      167.72,
+      202.18,
+      186.67,
+      169.71,
+      188.88,
+      172.13,
+      203.45
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsmchyi",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsmchyi",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      353.83,
+      334.5,
+      289.05,
+      409.51,
+      245.09,
+      205.16,
+      226.29,
+      211.49,
+      208.31,
+      209.18,
+      223.05,
+      227.66,
+      219.78,
+      245.24,
+      292.61,
+      259.52,
+      266.78,
+      246.47,
+      224.75,
+      319.85,
+      456.87,
+      248.34,
+      221.37,
+      197.3,
+      237.44,
+      219.39,
+      199.15,
+      221.52,
+      202.03,
+      238.54,
+      229.0
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsmchyi",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSSCHKY.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsschky",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsschky 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsschky",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsschky 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      251.88,
+      226.38,
+      198.51,
+      308.91,
+      186.64,
+      159.81,
+      193.34,
+      162.07,
+      163.74,
+      147.96,
+      161.95,
+      153.65,
+      153.91,
+      177.43,
+      215.88,
+      197.36,
+      240.46,
+      182.78,
+      162.99,
+      229.73,
+      322.32,
+      194.02,
+      162.47,
+      153.41,
+      167.25,
+      170.08,
+      153.75,
+      176.32,
+      149.08,
+      175.42
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsschky",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsschky",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      297.26,
+      266.2,
+      233.42,
+      363.43,
+      219.26,
+      187.8,
+      227.39,
+      190.62,
+      192.63,
+      174.0,
+      190.63,
+      180.85,
+      181.14,
+      208.81,
+      253.42,
+      232.19,
+      282.94,
+      214.61,
+      191.8,
+      270.25,
+      379.49,
+      228.17,
+      191.16,
+      180.46,
+      196.42,
+      199.89,
+      180.42,
+      206.78,
+      174.97,
+      205.67,
+      197.05
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsschky",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSHCI.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshci",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hshci 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshci",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hshci 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      113.93,
+      137.97,
+      171.75,
+      188.61,
+      145.34,
+      100.73,
+      99.17,
+      96.7,
+      105.24,
+      98.31,
+      137.88,
+      102.89,
+      124.72,
+      92.19,
+      136.7,
+      124.59,
+      111.04,
+      115.69,
+      105.87,
+      130.33,
+      170.57,
+      185.35,
+      100.62,
+      117.83,
+      110.94,
+      90.98,
+      99.41,
+      119.11,
+      121.26,
+      138.72
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshci",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 88,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshci",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      134.46,
+      162.24,
+      201.96,
+      221.9,
+      170.74,
+      118.37,
+      116.63,
+      113.73,
+      123.81,
+      115.61,
+      162.3,
+      121.1,
+      146.78,
+      108.49,
+      160.47,
+      146.58,
+      130.65,
+      135.83,
+      124.58,
+      153.32,
+      200.82,
+      217.98,
+      118.38,
+      138.61,
+      130.29,
+      106.93,
+      116.66,
+      139.69,
+      142.32,
+      162.65,
+      101.88
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hshci",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSIDI.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsidi",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsidi 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsidi",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsidi 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      54.46,
+      63.36,
+      87.37,
+      103.88,
+      73.21,
+      51.2,
+      45.21,
+      39.51,
+      47.75,
+      42.91,
+      92.23,
+      57.99,
+      53.33,
+      47.08,
+      65.17,
+      60.05,
+      53.82,
+      52.27,
+      53.38,
+      67.02,
+      83.64,
+      120.27,
+      55.62,
+      80.45,
+      59.7,
+      53.15,
+      56.73,
+      58.86,
+      71.03,
+      86.29
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsidi",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 40,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsidi",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      64.27,
+      74.51,
+      102.74,
+      122.21,
+      86.01,
+      60.17,
+      53.17,
+      46.47,
+      56.17,
+      50.46,
+      108.56,
+      68.25,
+      62.76,
+      55.4,
+      76.5,
+      70.65,
+      63.33,
+      61.37,
+      62.81,
+      78.84,
+      98.48,
+      141.44,
+      65.44,
+      94.64,
+      70.11,
+      62.47,
+      66.57,
+      69.03,
+      83.37,
+      101.17,
+      52.68
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsidi",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSBIO.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsbio",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsbio 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsbio",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsbio 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      88.98,
+      101.76,
+      137.43,
+      154.43,
+      116.09,
+      76.3,
+      80.37,
+      77.51,
+      81.72,
+      75.19,
+      116.6,
+      81.16,
+      106.73,
+      74.33,
+      109.92,
+      99.81,
+      84.11,
+      85.8,
+      82.66,
+      104.06,
+      135.46,
+      150.11,
+      83.92,
+      93.35,
+      89.46,
+      73.74,
+      81.86,
+      103.64,
+      99.27,
+      111.0
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsbio",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 30,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsbio",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      105.01,
+      119.66,
+      161.6,
+      181.68,
+      136.38,
+      89.67,
+      94.52,
+      91.16,
+      96.14,
+      88.42,
+      137.25,
+      95.53,
+      125.61,
+      87.47,
+      129.03,
+      117.43,
+      98.97,
+      100.74,
+      97.27,
+      122.42,
+      159.48,
+      176.53,
+      98.74,
+      109.81,
+      105.06,
+      86.66,
+      96.06,
+      121.55,
+      116.51,
+      130.15,
+      76.62
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsbio",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSSCSOY.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscsoy",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsscsoy 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscsoy",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsscsoy 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      158.82,
+      136.87,
+      116.81,
+      157.11,
+      100.23,
+      92.36,
+      87.28,
+      89.3,
+      102.26,
+      90.09,
+      96.81,
+      90.11,
+      82.65,
+      98.86,
+      120.63,
+      127.39,
+      115.87,
+      104.5,
+      101.99,
+      124.08,
+      174.01,
+      110.78,
+      82.63,
+      89.93,
+      92.24,
+      107.17,
+      91.14,
+      119.18,
+      93.01,
+      103.99
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscsoy",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 40,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscsoy",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      187.43,
+      160.95,
+      137.35,
+      184.84,
+      117.75,
+      108.54,
+      102.65,
+      105.03,
+      120.3,
+      105.94,
+      113.95,
+      106.06,
+      97.27,
+      116.34,
+      141.61,
+      149.87,
+      136.34,
+      122.7,
+      120.01,
+      145.97,
+      204.87,
+      130.28,
+      97.22,
+      105.79,
+      108.32,
+      125.95,
+      106.95,
+      139.77,
+      109.16,
+      121.92,
+      122.15
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscsoy",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSCSOE.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscsoe",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hscsoe 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscsoe",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hscsoe 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      271.95,
+      243.67,
+      241.5,
+      330.77,
+      212.22,
+      167.18,
+      185.73,
+      194.83,
+      207.95,
+      210.85,
+      181.2,
+      208.2,
+      171.98,
+      232.24,
+      236.2,
+      217.72,
+      228.79,
+      198.53,
+      180.93,
+      344.78,
+      354.13,
+      216.63,
+      204.14,
+      182.63,
+      242.66,
+      173.91,
+      175.92,
+      175.84,
+      182.59,
+      178.34
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscsoe",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscsoe",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      320.95,
+      286.53,
+      283.97,
+      389.15,
+      249.32,
+      196.47,
+      218.44,
+      229.14,
+      244.64,
+      247.95,
+      213.29,
+      245.05,
+      202.41,
+      273.31,
+      277.27,
+      256.15,
+      269.21,
+      233.1,
+      212.91,
+      405.6,
+      416.94,
+      254.76,
+      240.18,
+      214.83,
+      284.97,
+      204.39,
+      206.44,
+      206.22,
+      214.31,
+      209.1,
+      182.26
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscsoe",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSSSHID.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssshid",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hssshid 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssshid",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hssshid 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssshid",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": []
+      }
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生 Index Performance Summary 无缓存"
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssshid",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   }
+  },
+  "HSSCID.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscid",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsscid 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscid",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsscid 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      54.46,
+      63.36,
+      87.37,
+      103.88,
+      73.21,
+      51.2,
+      45.21,
+      39.51,
+      47.75,
+      42.91,
+      92.23,
+      57.99,
+      53.33,
+      47.08,
+      65.17,
+      60.05,
+      53.82,
+      52.27,
+      53.38,
+      67.02,
+      83.64,
+      120.27,
+      55.62,
+      80.45,
+      59.7,
+      53.15,
+      56.73,
+      58.86,
+      71.03,
+      86.29
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscid",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 40,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscid",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      64.27,
+      74.51,
+      102.74,
+      122.21,
+      86.01,
+      60.17,
+      53.17,
+      46.47,
+      56.17,
+      50.46,
+      108.56,
+      68.25,
+      62.76,
+      55.4,
+      76.5,
+      70.65,
+      63.33,
+      61.37,
+      62.81,
+      78.84,
+      98.48,
+      141.44,
+      65.44,
+      94.64,
+      70.11,
+      62.47,
+      66.57,
+      69.03,
+      83.37,
+      101.17,
+      52.68
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsscid",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSCGSI.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscgsi",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hscgsi 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscgsi",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hscgsi 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      71.99,
+      82.68,
+      79.39,
+      120.32,
+      93.16,
+      55.86,
+      69.78,
+      66.1,
+      68.44,
+      61.97,
+      78.21,
+      85.77,
+      79.78,
+      79.76,
+      86.21,
+      72.25,
+      62.01,
+      78.12,
+      52.37,
+      68.05,
+      142.32,
+      73.54,
+      61.69,
+      63.37,
+      79.73,
+      80.68,
+      65.01,
+      57.05,
+      73.39,
+      81.1
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscgsi",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 50,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscgsi",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      84.96,
+      97.22,
+      93.35,
+      141.56,
+      109.44,
+      65.64,
+      82.07,
+      77.74,
+      80.51,
+      72.87,
+      92.06,
+      100.95,
+      93.9,
+      93.86,
+      101.2,
+      85.0,
+      72.97,
+      91.72,
+      61.62,
+      80.06,
+      167.56,
+      86.48,
+      72.58,
+      74.54,
+      93.63,
+      94.82,
+      76.29,
+      66.91,
+      86.14,
+      95.09,
+      108.13
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscgsi",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSIII.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsiii",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsiii 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsiii",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsiii 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      321.71,
+      290.26,
+      292.41,
+      720.43,
+      451.32,
+      273.14,
+      317.93,
+      315.38,
+      416.76,
+      401.8,
+      288.55,
+      408.68,
+      283.56,
+      499.54,
+      453.27,
+      418.4,
+      382.12,
+      376.36,
+      306.18,
+      448.53,
+      548.03,
+      312.83,
+      292.01,
+      266.3,
+      581.53,
+      365.51,
+      335.17,
+      227.51,
+      255.74,
+      427.47
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsiii",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 30,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsiii",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      379.67,
+      341.31,
+      343.84,
+      847.57,
+      530.21,
+      320.98,
+      373.92,
+      370.93,
+      490.29,
+      472.51,
+      339.65,
+      481.02,
+      333.72,
+      587.88,
+      532.09,
+      492.24,
+      449.62,
+      441.89,
+      360.3,
+      527.65,
+      645.23,
+      367.89,
+      343.57,
+      313.26,
+      682.94,
+      429.57,
+      393.32,
+      266.82,
+      300.16,
+      501.2,
+      391.19
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsiii",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSSCITI.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssciti",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hssciti 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssciti",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hssciti 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      413.64,
+      367.22,
+      439.08,
+      875.28,
+      592.74,
+      367.27,
+      411.39,
+      431.48,
+      580.81,
+      567.48,
+      388.62,
+      560.97,
+      389.52,
+      722.9,
+      612.28,
+      552.12,
+      549.44,
+      533.79,
+      401.31,
+      690.58,
+      800.15,
+      436.81,
+      438.58,
+      389.18,
+      787.43,
+      464.38,
+      439.44,
+      294.92,
+      379.14,
+      535.48
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssciti",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 31,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssciti",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      488.17,
+      431.81,
+      516.31,
+      1029.75,
+      696.35,
+      431.6,
+      483.83,
+      507.48,
+      683.29,
+      667.34,
+      457.44,
+      660.27,
+      458.43,
+      850.74,
+      718.75,
+      649.56,
+      646.5,
+      626.73,
+      472.24,
+      812.4,
+      942.07,
+      513.7,
+      516.01,
+      457.81,
+      924.74,
+      545.77,
+      515.68,
+      345.88,
+      444.99,
+      627.83,
+      464.97
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssciti",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSSCT.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssct",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hssct 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssct",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hssct 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      410.52,
+      363.6,
+      436.03,
+      870.01,
+      585.32,
+      363.23,
+      407.12,
+      427.85,
+      576.84,
+      564.94,
+      386.37,
+      557.29,
+      386.2,
+      719.03,
+      608.49,
+      548.66,
+      543.84,
+      530.77,
+      399.55,
+      686.83,
+      794.38,
+      434.24,
+      434.31,
+      384.87,
+      777.18,
+      459.78,
+      436.11,
+      292.95,
+      376.81,
+      533.24
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssct",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 31,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssct",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      484.49,
+      427.55,
+      512.72,
+      1023.55,
+      687.63,
+      426.85,
+      478.81,
+      503.2,
+      678.61,
+      664.35,
+      454.79,
+      655.94,
+      454.52,
+      846.19,
+      714.3,
+      645.49,
+      639.91,
+      623.18,
+      470.17,
+      807.99,
+      935.28,
+      510.68,
+      510.99,
+      452.74,
+      912.71,
+      540.36,
+      511.77,
+      343.57,
+      442.26,
+      625.21,
+      464.7
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hssct",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    }
+   }
+  },
+  "HSISC.HK": {
+   "fields": {
+    "mcap": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "亿元",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网公开接口/日报不含指数市值（factsheet PDF 有月末数据但非结构化，本轮未解析）"
+    },
+    "turn": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方报告无指数换手率；第三方行情列无口径文档，不猜测"
+    },
+    "eps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方只披露 PE/股息率，不披露指数每股收益；禁止由点位/PE反推"
+    },
+    "roe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "%",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数 ROE；禁止用 PB/PE 合成"
+    },
+    "bps": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "来源原定义",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方未披露指数每股净资产"
+    },
+    "pe": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsisc",
+      "unit": "倍",
+      "method": "官方日报“PE Ratio (times)”（加权平均市盈率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsisc 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "pb": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "倍",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官网日报与月末文件只披露 PE 与股息率，无 PB；未找到其他有口径说明的公开免费来源"
+    },
+    "dy": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "恒生指数公司官网·每日指数报告 idx_*.csv",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsisc",
+      "unit": "%",
+      "method": "官方日报“Dividend Yield (%)”（加权平均股息率，恒生口径）；官网仅保留约30个交易日，逐次运行累积"
+     },
+     "frequency": "daily",
+     "status": "unavailable",
+     "reason": "恒生官方 hsisc 日报 idx csv 不含 PE/股息率列（仅点位/涨跌），官网无该指数月末 PE/DY 文件；未找到其他有口径说明的公开免费来源"
+    },
+    "amt": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "v": [
+      769.35,
+      709.27,
+      757.75,
+      1389.38,
+      902.3,
+      567.26,
+      629.13,
+      601.56,
+      756.59,
+      751.47,
+      591.8,
+      777.32,
+      674.38,
+      991.69,
+      979.6,
+      837.43,
+      810.53,
+      798.4,
+      631.24,
+      970.0,
+      1267.49,
+      688.92,
+      632.01,
+      570.02,
+      823.84,
+      617.67,
+      576.29,
+      546.43,
+      541.25,
+      690.51
+     ],
+     "source": {
+      "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsisc",
+      "unit": "亿元",
+      "method": "派生：恒生官方“Index Turnover (Mn)”港元金额÷100（亿港元）× 同日 ECB 欧元参考汇率 CNY/EUR ÷ HKD/EUR（＝每港元人民币）＝人民币亿元。ECB 参考汇率为欧洲央行约 14:10 CET 的参考时点报价，与港股 16:00 HKT 收市不同时点；只用日期精确匹配的 ECB 汇率，缺日不前填。原币见 extras.amtHKD",
+      "fxSource": {
+       "label": "European Central Bank euro foreign exchange reference rates",
+       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+       "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+       "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
+       "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
+       "unmatchedDates": [
+        "2026-12-14"
+       ]
+      }
+     },
+     "frequency": "daily",
+     "status": "ok",
+     "reason": ""
+    },
+    "volume": {
+     "d": [],
+     "v": [],
+     "source": {
+      "label": "",
+      "url": "",
+      "unit": "股",
+      "method": ""
+     },
+     "frequency": "",
+     "status": "unavailable",
+     "reason": "恒生官方日报/IPS 只给成交额不给成交股数；腾讯港股指数成交量单位无文档（fetch_data 已置 null），不猜测"
+    }
+   },
+   "componentNum": {
+    "value": 91,
+    "date": "2026-12-14",
+    "source": {
+     "label": "恒生指数公司官网·成分股",
+     "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsisc",
+     "method": "官网成分股 rt 接口 numOfConsList.count；官网不公开该指数成分明细，日期取抓取时该系列最新日报交易日"
+    },
+    "status": "ok",
+    "reason": ""
+   },
+   "extras": {
+    "amtHKD": {
+     "d": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+     ],
+     "v": [
+      907.97,
+      834.03,
+      891.02,
+      1634.58,
+      1060.02,
+      666.62,
+      739.92,
+      707.51,
+      890.08,
+      883.71,
+      696.59,
+      914.92,
+      793.69,
+      1167.06,
+      1149.95,
+      985.23,
+      953.72,
+      937.41,
+      742.81,
+      1141.11,
+      1492.3,
+      810.18,
+      743.6,
+      670.54,
+      967.5,
+      725.92,
+      676.27,
+      640.84,
+      635.26,
+      809.6,
+      651.16
+     ],
+     "source": {
+      "label": "恒生指数公司官网·Index Performance Summary",
+      "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsisc",
+      "unit": "亿港元",
+      "method": "官方“Index Turnover (Mn)”（指数成份股成交额，百万港元）÷100＝亿港元，原币原值"
+     },
+     "frequency": "daily",
      "status": "ok",
      "reason": ""
     }
@@ -23646,726 +29087,6 @@
     },
     "status": "unavailable",
     "reason": "中证 index-feature / 国证 indexList 均无该指数有日期的样本数缓存"
-   }
-  },
-  "000510.SH": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-14"
-     ],
-     "v": [
-      252302.13
-     ],
-     "source": {
-      "label": "中证指数官网·指数特征",
-      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000510",
-      "unit": "亿元",
-      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 500,
-    "date": "2026-12-14",
-    "source": {
-     "label": "中证指数官网·指数特征",
-     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000510",
-     "method": "index-feature consNum（官网“样本数量”）"
-    },
-    "status": "ok",
-    "reason": ""
-   }
-  },
-  "930050.CSI": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-14"
-     ],
-     "v": [
-      92341.88
-     ],
-     "source": {
-      "label": "中证指数官网·指数特征",
-      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/930050",
-      "unit": "亿元",
-      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 50,
-    "date": "2026-12-14",
-    "source": {
-     "label": "中证指数官网·指数特征",
-     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/930050",
-     "method": "index-feature consNum（官网“样本数量”）"
-    },
-    "status": "ok",
-    "reason": ""
-   }
-  },
-  "000904.SH": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-14"
-     ],
-     "v": [
-      82531.73
-     ],
-     "source": {
-      "label": "中证指数官网·指数特征",
-      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000904",
-      "unit": "亿元",
-      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 200,
-    "date": "2026-12-14",
-    "source": {
-     "label": "中证指数官网·指数特征",
-     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000904",
-     "method": "index-feature consNum（官网“样本数量”）"
-    },
-    "status": "ok",
-    "reason": ""
-   }
-  },
-  "000698.SH": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-14"
-     ],
-     "v": [
-      12841.65
-     ],
-     "source": {
-      "label": "中证指数官网·指数特征",
-      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000698",
-      "unit": "亿元",
-      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 100,
-    "date": "2026-12-14",
-    "source": {
-     "label": "中证指数官网·指数特征",
-     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000698",
-     "method": "index-feature consNum（官网“样本数量”）"
-    },
-    "status": "ok",
-    "reason": ""
-   }
-  },
-  "000680.SH": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-14"
-     ],
-     "v": [
-      55512.64
-     ],
-     "source": {
-      "label": "中证指数官网·指数特征",
-      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000680",
-      "unit": "亿元",
-      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 588,
-    "date": "2026-12-14",
-    "source": {
-     "label": "中证指数官网·指数特征",
-     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/000680",
-     "method": "index-feature consNum（官网“样本数量”）"
-    },
-    "status": "ok",
-    "reason": ""
-   }
-  },
-  "931643.CSI": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-14"
-     ],
-     "v": [
-      43115.99
-     ],
-     "source": {
-      "label": "中证指数官网·指数特征",
-      "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/931643",
-      "unit": "亿元",
-      "method": "官网“指数特征”calMkvSum，前端标注为“指数自由流通市值（亿元）”，非总市值；接口仅给最新交易日，本 provider 逐次运行累积真实快照",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 50,
-    "date": "2026-12-14",
-    "source": {
-     "label": "中证指数官网·指数特征",
-     "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/931643",
-     "method": "index-feature consNum（官网“样本数量”）"
-    },
-    "status": "ok",
-    "reason": ""
-   }
-  },
-  "399673.SZ": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-11"
-     ],
-     "v": [
-      47862.94
-     ],
-     "source": {
-      "label": "国证指数官网·指数列表",
-      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
-      "unit": "亿元",
-      "method": "cnindex indexList totalMarketValue（元）÷1e8＝样本总市值（亿元），非自由流通；自由流通市值另存 extras.mcapFreeFloat；响应无日期，以同站日行情收盘点位精确匹配定日；逐次运行累积",
-      "marketCapBasis": "total"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 50,
-    "date": "2026-12-11",
-    "source": {
-     "label": "国证指数官网·指数列表",
-     "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399673",
-     "method": "cnindex indexList samplesize（样本数）；日期由日行情收盘点位匹配"
-    },
-    "status": "ok",
-    "reason": ""
-   },
-   "extras": {
-    "mcapFreeFloat": {
-     "d": [
-      "2026-12-11"
-     ],
-     "v": [
-      29781.56
-     ],
-     "source": {
-      "label": "国证指数官网·指数列表",
-      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
-      "unit": "亿元",
-      "method": "cnindex indexList freeMarketValue（元）÷1e8，自由流通市值",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    }
-   }
-  },
-  "399850.SZ": {
-   "fields": {
-    "mcap": {
-     "d": [
-      "2026-12-11"
-     ],
-     "v": [
-      83068.77
-     ],
-     "source": {
-      "label": "国证指数官网·指数列表",
-      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
-      "unit": "亿元",
-      "method": "cnindex indexList totalMarketValue（元）÷1e8＝样本总市值（亿元），非自由流通；自由流通市值另存 extras.mcapFreeFloat；响应无日期，以同站日行情收盘点位精确匹配定日；逐次运行累积",
-      "marketCapBasis": "total"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    },
-    "turn": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "已查中证 index-perf/index-feature/indicator.xls、国证 indexList/日行情：均无指数换手率字段；腾讯/东财行情列无公开口径文档，按 ROUND2 不猜测；用成交额÷自由流通市值自行合成不是官方定义，未做（可由 manager 决定是否作为派生指标另列）"
-    },
-    "eps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件只披露 PE/PB/股息率，不披露指数每股收益；禁止由点位/PE反推"
-    },
-    "roe": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "%",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口未披露指数 ROE；禁止用 PB/PE 合成"
-    },
-    "bps": {
-     "d": [],
-     "v": [],
-     "source": {
-      "label": "",
-      "url": "",
-      "unit": "来源原定义",
-      "method": ""
-     },
-     "frequency": "",
-     "status": "unavailable",
-     "reason": "中证/国证公开接口与官方文件不披露指数每股净资产；禁止由点位/PB反推"
-    }
-   },
-   "componentNum": {
-    "value": 50,
-    "date": "2026-12-11",
-    "source": {
-     "label": "国证指数官网·指数列表",
-     "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399850",
-     "method": "cnindex indexList samplesize（样本数）；日期由日行情收盘点位匹配"
-    },
-    "status": "ok",
-    "reason": ""
-   },
-   "extras": {
-    "mcapFreeFloat": {
-     "d": [
-      "2026-12-11"
-     ],
-     "v": [
-      48026.46
-     ],
-     "source": {
-      "label": "国证指数官网·指数列表",
-      "url": "https://www.cnindex.com.cn/index/indexList?channelCode=-1&rows=2000&pageNum=1",
-      "unit": "亿元",
-      "method": "cnindex indexList freeMarketValue（元）÷1e8，自由流通市值",
-      "marketCapBasis": "free_float"
-     },
-     "frequency": "snapshot",
-     "status": "ok",
-     "reason": ""
-    }
    }
   }
  },
