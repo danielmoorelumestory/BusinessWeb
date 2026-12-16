@@ -33,6 +33,7 @@ export const PUBLIC_FILES = [
   'styles.css',
   'detail.css',
   'position.css',
+  'fund-link.js',
   'analytics.js',
   'position-math.js',
   'position.js',

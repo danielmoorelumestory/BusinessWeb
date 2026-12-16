@@ -12,6 +12,17 @@
   # 浏览器打开 http://127.0.0.1:8765/index.html#/panorama
   ```
 
+### 顶栏「资金」入口
+
+顶栏品牌右侧有「资金」链接（参照原站顶栏），是普通 `<a>`：可 Tab 聚焦、回车打开，默认同标签页，需要新标签页时按 Ctrl/⌘ 点击。
+
+| 打开方式 | 「资金」指向 |
+|---|---|
+| BusinessWeb 站内 `/index-panorama/`（线上及本机 4399 预览） | 本站 `/etf-flow`（ETF 资金净流入，全A / 宽基，同花顺口径）。`index.html` 里直接写这个地址，不改写 |
+| 单独预览：`file://` 双击打开，或 `http://127.0.0.1:8765`（localhost / 127.0.0.1 上不在 `/index-panorama/` 下） | 本机资金观测台默认地址 `http://127.0.0.1:8766/fund.html#/fund/market` |
+
+改写只由 `fund-link.js` 在本机单独预览时做（判断 `file:` 协议，或回环地址且路径不含 `/index-panorama/`）。研究仓库 gupiaoWS 的 `output/指数全景` 由资金观测台挂在 `/index-panorama/` 下，那份 `index.html` 写的是 `../fund.html#/fund/market`；两边合并 `index.html` 时保留各自的地址。
+
 ## 刷新数据
 
 ```sh

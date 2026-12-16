@@ -24,6 +24,12 @@
         <small>本地离线 · 收盘数据</small>
       </span>
     </a>
+    <!-- 「资金」入口：站内挂在 /index-panorama/ 下时去本站 ETF 资金页 /etf-flow；
+         file:// 或本机单独预览时由 fund-link.js 改成本机资金观测台（见 README）。 -->
+    <nav class="topnav" aria-label="站点导航">
+      <a class="topnav-link" id="fundLink" href="/etf-flow"
+         title="ETF 资金净流入（全A / 宽基）">资金</a>
+    </nav>
     <div class="topbar-meta" id="dataMeta" aria-live="polite"></div>
     <div class="topbar-actions">
       <button type="button" class="btn btn-ghost" id="importBtn">导入 CSV</button>
@@ -92,6 +98,7 @@
     </form>
   </dialog>
 
+  <script src="fund-link.js"></script>
   <script src="assets/echarts.min.js"></script>
   <script src="bundle-pack.js"></script>
   <script src="data-bundle.js"></script>
