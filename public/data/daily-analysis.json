@@ -4,7 +4,7 @@
     {
       "schemaVersion": 1,
       "dataDate": "2026-12-17",
-      "fetchedAt": "2026-12-17T07:45:59.183Z",
+      "fetchedAt": "2026-12-17T14:33:45.367Z",
       "session": "closed",
       "metrics": {
         "ztCount": 48,
@@ -442,14 +442,14 @@
             "turnover": 38.99
           },
           {
-            "symbol": "sz301661",
-            "code": "301661",
-            "name": "猎奇智能",
+            "symbol": "sz002086",
+            "code": "002086",
+            "name": "东方海洋",
             "date": "2026-12-17",
-            "price": 543.99,
-            "change": -2.16,
-            "amount": 19.42,
-            "turnover": 38.75
+            "price": 6.76,
+            "change": -3.15,
+            "amount": 40.9,
+            "turnover": 37.86
           }
         ]
       },
