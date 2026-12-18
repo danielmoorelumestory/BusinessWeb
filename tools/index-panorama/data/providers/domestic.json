@@ -1,6 +1,6 @@
 {
  "provider": "domestic",
- "retrievedAt": "2026-12-18T12:44:33Z",
+ "retrievedAt": "2026-12-18T18:06:00Z",
  "asOf": "2026-12-18",
  "offline": false,
  "series": {
@@ -8629,7 +8629,7 @@
       24.9243,
       23.8483,
       23.5841,
-      23.4714
+      23.4713
      ],
      "source": {
       "label": "蛋卷基金指数估值",
@@ -103221,7 +103221,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
      ],
      "v": [
       25.69,
@@ -106917,7 +106918,8 @@
       15.64,
       15.64,
       15.62,
-      15.58
+      15.58,
+      15.54
      ],
      "source": {
       "label": "中证指数官网",
@@ -421929,5 +421931,9 @@
    }
   }
  },
- "errors": []
+ "errors": [
+  "cnindex_daily_399303.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399303&startDate=2026-11-28&endDate=2026-12-18&frequency=day -> URLError: <urlopen error timed out>",
+  "cnindex_daily_399673.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399673&startDate=2026-11-28&endDate=2026-12-18&frequency=day -> URLError: <urlopen error timed out>",
+  "cnindex_daily_399850.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399850&startDate=2026-11-28&endDate=2026-12-18&frequency=day -> URLError: <urlopen error timed out>"
+ ]
 }
