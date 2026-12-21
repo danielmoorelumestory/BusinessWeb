@@ -1,72 +1,644 @@
 {
- "startedAt": "2026-12-18T17:51:45Z",
- "startedAtBeijing": "2026-12-19T01:51:45+08:00",
+ "startedAt": "2026-12-21T12:33:26Z",
+ "startedAtBeijing": "2026-12-21T20:33:26+08:00",
  "mode": "online",
  "steps": [
   {
    "name": "行情/中证 fetch_data",
-   "status": "fallback",
-   "detail": "2 处失败已保留旧数据；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源）",
-   "seconds": 227.0,
-   "failures": [
-    "s1_tencent 399001.SZ: 国证量额更新失败，保留已有数据：https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399001&startDate=2026-11-17&endDate=2026-12-19&frequency=day -> URLError: <urlopen error timed out>",
-    "s1_tencent 399006.SZ: 国证量额更新失败，保留已有数据：https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399006&startDate=2026-11-17&endDate=2026-12-19&frequency=day -> URLError: <urlopen error timed out>"
-   ]
+   "status": "ok",
+   "detail": "腾讯和申万行情在线刷新；中证仅刷新生产已有中证 store 的指数；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源）",
+   "seconds": 239.8
   },
   {
    "name": "provider domestic",
-   "status": "partial",
-   "detail": "修订 1 个旧观测值；新字段 0；3 个请求错误（这些接口沿用上一份有效 raw）",
-   "seconds": 629.1,
-   "headTrim": [],
-   "tailReplaced": [],
-   "errors": [
-    "cnindex_daily_399303.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399303&startDate=2026-11-28&endDate=2026-12-18&frequency=day -> URLError: <urlopen error timed out>",
-    "cnindex_daily_399673.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399673&startDate=2026-11-28&endDate=2026-12-18&frequency=day -> URLError: <urlopen error timed out>",
-    "cnindex_daily_399850.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399850&startDate=2026-11-28&endDate=2026-12-18&frequency=day -> URLError: <urlopen error timed out>"
-   ]
+   "status": "ok",
+   "detail": "修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw）；蛋卷滚动尾点被更新尾点取代 62 列（已记入报告，非丢数据）",
+   "seconds": 382.4,
+   "headTrim": [
+    "399001.SZ.pe 裁头 1",
+    "399001.SZ.pb 裁头 1",
+    "399006.SZ.pe 裁头 1",
+    "399006.SZ.pb 裁头 1",
+    "000016.SH.pb 裁头 1",
+    "000300.SH.pb 裁头 1",
+    "000905.SH.pb 裁头 1",
+    "000852.SH.pb 裁头 1",
+    "000903.SH.pb 裁头 1",
+    "000922.CSI.pb 裁头 1",
+    "000932.SH.pb 裁头 1",
+    "399967.SZ.pb 裁头 1",
+    "399975.SZ.pb 裁头 1",
+    "399986.SZ.pb 裁头 1",
+    "399971.SZ.pb 裁头 1",
+    "000827.SH.pb 裁头 1",
+    "000989.SH.pb 裁头 1",
+    "000991.SH.pb 裁头 1",
+    "000993.SH.pb 裁头 1",
+    "399989.SZ.pb 裁头 1"
+   ],
+   "tailReplaced": [
+    {
+     "code": "399001.SZ",
+     "field": "pe",
+     "replaced": [
+      "2026-12-18",
+      23.4713
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399001.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      2.233
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399001.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      9.51
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399006.SZ",
+     "field": "pe",
+     "replaced": [
+      "2026-12-18",
+      26.9715
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399006.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      3.8662
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399006.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      14.33
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000688.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      7.6792
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000688.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      17.37
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000016.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.2868
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000016.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      10.83
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000300.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.3683
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000300.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      10.38
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000905.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.8978
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000905.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      7.36
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000852.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.9214
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000852.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      5.4
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000903.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.7763
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000903.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      11.81
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000922.CSI",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      0.8777
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000922.CSI",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      9.77
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000932.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      4.0029
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000932.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      13.88
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399967.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      2.8402
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399967.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      5.49
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399975.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.0849
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399975.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      9.29
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399986.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      0.7283
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399986.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      9.52
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399971.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.9756
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399971.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      6.09
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000827.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.9791
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000827.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      8.07
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000989.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.9853
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000989.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      9.01
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000991.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      2.8848
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000991.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      10.09
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000993.SH",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      4.8587
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "000993.SH",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      13.07
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "931079.CSI",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      3.9131
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "931079.CSI",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      16.25
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399989.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      3.3699
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399989.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      12.35
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399997.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      4.7159
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399997.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      19.77
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399998.SZ",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.8596
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "399998.SZ",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      10.19
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "H30269.CSI",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      0.8621
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "H30269.CSI",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      9.62
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "HSI.HK",
+     "field": "pb",
+     "replaced": [
+      "2026-12-17",
+      0.9959
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "HSI.HK",
+     "field": "roe",
+     "replaced": [
+      "2026-12-17",
+      10.08
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "HSTECH.HK",
+     "field": "pe",
+     "replaced": [
+      "2026-12-18",
+      17.1112
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "HSTECH.HK",
+     "field": "pb",
+     "replaced": [
+      "2026-12-18",
+      1.9872
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "HSTECH.HK",
+     "field": "roe",
+     "replaced": [
+      "2026-12-18",
+      11.61
+     ],
+     "newLast": "2026-12-21"
+    },
+    {
+     "code": "HSCEI.HK",
+     "field": "pb",
+     "replaced": [
+      "2026-12-17",
+      0.8641
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "HSCEI.HK",
+     "field": "roe",
+     "replaced": [
+      "2026-12-17",
+      9.52
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "HSSCNE.HK",
+     "field": "pe",
+     "replaced": [
+      "2026-12-17",
+      17.2604
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "HSSCNE.HK",
+     "field": "pb",
+     "replaced": [
+      "2026-12-17",
+      2.0643
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "HSSCNE.HK",
+     "field": "roe",
+     "replaced": [
+      "2026-12-17",
+      11.96
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "SPX.US",
+     "field": "pb",
+     "replaced": [
+      "2026-12-17",
+      4.9986
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "SPX.US",
+     "field": "roe",
+     "replaced": [
+      "2026-12-17",
+      22.56
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "NDX.US",
+     "field": "pb",
+     "replaced": [
+      "2026-12-17",
+      7.8177
+     ],
+     "newLast": "2026-12-18"
+    },
+    {
+     "code": "NDX.US",
+     "field": "roe",
+     "replaced": [
+      "2026-12-17",
+      30.83
+     ],
+     "newLast": "2026-12-18"
+    }
+   ],
+   "errors": []
   },
   {
    "name": "provider supplemental",
    "status": "partial",
    "detail": "修订 0 个旧观测值；新字段 0；20 个请求错误（这些接口沿用上一份有效 raw）",
-   "seconds": 833.5,
+   "seconds": 64.9,
    "headTrim": [],
    "tailReplaced": [],
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}"
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}"
    ]
   },
   {
    "name": "原站 EPS",
    "status": "fallback",
    "detail": "抓取失败，保留旧 raw：Error: Page.evaluate: Error: index panel unavailable\n    at https://lishenqi.vip/:25979:21\n    at async eval (eval at evaluate (:291:30), <anonymous>:9:13)\n    at async <anonymous>:317:30",
-   "seconds": 6.5
+   "seconds": 7.1
   },
   {
    "name": "provider constituent_fin",
    "status": "ok",
    "detail": "修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw）",
-   "seconds": 33.6,
+   "seconds": 29.4,
    "headTrim": [],
    "tailReplaced": [],
    "errors": []
@@ -75,127 +647,816 @@
    "name": "最终数据包 enrich-only",
    "status": "ok",
    "detail": "四个 provider 缓存统一生成",
-   "seconds": 6.4
+   "seconds": 6.7
   },
   {
    "name": "数据包门禁",
    "status": "ok",
-   "detail": "结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 1 个旧值",
-   "seconds": 68.1
+   "detail": "结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 12 个旧值",
+   "seconds": 69.5
   },
   {
    "name": "发布",
    "status": "ok",
-   "detail": "原子替换 60 个文件；备份 data/refresh-backups/20261218T175145Z",
-   "seconds": 0.2,
+   "detail": "原子替换 552 个文件；备份 data/refresh-backups/20261221T123326Z",
+   "seconds": 0.3,
    "files": [
     "data/manifest.json",
     "data/providers/constituent_fin.json",
+    "data/providers/constituent_fin_raw/stocks.json",
     "data/providers/domestic.json",
-    "data/providers/domestic_raw/csi_pe_000904.json",
-    "data/providers/domestic_raw/dj_detail_HKHSTECH.json",
-    "data/providers/domestic_raw/dj_detail_SZ399001.json",
-    "data/providers/domestic_raw/dj_pe_SZ399001.json",
-    "data/providers/supplemental.json",
-    "data/providers/supplemental_raw/_last_online.json",
-    "data/providers/supplemental_raw/ecb/eurofxref-hist-90d_2026-12-18.xml",
-    "data/providers/supplemental_raw/hsi/cons/hsbio_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hscei_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hscgsi_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hscsoe_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hshci_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hshylv_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsi_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsidi_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsiii_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsisc_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsmchyi_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsschky_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsscid_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hssciti_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsscne_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hsscsoy_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hssct_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hssshid_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/cons/hstech_2026-12-18.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsbio.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hscei.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hscgsi.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hscsoe.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hshci.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hshylv.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsi.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsidi.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsiii.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsisc.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsmchyi.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsschky.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsscid.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hssciti.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsscne.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hsscsoy.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hssct.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hssshid.json",
-    "data/providers/supplemental_raw/hsi/dailyReport_hstech.json",
-    "data/providers/supplemental_raw/hsi/monthly/dy_hscei.xlsx",
-    "data/providers/supplemental_raw/hsi/monthly/dy_hsi.xlsx",
-    "data/providers/supplemental_raw/hsi/monthly/pe_hscei.xlsx",
-    "data/providers/supplemental_raw/hsi/monthly/pe_hsi.xlsx",
-    "data/providers/supplemental_raw/nasdaq/NDX_2026-12-18.json",
-    "data/providers/supplemental_raw/wsj/2026-12-11_INX_RIXF_RUT.json",
-    "data/providers/supplemental_raw/wsj/2026-12-17_DJI_DJT_DJU.json",
-    "data/store/price_DJI_US.csv",
-    "data/store/price_NDX_US.csv",
-    "data/store/price_SPX_US.csv",
-    "reports/round2-coverage.json",
-    "data-bundle.js"
+    "data/providers/domestic_raw/accum_dy_csi_000001.json",
+    "data/providers/domestic_raw/accum_dy_csi_000009.json",
+    "data/providers/domestic_raw/accum_dy_csi_000010.json",
+    "data/providers/domestic_raw/accum_dy_csi_000016.json",
+    "data/providers/domestic_raw/accum_dy_csi_000300.json",
+    "data/providers/domestic_raw/accum_dy_csi_000510.json",
+    "data/providers/domestic_raw/accum_dy_csi_000680.json",
+    "data/providers/domestic_raw/accum_dy_csi_000688.json",
+    "data/providers/domestic_raw/accum_dy_csi_000698.json",
+    "data/providers/domestic_raw/accum_dy_csi_000819.json",
+    "data/providers/domestic_raw/accum_dy_csi_000827.json",
+    "data/providers/domestic_raw/accum_dy_csi_000852.json",
+    "data/providers/domestic_raw/accum_dy_csi_000903.json",
+    "data/providers/domestic_raw/accum_dy_csi_000904.json",
+    "data/providers/domestic_raw/accum_dy_csi_000905.json",
+    "data/providers/domestic_raw/accum_dy_csi_000906.json",
+    "data/providers/domestic_raw/accum_dy_csi_000922.json",
+    "data/providers/domestic_raw/accum_dy_csi_000932.json",
+    "data/providers/domestic_raw/accum_dy_csi_000949.json",
+    "data/providers/domestic_raw/accum_dy_csi_000985.json",
+    "data/providers/domestic_raw/accum_dy_csi_000986.json",
+    "data/providers/domestic_raw/accum_dy_csi_000987.json",
+    "data/providers/domestic_raw/accum_dy_csi_000988.json",
+    "data/providers/domestic_raw/accum_dy_csi_000989.json",
+    "data/providers/domestic_raw/accum_dy_csi_000990.json",
+    "data/providers/domestic_raw/accum_dy_csi_000991.json",
+    "data/providers/domestic_raw/accum_dy_csi_000992.json",
+    "data/providers/domestic_raw/accum_dy_csi_000993.json",
+    "data/providers/domestic_raw/accum_dy_csi_000994.json",
+    "data/providers/domestic_raw/accum_dy_csi_000995.json",
+    "data/providers/domestic_raw/accum_dy_csi_399809.json",
+    "data/providers/domestic_raw/accum_dy_csi_399967.json",
+    "data/providers/domestic_raw/accum_dy_csi_399971.json",
+    "data/providers/domestic_raw/accum_dy_csi_399973.json",
+    "data/providers/domestic_raw/accum_dy_csi_399975.json",
+    "data/providers/domestic_raw/accum_dy_csi_399976.json",
+    "data/providers/domestic_raw/accum_dy_csi_399986.json",
+    "data/providers/domestic_raw/accum_dy_csi_399989.json",
+    "data/providers/domestic_raw/accum_dy_csi_399997.json",
+    "data/providers/domestic_raw/accum_dy_csi_399998.json",
+    "data/providers/domestic_raw/accum_dy_csi_930050.json",
+    "data/providers/domestic_raw/accum_dy_csi_930606.json",
+    "data/providers/domestic_raw/accum_dy_csi_930651.json",
+    "data/providers/domestic_raw/accum_dy_csi_930653.json",
+    "data/providers/domestic_raw/accum_dy_csi_930697.json",
+    "data/providers/domestic_raw/accum_dy_csi_930713.json",
+    "data/providers/domestic_raw/accum_dy_csi_930743.json",
+    "data/providers/domestic_raw/accum_dy_csi_931066.json",
+    "data/providers/domestic_raw/accum_dy_csi_931079.json",
+    "data/providers/domestic_raw/accum_dy_csi_931151.json",
+    "data/providers/domestic_raw/accum_dy_csi_931152.json",
+    "data/providers/domestic_raw/accum_dy_csi_931160.json",
+    "data/providers/domestic_raw/accum_dy_csi_931643.json",
+    "data/providers/domestic_raw/accum_dy_csi_931719.json",
+    "data/providers/domestic_raw/accum_dy_csi_931775.json",
+    "data/providers/domestic_raw/accum_dy_csi_932000.json",
+    "…"
    ]
   }
  ],
  "published": true,
- "providerAsOf": "2026-12-18",
+ "providerAsOf": "2026-12-21",
  "revisions": [
   {
    "code": "399001.SZ",
-   "field": "pe",
+   "field": "turn",
+   "count": 3,
+   "samples": [
+    [
+     "2026-12-15",
+     1.2958,
+     1.2956
+    ],
+    [
+     "2026-12-16",
+     1.2866,
+     1.2864
+    ],
+    [
+     "2026-12-17",
+     1.2128,
+     1.2125
+    ]
+   ]
+  },
+  {
+   "code": "399006.SZ",
+   "field": "turn",
+   "count": 3,
+   "samples": [
+    [
+     "2026-12-14",
+     2.1057,
+     2.1055
+    ],
+    [
+     "2026-12-16",
+     2.2058,
+     2.2057
+    ],
+    [
+     "2026-12-17",
+     1.964,
+     1.9638
+    ]
+   ]
+  },
+  {
+   "code": "SPX.US",
+   "field": "price",
    "count": 1,
    "samples": [
     [
      "2026-12-18",
-     23.4714,
-     23.4713
+     7288.96,
+     7301.33
+    ]
+   ]
+  },
+  {
+   "code": "SPX.US",
+   "field": "chg",
+   "count": 1,
+   "samples": [
+    [
+     "2026-12-18",
+     1.28,
+     1.46
+    ]
+   ]
+  },
+  {
+   "code": "NDX.US",
+   "field": "price",
+   "count": 1,
+   "samples": [
+    [
+     "2026-12-18",
+     27693.39,
+     27826.76
+    ]
+   ]
+  },
+  {
+   "code": "NDX.US",
+   "field": "chg",
+   "count": 1,
+   "samples": [
+    [
+     "2026-12-18",
+     1.05,
+     1.53
+    ]
+   ]
+  },
+  {
+   "code": "DJI.US",
+   "field": "price",
+   "count": 1,
+   "samples": [
+    [
+     "2026-12-18",
+     49634.84,
+     49574.63
+    ]
+   ]
+  },
+  {
+   "code": "DJI.US",
+   "field": "chg",
+   "count": 1,
+   "samples": [
+    [
+     "2026-12-18",
+     1.35,
+     1.23
     ]
    ]
   }
  ],
- "headTrim": [],
- "tailReplaced": [],
+ "headTrim": [
+  "399001.SZ.pe 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399001.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399006.SZ.pe 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399006.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000016.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000300.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000905.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000852.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000903.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000922.CSI.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000932.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399967.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399975.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399986.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399971.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000827.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000989.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000991.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "000993.SH.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399989.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399989.SZ.roe 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399997.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "399998.SZ.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）",
+  "H30269.CSI.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）"
+ ],
+ "tailReplaced": [
+  {
+   "code": "399001.SZ",
+   "field": "pe",
+   "replaced": [
+    "2026-12-18",
+    23.4713
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399001.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    2.233
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399001.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    9.51
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399006.SZ",
+   "field": "pe",
+   "replaced": [
+    "2026-12-18",
+    26.9715
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399006.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    3.8662
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399006.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    14.33
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000688.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    7.6792
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000688.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    17.37
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000016.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.2868
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000016.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    10.83
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000300.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.3683
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000300.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    10.38
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000905.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.8978
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000905.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    7.36
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000852.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.9214
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000852.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    5.4
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000903.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.7763
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000903.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    11.81
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000922.CSI",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    0.8777
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000922.CSI",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    9.77
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000932.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    4.0029
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000932.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    13.88
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399967.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    2.8402
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399967.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    5.49
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399975.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.0849
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399975.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    9.29
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399986.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    0.7283
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399986.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    9.52
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399971.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.9756
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399971.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    6.09
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000827.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.9791
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000827.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    8.07
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000989.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.9853
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000989.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    9.01
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000991.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    2.8848
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000991.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    10.09
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000993.SH",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    4.8587
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "000993.SH",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    13.07
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "931079.CSI",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    3.9131
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "931079.CSI",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    16.25
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399989.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    3.3699
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399989.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    12.35
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399997.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    4.7159
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399997.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    19.77
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399998.SZ",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.8596
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "399998.SZ",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    10.19
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "H30269.CSI",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    0.8621
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "H30269.CSI",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    9.62
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "HSI.HK",
+   "field": "pb",
+   "replaced": [
+    "2026-12-17",
+    0.9959
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "HSI.HK",
+   "field": "roe",
+   "replaced": [
+    "2026-12-17",
+    10.08
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "HSTECH.HK",
+   "field": "pe",
+   "replaced": [
+    "2026-12-18",
+    17.1112
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "HSTECH.HK",
+   "field": "pb",
+   "replaced": [
+    "2026-12-18",
+    1.9872
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "HSTECH.HK",
+   "field": "roe",
+   "replaced": [
+    "2026-12-18",
+    11.61
+   ],
+   "newLast": "2026-12-21"
+  },
+  {
+   "code": "HSCEI.HK",
+   "field": "pb",
+   "replaced": [
+    "2026-12-17",
+    0.8641
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "HSCEI.HK",
+   "field": "roe",
+   "replaced": [
+    "2026-12-17",
+    9.52
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "HSSCNE.HK",
+   "field": "pe",
+   "replaced": [
+    "2026-12-17",
+    17.2604
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "HSSCNE.HK",
+   "field": "pb",
+   "replaced": [
+    "2026-12-17",
+    2.0643
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "HSSCNE.HK",
+   "field": "roe",
+   "replaced": [
+    "2026-12-17",
+    11.96
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "SPX.US",
+   "field": "pb",
+   "replaced": [
+    "2026-12-17",
+    4.9986
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "SPX.US",
+   "field": "roe",
+   "replaced": [
+    "2026-12-17",
+    22.56
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "NDX.US",
+   "field": "pb",
+   "replaced": [
+    "2026-12-17",
+    7.8177
+   ],
+   "newLast": "2026-12-18"
+  },
+  {
+   "code": "NDX.US",
+   "field": "roe",
+   "replaced": [
+    "2026-12-17",
+    30.83
+   ],
+   "newLast": "2026-12-18"
+  }
+ ],
  "switched": [],
  "fields": [
   {
    "code": "000001.SH",
    "name": "上证指数",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3693,
+    "last": "2026-12-21",
+    "count": 3694,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 23,
+    "last": "2026-12-21",
+    "count": 24,
     "provider": "domestic",
     "frequency": "single"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -212,8 +1473,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -222,26 +1483,26 @@
    "code": "399001.SZ",
    "name": "深证成指",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 22,
+    "last": "2026-12-21",
+    "count": 23,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -252,14 +1513,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-17",
-    "count": 5333,
+    "last": "2026-12-18",
+    "count": 5334,
     "provider": "cnindex",
     "frequency": "daily"
    }
@@ -268,26 +1529,26 @@
    "code": "399006.SZ",
    "name": "创业板指",
    "price": {
-    "last": "2026-12-18",
-    "count": 4020,
+    "last": "2026-12-21",
+    "count": 4021,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 22,
+    "last": "2026-12-21",
+    "count": 23,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -298,14 +1559,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-17",
-    "count": 4019,
+    "last": "2026-12-18",
+    "count": 4020,
     "provider": "cnindex",
     "frequency": "daily"
    }
@@ -314,26 +1575,26 @@
    "code": "000688.SH",
    "name": "科创50",
    "price": {
-    "last": "2026-12-18",
-    "count": 1688,
+    "last": "2026-12-21",
+    "count": 1689,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1568,
+    "last": "2026-12-21",
+    "count": 1569,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 360,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -344,14 +1605,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 360,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1688,
+    "last": "2026-12-21",
+    "count": 1689,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -360,26 +1621,26 @@
    "code": "000016.SH",
    "name": "上证50",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -390,14 +1651,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -406,26 +1667,26 @@
    "code": "000300.SH",
    "name": "沪深300",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -436,14 +1697,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 367,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -452,26 +1713,26 @@
    "code": "000905.SH",
    "name": "中证500",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -482,14 +1743,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -498,26 +1759,26 @@
    "code": "000852.SH",
    "name": "中证1000",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3515,
+    "last": "2026-12-21",
+    "count": 3516,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -528,14 +1789,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -544,26 +1805,26 @@
    "code": "000903.SH",
    "name": "中证A100",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -574,14 +1835,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5092,
+    "last": "2026-12-21",
+    "count": 5093,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -590,14 +1851,14 @@
    "code": "000906.SH",
    "name": "中证800",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -608,8 +1869,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -626,8 +1887,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -636,14 +1897,14 @@
    "code": "000985.SH",
    "name": "中证全指",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -654,8 +1915,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -672,8 +1933,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -682,20 +1943,20 @@
    "code": "399303.SZ",
    "name": "国证2000",
    "price": {
-    "last": "2026-12-18",
-    "count": 3095,
+    "last": "2026-12-21",
+    "count": 3096,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-17",
-    "count": 19,
+    "last": "2026-12-18",
+    "count": 20,
     "provider": "domestic",
     "frequency": "single"
    },
    "pb": {
-    "last": "2026-12-17",
-    "count": 19,
+    "last": "2026-12-18",
+    "count": 20,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -718,8 +1979,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3095,
+    "last": "2026-12-21",
+    "count": 3096,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -728,14 +1989,14 @@
    "code": "932000.CSI",
    "name": "中证2000",
    "price": {
-    "last": "2026-12-18",
-    "count": 3153,
+    "last": "2026-12-21",
+    "count": 3154,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 854,
+    "last": "2026-12-21",
+    "count": 855,
     "provider": "csi",
     "frequency": "daily"
    },
@@ -746,8 +2007,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -764,8 +2025,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3153,
+    "last": "2026-12-21",
+    "count": 3154,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -774,14 +2035,14 @@
    "code": "000010.SH",
    "name": "上证180",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "csi",
     "frequency": "daily"
    },
@@ -792,8 +2053,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 30,
+    "last": "2026-12-21",
+    "count": 31,
     "provider": "csi_indicator",
     "frequency": "daily"
    },
@@ -810,8 +2071,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -820,14 +2081,14 @@
    "code": "000009.SH",
    "name": "上证380",
    "price": {
-    "last": "2026-12-18",
-    "count": 3902,
+    "last": "2026-12-21",
+    "count": 3903,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -838,8 +2099,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 30,
+    "last": "2026-12-21",
+    "count": 31,
     "provider": "csi_indicator",
     "frequency": "daily"
    },
@@ -856,8 +2117,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3902,
+    "last": "2026-12-21",
+    "count": 3903,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -866,8 +2127,8 @@
    "code": "399004.SZ",
    "name": "深证100R",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
@@ -902,8 +2163,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -912,8 +2173,8 @@
    "code": "399005.SZ",
    "name": "中小100",
    "price": {
-    "last": "2026-12-18",
-    "count": 4958,
+    "last": "2026-12-21",
+    "count": 4959,
     "provider": "tencent",
     "frequency": "daily"
    },
@@ -948,8 +2209,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 4958,
+    "last": "2026-12-21",
+    "count": 4959,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -958,8 +2219,8 @@
    "code": "399106.SZ",
    "name": "深证综指",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
@@ -994,8 +2255,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1004,8 +2265,8 @@
    "code": "399330.SZ",
    "name": "深证100",
    "price": {
-    "last": "2026-12-18",
-    "count": 5078,
+    "last": "2026-12-21",
+    "count": 5079,
     "provider": "tencent",
     "frequency": "daily"
    },
@@ -1040,8 +2301,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5078,
+    "last": "2026-12-21",
+    "count": 5079,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1050,8 +2311,8 @@
    "code": "399101.SZ",
    "name": "中小综指",
    "price": {
-    "last": "2026-12-18",
-    "count": 5235,
+    "last": "2026-12-21",
+    "count": 5236,
     "provider": "tencent",
     "frequency": "daily"
    },
@@ -1086,8 +2347,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5235,
+    "last": "2026-12-21",
+    "count": 5236,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1096,14 +2357,14 @@
    "code": "000510.SH",
    "name": "中证A500",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 555,
+    "last": "2026-12-21",
+    "count": 556,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1114,8 +2375,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 24,
+    "last": "2026-12-21",
+    "count": 25,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1132,8 +2393,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1142,14 +2403,14 @@
    "code": "930050.CSI",
    "name": "中证A50",
    "price": {
-    "last": "2026-12-18",
-    "count": 2908,
+    "last": "2026-12-21",
+    "count": 2909,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 720,
+    "last": "2026-12-21",
+    "count": 721,
     "provider": "csi",
     "frequency": "daily"
    },
@@ -1160,8 +2421,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 24,
+    "last": "2026-12-21",
+    "count": 25,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1178,8 +2439,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2908,
+    "last": "2026-12-21",
+    "count": 2909,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -1188,14 +2449,14 @@
    "code": "000904.SH",
    "name": "中证200",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1206,8 +2467,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 24,
+    "last": "2026-12-21",
+    "count": 25,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1224,8 +2485,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1234,14 +2495,14 @@
    "code": "000698.SH",
    "name": "科创100",
    "price": {
-    "last": "2026-12-18",
-    "count": 1689,
+    "last": "2026-12-21",
+    "count": 1690,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 838,
+    "last": "2026-12-21",
+    "count": 839,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1252,8 +2513,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 24,
+    "last": "2026-12-21",
+    "count": 25,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1270,8 +2531,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1689,
+    "last": "2026-12-21",
+    "count": 1690,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1280,14 +2541,14 @@
    "code": "000680.SH",
    "name": "科创综指",
    "price": {
-    "last": "2026-12-18",
-    "count": 1689,
+    "last": "2026-12-21",
+    "count": 1690,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 504,
+    "last": "2026-12-21",
+    "count": 505,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1298,8 +2559,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 24,
+    "last": "2026-12-21",
+    "count": 25,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1316,8 +2577,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1689,
+    "last": "2026-12-21",
+    "count": 1690,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1326,14 +2587,14 @@
    "code": "931643.CSI",
    "name": "科创创业50",
    "price": {
-    "last": "2026-12-18",
-    "count": 1689,
+    "last": "2026-12-21",
+    "count": 1690,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1360,
+    "last": "2026-12-21",
+    "count": 1361,
     "provider": "csi",
     "frequency": "daily"
    },
@@ -1344,8 +2605,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 24,
+    "last": "2026-12-21",
+    "count": 25,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1362,8 +2623,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1689,
+    "last": "2026-12-21",
+    "count": 1690,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -1372,20 +2633,20 @@
    "code": "399673.SZ",
    "name": "创业板50",
    "price": {
-    "last": "2026-12-18",
-    "count": 3042,
+    "last": "2026-12-21",
+    "count": 3043,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-17",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "domestic",
     "frequency": "single"
    },
    "pb": {
-    "last": "2026-12-17",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -1408,8 +2669,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3042,
+    "last": "2026-12-21",
+    "count": 3043,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1418,20 +2679,20 @@
    "code": "399850.SZ",
    "name": "深证50",
    "price": {
-    "last": "2026-12-18",
-    "count": 771,
+    "last": "2026-12-21",
+    "count": 772,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-17",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "domestic",
     "frequency": "single"
    },
    "pb": {
-    "last": "2026-12-17",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -1454,8 +2715,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 771,
+    "last": "2026-12-21",
+    "count": 772,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1464,26 +2725,26 @@
    "code": "000922.CSI",
    "name": "中证红利",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1494,14 +2755,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1510,26 +2771,26 @@
    "code": "000932.SH",
    "name": "中证消费",
    "price": {
-    "last": "2026-12-18",
-    "count": 4243,
+    "last": "2026-12-21",
+    "count": 4244,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1540,14 +2801,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 4243,
+    "last": "2026-12-21",
+    "count": 4244,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1556,26 +2817,26 @@
    "code": "399967.SZ",
    "name": "中证军工",
    "price": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3093,
+    "last": "2026-12-21",
+    "count": 3094,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1586,14 +2847,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1602,26 +2863,26 @@
    "code": "399975.SZ",
    "name": "证券公司",
    "price": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2819,
+    "last": "2026-12-21",
+    "count": 2820,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1632,14 +2893,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1648,26 +2909,26 @@
    "code": "399986.SZ",
    "name": "中证银行",
    "price": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2819,
+    "last": "2026-12-21",
+    "count": 2820,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1678,14 +2939,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1694,26 +2955,26 @@
    "code": "399971.SZ",
    "name": "中证传媒",
    "price": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2947,
+    "last": "2026-12-21",
+    "count": 2948,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1724,14 +2985,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1740,26 +3001,26 @@
    "code": "000827.SH",
    "name": "中证环保",
    "price": {
-    "last": "2026-12-18",
-    "count": 3633,
+    "last": "2026-12-21",
+    "count": 3634,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1770,14 +3031,14 @@
     "frequency": "weekly"
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3633,
+    "last": "2026-12-21",
+    "count": 3634,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1786,14 +3047,14 @@
    "code": "000986.SH",
    "name": "全指能源",
    "price": {
-    "last": "2026-12-18",
-    "count": 4119,
+    "last": "2026-12-21",
+    "count": 4120,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1804,8 +3065,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1822,8 +3083,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3736,
+    "last": "2026-12-21",
+    "count": 3737,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1832,14 +3093,14 @@
    "code": "000987.SH",
    "name": "全指材料",
    "price": {
-    "last": "2026-12-18",
-    "count": 4119,
+    "last": "2026-12-21",
+    "count": 4120,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1850,8 +3111,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1868,8 +3129,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3736,
+    "last": "2026-12-21",
+    "count": 3737,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1878,14 +3139,14 @@
    "code": "000988.SH",
    "name": "全指工业",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1896,8 +3157,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1914,8 +3175,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1924,26 +3185,26 @@
    "code": "000989.SH",
    "name": "全指可选",
    "price": {
-    "last": "2026-12-18",
-    "count": 4119,
+    "last": "2026-12-21",
+    "count": 4120,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1954,14 +3215,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3736,
+    "last": "2026-12-21",
+    "count": 3737,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -1970,14 +3231,14 @@
    "code": "000990.SH",
    "name": "全指消费",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -1988,8 +3249,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2006,8 +3267,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2016,26 +3277,26 @@
    "code": "000991.SH",
    "name": "全指医药",
    "price": {
-    "last": "2026-12-18",
-    "count": 4119,
+    "last": "2026-12-21",
+    "count": 4120,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2046,14 +3307,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3736,
+    "last": "2026-12-21",
+    "count": 3737,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2062,14 +3323,14 @@
    "code": "000992.SH",
    "name": "全指金融",
    "price": {
-    "last": "2026-12-18",
-    "count": 4119,
+    "last": "2026-12-21",
+    "count": 4120,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2080,8 +3341,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2098,8 +3359,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3736,
+    "last": "2026-12-21",
+    "count": 3737,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2108,26 +3369,26 @@
    "code": "000993.SH",
    "name": "全指信息",
    "price": {
-    "last": "2026-12-18",
-    "count": 4119,
+    "last": "2026-12-21",
+    "count": 4120,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2138,14 +3399,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 389,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3736,
+    "last": "2026-12-21",
+    "count": 3737,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2154,14 +3415,14 @@
    "code": "000994.SH",
    "name": "全指通信",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2172,8 +3433,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2190,8 +3451,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2200,14 +3461,14 @@
    "code": "000995.SH",
    "name": "全指公用",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2218,8 +3479,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 47,
+    "last": "2026-12-21",
+    "count": 48,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2236,8 +3497,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2246,14 +3507,14 @@
    "code": "H30184.CSI",
    "name": "全指半导体",
    "price": {
-    "last": "2026-12-18",
-    "count": 5332,
+    "last": "2026-12-21",
+    "count": 5333,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3278,
+    "last": "2026-12-21",
+    "count": 3279,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2264,8 +3525,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2282,8 +3543,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5332,
+    "last": "2026-12-21",
+    "count": 5333,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2292,14 +3553,14 @@
    "code": "H30202.CSI",
    "name": "全指软件",
    "price": {
-    "last": "2026-12-18",
-    "count": 5332,
+    "last": "2026-12-21",
+    "count": 5333,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3278,
+    "last": "2026-12-21",
+    "count": 3279,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2310,8 +3571,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2328,8 +3589,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5332,
+    "last": "2026-12-21",
+    "count": 5333,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2338,14 +3599,14 @@
    "code": "931160.CSI",
    "name": "全指通信设备",
    "price": {
-    "last": "2026-12-18",
-    "count": 1901,
+    "last": "2026-12-21",
+    "count": 1902,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1901,
+    "last": "2026-12-21",
+    "count": 1902,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2356,8 +3617,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2374,8 +3635,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1901,
+    "last": "2026-12-21",
+    "count": 1902,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2384,14 +3645,14 @@
    "code": "931775.CSI",
    "name": "全指房地产",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1288,
+    "last": "2026-12-21",
+    "count": 1289,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2402,8 +3663,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2420,8 +3681,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2430,14 +3691,14 @@
    "code": "930697.CSI",
    "name": "全指家电",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2796,
+    "last": "2026-12-21",
+    "count": 2797,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2448,8 +3709,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2466,8 +3727,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2476,14 +3737,14 @@
    "code": "H30199.CSI",
    "name": "全指电力",
    "price": {
-    "last": "2026-12-18",
-    "count": 5332,
+    "last": "2026-12-21",
+    "count": 5333,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3278,
+    "last": "2026-12-21",
+    "count": 3279,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2494,8 +3755,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2512,8 +3773,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5332,
+    "last": "2026-12-21",
+    "count": 5333,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2522,14 +3783,14 @@
    "code": "990001.CSI",
    "name": "半导体芯片",
    "price": {
-    "last": "2026-12-18",
-    "count": 1654,
+    "last": "2026-12-21",
+    "count": 1655,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1655,
+    "last": "2026-12-21",
+    "count": 1656,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2540,8 +3801,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2558,8 +3819,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1654,
+    "last": "2026-12-21",
+    "count": 1655,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2568,14 +3829,14 @@
    "code": "930651.CSI",
    "name": "中证计算机",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2817,
+    "last": "2026-12-21",
+    "count": 2818,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2586,8 +3847,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2604,8 +3865,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2614,14 +3875,14 @@
    "code": "930713.CSI",
    "name": "人工智能",
    "price": {
-    "last": "2026-12-18",
-    "count": 3516,
+    "last": "2026-12-21",
+    "count": 3517,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2777,
+    "last": "2026-12-21",
+    "count": 2778,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2632,8 +3893,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2650,8 +3911,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3516,
+    "last": "2026-12-21",
+    "count": 3517,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2660,14 +3921,14 @@
    "code": "H30590.CSI",
    "name": "机器人",
    "price": {
-    "last": "2026-12-18",
-    "count": 3877,
+    "last": "2026-12-21",
+    "count": 3878,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2895,
+    "last": "2026-12-21",
+    "count": 2896,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2678,8 +3939,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2696,8 +3957,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3877,
+    "last": "2026-12-21",
+    "count": 3878,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2706,26 +3967,26 @@
    "code": "931079.CSI",
    "name": "5G通信",
    "price": {
-    "last": "2026-12-18",
-    "count": 2664,
+    "last": "2026-12-21",
+    "count": 2665,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1862,
+    "last": "2026-12-21",
+    "count": 1863,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 395,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2736,14 +3997,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 395,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2664,
+    "last": "2026-12-21",
+    "count": 2665,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2752,14 +4013,14 @@
    "code": "931151.CSI",
    "name": "光伏产业",
    "price": {
-    "last": "2026-12-18",
-    "count": 3391,
+    "last": "2026-12-21",
+    "count": 3392,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1865,
+    "last": "2026-12-21",
+    "count": 1866,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2770,8 +4031,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2788,8 +4049,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3391,
+    "last": "2026-12-21",
+    "count": 3392,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2798,14 +4059,14 @@
    "code": "399976.SZ",
    "name": "新能源车",
    "price": {
-    "last": "2026-12-18",
-    "count": 2764,
+    "last": "2026-12-21",
+    "count": 2765,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2819,
+    "last": "2026-12-21",
+    "count": 2820,
     "provider": "csi",
     "frequency": "daily"
    },
@@ -2816,8 +4077,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2834,8 +4095,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2764,
+    "last": "2026-12-21",
+    "count": 2765,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2844,14 +4105,14 @@
    "code": "931719.CSI",
    "name": "电池",
    "price": {
-    "last": "2026-12-18",
-    "count": 2908,
+    "last": "2026-12-21",
+    "count": 2909,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1374,
+    "last": "2026-12-21",
+    "count": 1375,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2862,8 +4123,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2880,8 +4141,8 @@
     "frequency": "quarterly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2908,
+    "last": "2026-12-21",
+    "count": 2909,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2890,26 +4151,26 @@
    "code": "399989.SZ",
    "name": "中证医疗",
    "price": {
-    "last": "2026-12-18",
-    "count": 2764,
+    "last": "2026-12-21",
+    "count": 2765,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2819,
+    "last": "2026-12-21",
+    "count": 2820,
     "provider": "csi",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2920,14 +4181,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2764,
+    "last": "2026-12-21",
+    "count": 2765,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -2936,14 +4197,14 @@
    "code": "931152.CSI",
    "name": "创新药",
    "price": {
-    "last": "2026-12-18",
-    "count": 2908,
+    "last": "2026-12-21",
+    "count": 2909,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1865,
+    "last": "2026-12-21",
+    "count": 1866,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2954,8 +4215,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -2972,8 +4233,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2908,
+    "last": "2026-12-21",
+    "count": 2909,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -2982,14 +4243,14 @@
    "code": "930743.CSI",
    "name": "生物科技",
    "price": {
-    "last": "2026-12-18",
-    "count": 3633,
+    "last": "2026-12-21",
+    "count": 3634,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2760,
+    "last": "2026-12-21",
+    "count": 2761,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3000,8 +4261,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3018,8 +4279,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3633,
+    "last": "2026-12-21",
+    "count": 3634,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -3028,26 +4289,26 @@
    "code": "399997.SZ",
    "name": "中证白酒",
    "price": {
-    "last": "2026-12-18",
-    "count": 2798,
+    "last": "2026-12-21",
+    "count": 2799,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2798,
+    "last": "2026-12-21",
+    "count": 2799,
     "provider": "csi",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3058,14 +4319,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2798,
+    "last": "2026-12-21",
+    "count": 2799,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -3074,14 +4335,14 @@
    "code": "930653.CSI",
    "name": "中证食品饮料",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2817,
+    "last": "2026-12-21",
+    "count": 2818,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3092,8 +4353,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3110,8 +4371,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -3120,26 +4381,26 @@
    "code": "399998.SZ",
    "name": "中证煤炭",
    "price": {
-    "last": "2026-12-18",
-    "count": 2798,
+    "last": "2026-12-21",
+    "count": 2799,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2798,
+    "last": "2026-12-21",
+    "count": 2799,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3150,14 +4411,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2798,
+    "last": "2026-12-21",
+    "count": 2799,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -3166,14 +4427,14 @@
    "code": "000819.SH",
    "name": "中证有色金属",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3184,8 +4445,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3202,8 +4463,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -3212,14 +4473,14 @@
    "code": "930606.CSI",
    "name": "中证钢铁",
    "price": {
-    "last": "2026-12-18",
-    "count": 4363,
+    "last": "2026-12-21",
+    "count": 4364,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2864,
+    "last": "2026-12-21",
+    "count": 2865,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3230,8 +4491,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3248,8 +4509,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 4363,
+    "last": "2026-12-21",
+    "count": 4364,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -3258,14 +4519,14 @@
    "code": "000949.SH",
    "name": "中证农业",
    "price": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3695,
+    "last": "2026-12-21",
+    "count": 3696,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3276,8 +4537,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3294,8 +4555,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5334,
+    "last": "2026-12-21",
+    "count": 5335,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -3304,14 +4565,14 @@
    "code": "399973.SZ",
    "name": "中证国防",
    "price": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2947,
+    "last": "2026-12-21",
+    "count": 2948,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3322,8 +4583,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3340,8 +4601,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2759,
+    "last": "2026-12-21",
+    "count": 2760,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -3350,14 +4611,14 @@
    "code": "931066.CSI",
    "name": "军工龙头",
    "price": {
-    "last": "2026-12-18",
-    "count": 3391,
+    "last": "2026-12-21",
+    "count": 3392,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2165,
+    "last": "2026-12-21",
+    "count": 2166,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3368,8 +4629,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3386,8 +4647,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3391,
+    "last": "2026-12-21",
+    "count": 3392,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -3396,26 +4657,26 @@
    "code": "H30269.CSI",
    "name": "红利低波",
    "price": {
-    "last": "2026-12-18",
-    "count": 5092,
+    "last": "2026-12-21",
+    "count": 5093,
     "provider": "csi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3171,
+    "last": "2026-12-21",
+    "count": 3172,
     "provider": "domestic",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3426,14 +4687,14 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5092,
+    "last": "2026-12-21",
+    "count": 5093,
     "provider": "csi",
     "frequency": "daily"
    }
@@ -3442,14 +4703,14 @@
    "code": "399809.SZ",
    "name": "保险主题",
    "price": {
-    "last": "2026-12-18",
-    "count": 2769,
+    "last": "2026-12-21",
+    "count": 2770,
     "provider": "tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 2782,
+    "last": "2026-12-21",
+    "count": 2783,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3460,8 +4721,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 45,
+    "last": "2026-12-21",
+    "count": 46,
     "provider": "domestic",
     "frequency": "daily"
    },
@@ -3478,8 +4739,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2769,
+    "last": "2026-12-21",
+    "count": 2770,
     "provider": "tencent",
     "frequency": "daily"
    }
@@ -3488,26 +4749,26 @@
    "code": "HSI.HK",
    "name": "恒生指数",
    "price": {
-    "last": "2026-12-18",
-    "count": 5414,
+    "last": "2026-12-21",
+    "count": 5415,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 55,
+    "last": "2026-12-21",
+    "count": 56,
     "provider": "supplemental",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 55,
+    "last": "2026-12-21",
+    "count": 56,
     "provider": "supplemental",
     "frequency": "daily"
    },
@@ -3518,7 +4779,7 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 369,
     "provider": "domestic",
     "frequency": "weekly"
@@ -3534,26 +4795,26 @@
    "code": "HSTECH.HK",
    "name": "恒生科技",
    "price": {
-    "last": "2026-12-18",
-    "count": 1577,
+    "last": "2026-12-21",
+    "count": 1578,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 331,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 331,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 22,
+    "last": "2026-12-21",
+    "count": 23,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -3564,7 +4825,7 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 331,
     "provider": "domestic",
     "frequency": "weekly"
@@ -3580,26 +4841,26 @@
    "code": "HSCEI.HK",
    "name": "恒生国企",
    "price": {
-    "last": "2026-12-18",
-    "count": 5412,
+    "last": "2026-12-21",
+    "count": 5413,
     "provider": "cache+tencent",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 55,
+    "last": "2026-12-21",
+    "count": 56,
     "provider": "supplemental",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 55,
+    "last": "2026-12-21",
+    "count": 56,
     "provider": "supplemental",
     "frequency": "daily"
    },
@@ -3610,7 +4871,7 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 370,
     "provider": "domestic",
     "frequency": "weekly"
@@ -3626,14 +4887,14 @@
    "code": "HSHYLV.HK",
    "name": "恒生港股通红利低波",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 35,
+    "last": "2026-12-21",
+    "count": 36,
     "provider": "supplemental",
     "frequency": "daily"
    },
@@ -3644,8 +4905,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 35,
+    "last": "2026-12-21",
+    "count": 36,
     "provider": "supplemental",
     "frequency": "daily"
    },
@@ -3672,26 +4933,26 @@
    "code": "HSSCNE.HK",
    "name": "恒生港股通新经济",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 417,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "pb": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 417,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-17",
-    "count": 4,
+    "last": "2026-12-18",
+    "count": 5,
     "provider": "domestic",
     "frequency": "single"
    },
@@ -3702,7 +4963,7 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 417,
     "provider": "domestic",
     "frequency": "weekly"
@@ -3718,8 +4979,8 @@
    "code": "HSMCHYI.HK",
    "name": "恒生港股通内地红利",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -3764,8 +5025,8 @@
    "code": "HSSCHKY.HK",
    "name": "恒生港股通红利",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -3810,8 +5071,8 @@
    "code": "HSHCI.HK",
    "name": "恒生医疗保健",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -3856,8 +5117,8 @@
    "code": "HSIDI.HK",
    "name": "恒生创新药",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -3902,8 +5163,8 @@
    "code": "HSBIO.HK",
    "name": "恒生生物科技",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -3948,8 +5209,8 @@
    "code": "HSSCSOY.HK",
    "name": "恒生港股通央企红利",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -3994,8 +5255,8 @@
    "code": "HSCSOE.HK",
    "name": "恒生中国央企",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4040,8 +5301,8 @@
    "code": "HSSSHID.HK",
    "name": "恒生沪深港创新药50",
    "price": {
-    "last": "2026-12-18",
-    "count": 1270,
+    "last": "2026-12-21",
+    "count": 1271,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4086,8 +5347,8 @@
    "code": "HSSCID.HK",
    "name": "恒生港股通创新药",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4132,8 +5393,8 @@
    "code": "HSCGSI.HK",
    "name": "恒生消费",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4178,8 +5439,8 @@
    "code": "HSIII.HK",
    "name": "恒生互联网科技",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4224,8 +5485,8 @@
    "code": "HSSCITI.HK",
    "name": "恒生港股通科技",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4270,8 +5531,8 @@
    "code": "HSSCT.HK",
    "name": "恒生港股通中国科技",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4316,8 +5577,8 @@
    "code": "HSISC.HK",
    "name": "恒指港股通",
    "price": {
-    "last": "2026-12-18",
-    "count": 1234,
+    "last": "2026-12-21",
+    "count": 1235,
     "provider": "hsi",
     "frequency": "daily"
    },
@@ -4368,20 +5629,20 @@
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-11",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "supplemental",
     "frequency": "single"
    },
    "pb": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 516,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-11",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "supplemental",
     "frequency": "single"
    },
@@ -4392,7 +5653,7 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 420,
     "provider": "domestic",
     "frequency": "weekly"
@@ -4414,20 +5675,20 @@
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-11",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "supplemental",
     "frequency": "single"
    },
    "pb": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 514,
     "provider": "domestic",
     "frequency": "weekly"
    },
    "dy": {
-    "last": "2026-12-11",
-    "count": 5,
+    "last": "2026-12-18",
+    "count": 6,
     "provider": "supplemental",
     "frequency": "single"
    },
@@ -4438,7 +5699,7 @@
     "frequency": null
    },
    "roe": {
-    "last": "2026-12-17",
+    "last": "2026-12-18",
     "count": 514,
     "provider": "domestic",
     "frequency": "weekly"
@@ -4460,8 +5721,8 @@
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-17",
-    "count": 20,
+    "last": "2026-12-18",
+    "count": 21,
     "provider": "supplemental",
     "frequency": "single"
    },
@@ -4472,8 +5733,8 @@
     "frequency": null
    },
    "dy": {
-    "last": "2026-12-17",
-    "count": 20,
+    "last": "2026-12-18",
+    "count": 21,
     "provider": "supplemental",
     "frequency": "single"
    },
@@ -4500,26 +5761,26 @@
    "code": "801010.SI",
    "name": "农林牧渔",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4536,8 +5797,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4546,26 +5807,26 @@
    "code": "801030.SI",
    "name": "基础化工",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4582,8 +5843,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4592,26 +5853,26 @@
    "code": "801040.SI",
    "name": "钢铁",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5303,
+    "last": "2026-12-21",
+    "count": 5304,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5305,
+    "last": "2026-12-21",
+    "count": 5306,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5291,
+    "last": "2026-12-21",
+    "count": 5292,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4628,8 +5889,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4638,26 +5899,26 @@
    "code": "801050.SI",
    "name": "申万有色金属",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4674,8 +5935,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4684,26 +5945,26 @@
    "code": "801080.SI",
    "name": "电子",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5303,
+    "last": "2026-12-21",
+    "count": 5304,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5305,
+    "last": "2026-12-21",
+    "count": 5306,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5292,
+    "last": "2026-12-21",
+    "count": 5293,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4720,8 +5981,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4730,26 +5991,26 @@
    "code": "801110.SI",
    "name": "家用电器",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4766,8 +6027,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4776,26 +6037,26 @@
    "code": "801120.SI",
    "name": "申万食品饮料",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4812,8 +6073,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4822,26 +6083,26 @@
    "code": "801130.SI",
    "name": "纺织服饰",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4858,8 +6119,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4868,26 +6129,26 @@
    "code": "801140.SI",
    "name": "轻工制造",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5303,
+    "last": "2026-12-21",
+    "count": 5304,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5305,
+    "last": "2026-12-21",
+    "count": 5306,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5292,
+    "last": "2026-12-21",
+    "count": 5293,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4904,8 +6165,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4914,26 +6175,26 @@
    "code": "801150.SI",
    "name": "医药生物",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5303,
+    "last": "2026-12-21",
+    "count": 5304,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5305,
+    "last": "2026-12-21",
+    "count": 5306,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5292,
+    "last": "2026-12-21",
+    "count": 5293,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4950,8 +6211,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -4960,26 +6221,26 @@
    "code": "801160.SI",
    "name": "公用事业",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -4996,8 +6257,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5006,26 +6267,26 @@
    "code": "801170.SI",
    "name": "交通运输",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5303,
+    "last": "2026-12-21",
+    "count": 5304,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5305,
+    "last": "2026-12-21",
+    "count": 5306,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5292,
+    "last": "2026-12-21",
+    "count": 5293,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5042,8 +6303,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5052,26 +6313,26 @@
    "code": "801180.SI",
    "name": "房地产",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5088,8 +6349,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5098,26 +6359,26 @@
    "code": "801200.SI",
    "name": "商贸零售",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5134,8 +6395,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5144,26 +6405,26 @@
    "code": "801210.SI",
    "name": "社会服务",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5180,8 +6441,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5190,26 +6451,26 @@
    "code": "801230.SI",
    "name": "综合",
    "price": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 5304,
+    "last": "2026-12-21",
+    "count": 5305,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 5306,
+    "last": "2026-12-21",
+    "count": 5307,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 5293,
+    "last": "2026-12-21",
+    "count": 5294,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5226,8 +6487,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 5312,
+    "last": "2026-12-21",
+    "count": 5313,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5236,26 +6497,26 @@
    "code": "801710.SI",
    "name": "建筑材料",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3096,
+    "last": "2026-12-21",
+    "count": 3097,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3098,
+    "last": "2026-12-21",
+    "count": 3099,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3089,
+    "last": "2026-12-21",
+    "count": 3090,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5272,8 +6533,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5282,26 +6543,26 @@
    "code": "801720.SI",
    "name": "建筑装饰",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3096,
+    "last": "2026-12-21",
+    "count": 3097,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3098,
+    "last": "2026-12-21",
+    "count": 3099,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3089,
+    "last": "2026-12-21",
+    "count": 3090,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5318,8 +6579,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5328,26 +6589,26 @@
    "code": "801730.SI",
    "name": "电力设备",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3097,
+    "last": "2026-12-21",
+    "count": 3098,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3090,
+    "last": "2026-12-21",
+    "count": 3091,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5364,8 +6625,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5374,26 +6635,26 @@
    "code": "801740.SI",
    "name": "国防军工",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3097,
+    "last": "2026-12-21",
+    "count": 3098,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3090,
+    "last": "2026-12-21",
+    "count": 3091,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5410,8 +6671,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5420,26 +6681,26 @@
    "code": "801750.SI",
    "name": "计算机",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3097,
+    "last": "2026-12-21",
+    "count": 3098,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3090,
+    "last": "2026-12-21",
+    "count": 3091,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5456,8 +6717,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5466,26 +6727,26 @@
    "code": "801760.SI",
    "name": "传媒",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3097,
+    "last": "2026-12-21",
+    "count": 3098,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3090,
+    "last": "2026-12-21",
+    "count": 3091,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5502,8 +6763,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5512,26 +6773,26 @@
    "code": "801770.SI",
    "name": "通信",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3097,
+    "last": "2026-12-21",
+    "count": 3098,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3090,
+    "last": "2026-12-21",
+    "count": 3091,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5548,8 +6809,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5558,26 +6819,26 @@
    "code": "801780.SI",
    "name": "银行",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3097,
+    "last": "2026-12-21",
+    "count": 3098,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3090,
+    "last": "2026-12-21",
+    "count": 3091,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5594,8 +6855,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5604,25 +6865,71 @@
    "code": "801790.SI",
    "name": "非银金融",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
+    "count": 3098,
+    "provider": "swsresearch",
+    "frequency": "daily"
+   },
+   "pb": {
+    "last": "2026-12-21",
+    "count": 3100,
+    "provider": "swsresearch",
+    "frequency": "daily"
+   },
+   "dy": {
+    "last": "2026-12-21",
+    "count": 3091,
+    "provider": "swsresearch",
+    "frequency": "daily"
+   },
+   "eps": {
+    "last": null,
+    "count": 0,
+    "provider": null,
+    "frequency": null
+   },
+   "roe": {
+    "last": null,
+    "count": 0,
+    "provider": null,
+    "frequency": null
+   },
+   "amt": {
+    "last": "2026-12-21",
+    "count": 3100,
+    "provider": "swsresearch",
+    "frequency": "daily"
+   }
+  },
+  {
+   "code": "801880.SI",
+   "name": "汽车",
+   "price": {
+    "last": "2026-12-21",
+    "count": 3100,
+    "provider": "swsresearch",
+    "frequency": "daily"
+   },
+   "pe": {
+    "last": "2026-12-21",
     "count": 3097,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 3099,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "count": 3090,
     "provider": "swsresearch",
     "frequency": "daily"
@@ -5640,54 +6947,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
-    "provider": "swsresearch",
-    "frequency": "daily"
-   }
-  },
-  {
-   "code": "801880.SI",
-   "name": "汽车",
-   "price": {
-    "last": "2026-12-18",
-    "count": 3099,
-    "provider": "swsresearch",
-    "frequency": "daily"
-   },
-   "pe": {
-    "last": "2026-12-18",
-    "count": 3096,
-    "provider": "swsresearch",
-    "frequency": "daily"
-   },
-   "pb": {
-    "last": "2026-12-18",
-    "count": 3098,
-    "provider": "swsresearch",
-    "frequency": "daily"
-   },
-   "dy": {
-    "last": "2026-12-18",
-    "count": 3089,
-    "provider": "swsresearch",
-    "frequency": "daily"
-   },
-   "eps": {
-    "last": null,
-    "count": 0,
-    "provider": null,
-    "frequency": null
-   },
-   "roe": {
-    "last": null,
-    "count": 0,
-    "provider": null,
-    "frequency": null
-   },
-   "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5696,26 +6957,26 @@
    "code": "801890.SI",
    "name": "机械设备",
    "price": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 3096,
+    "last": "2026-12-21",
+    "count": 3097,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 3098,
+    "last": "2026-12-21",
+    "count": 3099,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 3089,
+    "last": "2026-12-21",
+    "count": 3090,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5732,8 +6993,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 3099,
+    "last": "2026-12-21",
+    "count": 3100,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5742,26 +7003,26 @@
    "code": "801950.SI",
    "name": "煤炭",
    "price": {
-    "last": "2026-12-18",
-    "count": 2393,
+    "last": "2026-12-21",
+    "count": 2394,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 1203,
+    "last": "2026-12-21",
+    "count": 1204,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5778,8 +7039,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 2393,
+    "last": "2026-12-21",
+    "count": 2394,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5788,26 +7049,26 @@
    "code": "801960.SI",
    "name": "石油石化",
    "price": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 1203,
+    "last": "2026-12-21",
+    "count": 1204,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5824,8 +7085,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5834,26 +7095,26 @@
    "code": "801970.SI",
    "name": "环保",
    "price": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 1203,
+    "last": "2026-12-21",
+    "count": 1204,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5870,8 +7131,8 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    }
@@ -5880,26 +7141,26 @@
    "code": "801980.SI",
    "name": "美容护理",
    "price": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pe": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "pb": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    },
    "dy": {
-    "last": "2026-12-18",
-    "count": 1203,
+    "last": "2026-12-21",
+    "count": 1204,
     "provider": "swsresearch",
     "frequency": "daily"
    },
@@ -5916,19 +7177,19 @@
     "frequency": null
    },
    "amt": {
-    "last": "2026-12-18",
-    "count": 1205,
+    "last": "2026-12-21",
+    "count": 1206,
     "provider": "swsresearch",
     "frequency": "daily"
    }
   }
  ],
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-21",
  "previousAsOf": "2026-12-18",
- "backup": "data/refresh-backups/20261218T175145Z",
- "endedAt": "2026-12-18T18:21:49Z",
- "endedAtBeijing": "2026-12-19T02:21:49+08:00",
+ "backup": "data/refresh-backups/20261221T123326Z",
+ "endedAt": "2026-12-21T12:46:46Z",
+ "endedAtBeijing": "2026-12-21T20:46:46+08:00",
  "status": "partial",
  "exitCode": 10,
- "workDir": "data/refresh-work/20261218T175145Z"
+ "workDir": "data/refresh-work/20261221T123326Z"
 }
