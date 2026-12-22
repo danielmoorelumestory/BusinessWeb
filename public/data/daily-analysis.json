@@ -4,21 +4,21 @@
     {
       "schemaVersion": 1,
       "dataDate": "2026-12-22",
-      "fetchedAt": "2026-12-22T07:45:57.988Z",
+      "fetchedAt": "2026-12-22T15:15:48.527Z",
       "session": "closed",
       "metrics": {
-        "ztCount": null,
+        "ztCount": 32,
         "ztOpen": 28,
-        "ztSealRate": null,
-        "dtCount": null,
+        "ztSealRate": 53.3,
+        "dtCount": 22,
         "dtOpen": null,
         "dtSealRate": null,
         "volume": 14340.14,
         "upCount": null,
         "downCount": null,
-        "lbCount": null,
-        "maxBoard": null,
-        "lbRate": null,
+        "lbCount": 12,
+        "maxBoard": 4,
+        "lbRate": 14,
         "premiumOpen": 2.59,
         "premiumClose": -0.44
       },
@@ -48,8 +48,245 @@
           "change": -3.4
         }
       ],
-      "upStocks": [],
-      "ladder": [],
+      "upStocks": [
+        {
+          "code": "603360",
+          "name": "百傲化学",
+          "boards": 2
+        },
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "boards": 4
+        },
+        {
+          "code": "002482",
+          "name": "广田集团",
+          "boards": 2
+        },
+        {
+          "code": "605118",
+          "name": "力鼎光电",
+          "boards": 2
+        },
+        {
+          "code": "000736",
+          "name": "中交发展",
+          "boards": 2
+        },
+        {
+          "code": "000796",
+          "name": "凯撒旅业",
+          "boards": 3
+        },
+        {
+          "code": "000908",
+          "name": "石药景峰",
+          "boards": 1
+        },
+        {
+          "code": "603178",
+          "name": "圣龙股份",
+          "boards": 1
+        },
+        {
+          "code": "301268",
+          "name": "铭利达",
+          "boards": 1
+        },
+        {
+          "code": "603677",
+          "name": "奇精机械",
+          "boards": 1
+        },
+        {
+          "code": "003026",
+          "name": "中晶科技",
+          "boards": 1
+        },
+        {
+          "code": "603712",
+          "name": "七一二",
+          "boards": 2
+        },
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "boards": 1
+        },
+        {
+          "code": "000985",
+          "name": "大庆华科",
+          "boards": 1
+        },
+        {
+          "code": "002662",
+          "name": "峰璟股份",
+          "boards": 1
+        },
+        {
+          "code": "603352",
+          "name": "至信股份",
+          "boards": 1
+        },
+        {
+          "code": "603719",
+          "name": "良品铺子",
+          "boards": 1
+        },
+        {
+          "code": "603777",
+          "name": "来伊份",
+          "boards": 2
+        },
+        {
+          "code": "002918",
+          "name": "蒙娜丽莎",
+          "boards": 1
+        },
+        {
+          "code": "000795",
+          "name": "英洛华",
+          "boards": 1
+        },
+        {
+          "code": "002366",
+          "name": "融发核电",
+          "boards": 1
+        },
+        {
+          "code": "603069",
+          "name": "海汽集团",
+          "boards": 1
+        },
+        {
+          "code": "603696",
+          "name": "安记食品",
+          "boards": 1
+        },
+        {
+          "code": "000525",
+          "name": "红太阳",
+          "boards": 2
+        },
+        {
+          "code": "603080",
+          "name": "新疆火炬",
+          "boards": 2
+        },
+        {
+          "code": "603395",
+          "name": "红四方",
+          "boards": 1
+        },
+        {
+          "code": "001325",
+          "name": "元创股份",
+          "boards": 2
+        },
+        {
+          "code": "002642",
+          "name": "荣联科技",
+          "boards": 1
+        },
+        {
+          "code": "002406",
+          "name": "远东传动",
+          "boards": 1
+        },
+        {
+          "code": "603755",
+          "name": "日辰股份",
+          "boards": 1
+        },
+        {
+          "code": "603196",
+          "name": "璞源材料",
+          "boards": 1
+        },
+        {
+          "code": "603293",
+          "name": "埃泰克",
+          "boards": 2
+        }
+      ],
+      "ladder": [
+        {
+          "boards": 4,
+          "stocks": [
+            {
+              "code": "000573",
+              "name": "粤宏远Ａ",
+              "boards": 4
+            }
+          ]
+        },
+        {
+          "boards": 3,
+          "stocks": [
+            {
+              "code": "000796",
+              "name": "凯撒旅业",
+              "boards": 3
+            }
+          ]
+        },
+        {
+          "boards": 2,
+          "stocks": [
+            {
+              "code": "603360",
+              "name": "百傲化学",
+              "boards": 2
+            },
+            {
+              "code": "002482",
+              "name": "广田集团",
+              "boards": 2
+            },
+            {
+              "code": "605118",
+              "name": "力鼎光电",
+              "boards": 2
+            },
+            {
+              "code": "000736",
+              "name": "中交发展",
+              "boards": 2
+            },
+            {
+              "code": "603712",
+              "name": "七一二",
+              "boards": 2
+            },
+            {
+              "code": "603777",
+              "name": "来伊份",
+              "boards": 2
+            },
+            {
+              "code": "000525",
+              "name": "红太阳",
+              "boards": 2
+            },
+            {
+              "code": "603080",
+              "name": "新疆火炬",
+              "boards": 2
+            },
+            {
+              "code": "001325",
+              "name": "元创股份",
+              "boards": 2
+            },
+            {
+              "code": "603293",
+              "name": "埃泰克",
+              "boards": 2
+            }
+          ]
+        }
+      ],
       "rankings": {
         "amount": [
           {
@@ -215,9 +452,9 @@
           "id": "limitUp",
           "label": "东方财富涨停股池",
           "url": "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=10000&sort=fbt%3Aasc&date=20261222",
-          "date": null,
-          "status": "unavailable",
-          "note": "The operation was aborted due to timeout"
+          "date": "2026-12-22",
+          "status": "ready",
+          "note": ""
         },
         {
           "id": "brokenUp",
@@ -231,9 +468,9 @@
           "id": "limitDown",
           "label": "东方财富跌停股池",
           "url": "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=10000&sort=fund%3Aasc&date=20261222",
-          "date": null,
-          "status": "unavailable",
-          "note": "The operation was aborted due to timeout"
+          "date": "2026-12-22",
+          "status": "ready",
+          "note": ""
         },
         {
           "id": "amountRank",
