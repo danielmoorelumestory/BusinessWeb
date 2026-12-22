@@ -1,25 +1,25 @@
 # 指数全景刷新报告
 
 - 结果：**部分成功：验证通过并已发布，但有来源沿用旧缓存或未联网（见下表），不代表全部最新**（退出码 10）
-- 模式：online；开始 2026-12-22T12:38:12Z（北京 2026-12-22T20:38:12+08:00），结束 2026-12-22T12:52:28Z
-- 数据包 asOf：2026-12-22（上一版 2026-12-21）。**生成时间不等于数据时间**，各字段日期见下表
-- 已发布：是；备份：data/refresh-backups/20261222T123812Z；失败现场：data/refresh-work/20261222T123812Z
+- 模式：online；开始 2026-12-22T19:42:54Z（北京 2026-12-23T03:42:54+08:00），结束 2026-12-22T19:53:26Z
+- 数据包 asOf：2026-12-22（上一版 2026-12-22）。**生成时间不等于数据时间**，各字段日期见下表
+- 已发布：是；备份：data/refresh-backups/20261222T194254Z；失败现场：data/refresh-work/20261222T194254Z
 
 ## 各步骤
 
 | 步骤 | 状态 | 说明 | 秒 |
 |---|---|---|---|
-| 行情/中证 fetch_data | 成功 | 腾讯和申万行情在线刷新；中证仅刷新生产已有中证 store 的指数；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源） | 189.4 |
-| provider domestic | 成功 | 修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw）；蛋卷滚动尾点被更新尾点取代 11 列（已记入报告，非丢数据） | 474.0 |
-| provider supplemental | 部分成功 | 修订 0 个旧观测值；新字段 0；20 个请求错误（这些接口沿用上一份有效 raw） | 94.0 |
+| 行情/中证 fetch_data | 成功 | 腾讯和申万行情在线刷新；中证仅刷新生产已有中证 store 的指数；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源） | 169.0 |
+| provider domestic | 成功 | 修订 3 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw） | 290.4 |
+| provider supplemental | 部分成功 | 修订 0 个旧观测值；新字段 0；20 个请求错误（这些接口沿用上一份有效 raw） | 53.9 |
 | 原站 EPS | 失败→沿用旧缓存 | 抓取失败，保留旧 raw：Error: Page.evaluate: Error: index panel unavailable
-    at https://lishenqi.vip/:25988:21
+    at https://lishenqi.vip/:25996:21
     at async eval (eval at evaluate (:291:30), <anonymous>:9:13)
-    at async <anonymous>:317:30 | 4.1 |
-| provider constituent_fin | 成功 | 修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw） | 29.0 |
-| 最终数据包 enrich-only | 成功 | 四个 provider 缓存统一生成 | 6.0 |
-| 数据包门禁 | 成功 | 结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 9 个旧值 | 58.3 |
-| 发布 | 成功 | 原子替换 548 个文件；备份 data/refresh-backups/20261222T123812Z | 0.7 |
+    at async <anonymous>:317:30 | 5.3 |
+| provider constituent_fin | 成功 | 修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw） | 27.4 |
+| 最终数据包 enrich-only | 成功 | 四个 provider 缓存统一生成 | 7.5 |
+| 数据包门禁 | 成功 | 结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 4 个旧值 | 77.9 |
+| 发布 | 成功 | 原子替换 61 个文件；备份 data/refresh-backups/20261222T194254Z | 0.4 |
 
 ## 各指数字段真实最新日期（样本数·来源）
 
@@ -76,7 +76,7 @@
 | 931775.CSI | 全指房地产 | 2026-12-22（5336·csi） | 2026-12-22（1290·domestic） | — | 2026-12-22（47·domestic） | — | — |
 | 930697.CSI | 全指家电 | 2026-12-22（5336·csi） | 2026-12-22（2798·domestic） | — | 2026-12-22（47·domestic） | — | — |
 | H30199.CSI | 全指电力 | 2026-12-22（5334·csi） | 2026-12-22（3280·domestic） | — | 2026-12-22（47·domestic） | — | — |
-| 990001.CSI | 半导体芯片 | 2026-12-21（1655·csi） | 2026-12-22（1657·domestic） | — | 2026-12-22（47·domestic） | — | — |
+| 990001.CSI | 半导体芯片 | 2026-12-22（1656·csi） | 2026-12-22（1657·domestic） | — | 2026-12-22（47·domestic） | — | — |
 | 930651.CSI | 中证计算机 | 2026-12-22（5336·csi） | 2026-12-22（2819·domestic） | — | 2026-12-22（47·domestic） | — | — |
 | 930713.CSI | 人工智能 | 2026-12-22（3518·csi） | 2026-12-22（2779·domestic） | — | 2026-12-22（47·domestic） | — | — |
 | H30590.CSI | 机器人 | 2026-12-22（3879·csi） | 2026-12-22（2897·domestic） | — | 2026-12-22（47·domestic） | — | — |
@@ -116,9 +116,9 @@
 | HSSCITI.HK | 恒生港股通科技 | 2026-12-22（1236·hsi） | — | — | — | — | — |
 | HSSCT.HK | 恒生港股通中国科技 | 2026-12-22（1236·hsi） | — | — | — | — | — |
 | HSISC.HK | 恒指港股通 | 2026-12-22（1236·hsi） | — | — | — | — | — |
-| SPX.US | 标普500 | 2026-12-21（5530·cache+tencent） | 2026-12-18（6·supplemental） | 2026-12-21（516·domestic） | 2026-12-18（6·supplemental） | — | 2026-12-21（420·domestic） |
-| NDX.US | 纳斯达克100 | 2026-12-21（5517·tencent） | 2026-12-18（6·supplemental） | 2026-12-21（514·domestic） | 2026-12-18（6·supplemental） | — | 2026-12-21（514·domestic） |
-| DJI.US | 道琼斯工业 | 2026-12-21（5531·cache+tencent） | 2026-12-21（22·supplemental） | — | 2026-12-21（22·supplemental） | — | — |
+| SPX.US | 标普500 | 2026-12-22（5531·cache+tencent） | 2026-12-18（6·supplemental） | 2026-12-21（516·domestic） | 2026-12-18（6·supplemental） | — | 2026-12-21（420·domestic） |
+| NDX.US | 纳斯达克100 | 2026-12-22（5518·tencent） | 2026-12-18（6·supplemental） | 2026-12-21（514·domestic） | 2026-12-18（6·supplemental） | — | 2026-12-21（514·domestic） |
+| DJI.US | 道琼斯工业 | 2026-12-22（5532·cache+tencent） | 2026-12-21（22·supplemental） | — | 2026-12-21（22·supplemental） | — | — |
 | 801010.SI | 农林牧渔 | 2026-12-22（5314·swsresearch） | 2026-12-22（5306·swsresearch） | 2026-12-22（5308·swsresearch） | 2026-12-22（5295·swsresearch） | — | — |
 | 801030.SI | 基础化工 | 2026-12-22（5314·swsresearch） | 2026-12-22（5306·swsresearch） | 2026-12-22（5308·swsresearch） | 2026-12-22（5295·swsresearch） | — | — |
 | 801040.SI | 钢铁 | 2026-12-22（5314·swsresearch） | 2026-12-22（5305·swsresearch） | 2026-12-22（5307·swsresearch） | 2026-12-22（5293·swsresearch） | — | — |
@@ -153,53 +153,9 @@
 
 ## 历史修订（上游改了旧日期的值；不拒收，只列出）
 
-- 399001.SZ.turn: 4 处，如 [('2026-12-15', 1.2956, 1.2959), ('2026-12-16', 1.2864, 1.2865)]
-- 399006.SZ.turn: 5 处，如 [('2026-12-15', 1.8724, 1.8725), ('2026-12-16', 2.2057, 2.2054)]
-
-## 蛋卷滚动尾点替换（周一网格 + 最新交易日尾点；旧尾点被更新尾点取代，不是丢数据）
-
-- HSI.HK.pb: 2026-12-18=1.0028 → 新末日 2026-12-21
-- HSI.HK.roe: 2026-12-18=10.08 → 新末日 2026-12-21
-- HSCEI.HK.pb: 2026-12-18=0.871 → 新末日 2026-12-21
-- HSCEI.HK.roe: 2026-12-18=9.52 → 新末日 2026-12-21
-- HSSCNE.HK.pe: 2026-12-18=17.2592 → 新末日 2026-12-21
-- HSSCNE.HK.pb: 2026-12-18=2.0641 → 新末日 2026-12-21
-- HSSCNE.HK.roe: 2026-12-18=11.96 → 新末日 2026-12-21
-- SPX.US.pb: 2026-12-18=5.0619 → 新末日 2026-12-21
-- SPX.US.roe: 2026-12-18=22.86 → 新末日 2026-12-21
-- NDX.US.pb: 2026-12-18=7.9266 → 新末日 2026-12-21
-- NDX.US.roe: 2026-12-18=31.62 → 新末日 2026-12-21
-
-## 最早端裁剪（上游滚动窗口，新样本≥原 90%）
-
-- 399001.SZ.pe 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399001.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399006.SZ.pe 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399006.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000016.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000300.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000905.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000852.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000903.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000922.CSI.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000932.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399967.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399975.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399986.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399971.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000827.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000989.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000991.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 000993.SH.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399989.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399989.SZ.roe 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399997.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- 399998.SZ.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- H30269.CSI.pb 最早端裁掉 2 个（2016-12-21~2016-12-26）
-- HSI.HK.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）
-- HSCEI.HK.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）
-- SPX.US.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）
-- NDX.US.pb 最早端裁掉 1 个（2016-12-19~2016-12-19）
-- NDX.US.roe 最早端裁掉 1 个（2016-12-19~2016-12-19）
+- 399001.SZ.pe: 1 处，如 [('2026-12-22', 23.2962, 23.2961)]
+- 399001.SZ.pb: 1 处，如 [('2026-12-22', 2.2165, 2.2166)]
+- 399001.SZ.turn: 1 处，如 [('2026-12-21', 1.4261, 1.426)]
+- 931079.CSI.pb: 1 处，如 [('2026-12-22', 3.7149, 3.7152)]
 
 口径：EPS 唯一来源为李神奇数据网（计算口径未核实，元/每股，每 5 个交易日取 1 点）；与 PE 来源不同、不可互相换算。
