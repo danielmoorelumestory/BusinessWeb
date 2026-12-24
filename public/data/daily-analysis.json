@@ -4,21 +4,21 @@
     {
       "schemaVersion": 1,
       "dataDate": "2026-12-24",
-      "fetchedAt": "2026-12-24T07:46:04.306Z",
+      "fetchedAt": "2026-12-24T15:02:33.746Z",
       "session": "closed",
       "metrics": {
-        "ztCount": null,
+        "ztCount": 62,
         "ztOpen": 23,
-        "ztSealRate": null,
+        "ztSealRate": 72.9,
         "dtCount": 14,
         "dtOpen": null,
         "dtSealRate": null,
         "volume": 11982.7,
         "upCount": null,
         "downCount": null,
-        "lbCount": null,
-        "maxBoard": null,
-        "lbRate": null,
+        "lbCount": 8,
+        "maxBoard": 3,
+        "lbRate": 25,
         "premiumOpen": 1.77,
         "premiumClose": 1.58
       },
@@ -48,8 +48,370 @@
           "change": 0.48
         }
       ],
-      "upStocks": [],
-      "ladder": [],
+      "upStocks": [
+        {
+          "code": "002005",
+          "name": "德豪润达",
+          "boards": 2
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "boards": 2
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "boards": 1
+        },
+        {
+          "code": "002969",
+          "name": "嘉美包装",
+          "boards": 2
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "boards": 2
+        },
+        {
+          "code": "601777",
+          "name": "千里科技",
+          "boards": 1
+        },
+        {
+          "code": "600293",
+          "name": "三峡新材",
+          "boards": 1
+        },
+        {
+          "code": "603284",
+          "name": "林平发展",
+          "boards": 1
+        },
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "boards": 3
+        },
+        {
+          "code": "603106",
+          "name": "恒银科技",
+          "boards": 1
+        },
+        {
+          "code": "001326",
+          "name": "联域股份",
+          "boards": 1
+        },
+        {
+          "code": "002903",
+          "name": "宇环数控",
+          "boards": 1
+        },
+        {
+          "code": "603348",
+          "name": "文灿股份",
+          "boards": 1
+        },
+        {
+          "code": "002292",
+          "name": "奥飞娱乐",
+          "boards": 1
+        },
+        {
+          "code": "603122",
+          "name": "合富中国",
+          "boards": 2
+        },
+        {
+          "code": "000837",
+          "name": "秦川机床",
+          "boards": 1
+        },
+        {
+          "code": "002347",
+          "name": "泰尔股份",
+          "boards": 1
+        },
+        {
+          "code": "603926",
+          "name": "铁流股份",
+          "boards": 1
+        },
+        {
+          "code": "003040",
+          "name": "楚天龙",
+          "boards": 1
+        },
+        {
+          "code": "000026",
+          "name": "飞亚达",
+          "boards": 1
+        },
+        {
+          "code": "002708",
+          "name": "光洋股份",
+          "boards": 1
+        },
+        {
+          "code": "603028",
+          "name": "赛福天",
+          "boards": 1
+        },
+        {
+          "code": "603626",
+          "name": "科森科技",
+          "boards": 1
+        },
+        {
+          "code": "001339",
+          "name": "智微智能",
+          "boards": 1
+        },
+        {
+          "code": "301119",
+          "name": "正强股份",
+          "boards": 1
+        },
+        {
+          "code": "002472",
+          "name": "双环传动",
+          "boards": 1
+        },
+        {
+          "code": "603270",
+          "name": "金帝股份",
+          "boards": 1
+        },
+        {
+          "code": "002126",
+          "name": "银轮股份",
+          "boards": 1
+        },
+        {
+          "code": "603337",
+          "name": "杰克科技",
+          "boards": 1
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "boards": 2
+        },
+        {
+          "code": "002164",
+          "name": "宁波东力",
+          "boards": 1
+        },
+        {
+          "code": "603755",
+          "name": "日辰股份",
+          "boards": 1
+        },
+        {
+          "code": "301261",
+          "name": "恒工精密",
+          "boards": 1
+        },
+        {
+          "code": "600114",
+          "name": "东睦股份",
+          "boards": 1
+        },
+        {
+          "code": "600721",
+          "name": "百花医药",
+          "boards": 1
+        },
+        {
+          "code": "301550",
+          "name": "斯菱智驱",
+          "boards": 1
+        },
+        {
+          "code": "002979",
+          "name": "雷赛智能",
+          "boards": 1
+        },
+        {
+          "code": "002870",
+          "name": "香山股份",
+          "boards": 1
+        },
+        {
+          "code": "603976",
+          "name": "正川股份",
+          "boards": 1
+        },
+        {
+          "code": "603915",
+          "name": "国茂股份",
+          "boards": 1
+        },
+        {
+          "code": "603009",
+          "name": "北特科技",
+          "boards": 1
+        },
+        {
+          "code": "000700",
+          "name": "模塑科技",
+          "boards": 1
+        },
+        {
+          "code": "603112",
+          "name": "华翔股份",
+          "boards": 1
+        },
+        {
+          "code": "301160",
+          "name": "翔楼新材",
+          "boards": 1
+        },
+        {
+          "code": "000985",
+          "name": "大庆华科",
+          "boards": 1
+        },
+        {
+          "code": "600376",
+          "name": "首开股份",
+          "boards": 1
+        },
+        {
+          "code": "603135",
+          "name": "中重科技",
+          "boards": 1
+        },
+        {
+          "code": "002681",
+          "name": "奋达科技",
+          "boards": 1
+        },
+        {
+          "code": "605288",
+          "name": "凯迪股份",
+          "boards": 1
+        },
+        {
+          "code": "003033",
+          "name": "征和工业",
+          "boards": 1
+        },
+        {
+          "code": "603113",
+          "name": "金能科技",
+          "boards": 1
+        },
+        {
+          "code": "603580",
+          "name": "艾艾精工",
+          "boards": 1
+        },
+        {
+          "code": "600579",
+          "name": "中化装备",
+          "boards": 1
+        },
+        {
+          "code": "002232",
+          "name": "启明信息",
+          "boards": 1
+        },
+        {
+          "code": "002172",
+          "name": "澳洋健康",
+          "boards": 1
+        },
+        {
+          "code": "002724",
+          "name": "海洋王",
+          "boards": 1
+        },
+        {
+          "code": "000628",
+          "name": "高新发展",
+          "boards": 1
+        },
+        {
+          "code": "603662",
+          "name": "柯力传感",
+          "boards": 1
+        },
+        {
+          "code": "688265",
+          "name": "南模生物",
+          "boards": 1
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "boards": 2
+        },
+        {
+          "code": "600571",
+          "name": "信雅达",
+          "boards": 1
+        },
+        {
+          "code": "002872",
+          "name": "天圣制药",
+          "boards": 1
+        }
+      ],
+      "ladder": [
+        {
+          "boards": 3,
+          "stocks": [
+            {
+              "code": "002101",
+              "name": "广东鸿图",
+              "boards": 3
+            }
+          ]
+        },
+        {
+          "boards": 2,
+          "stocks": [
+            {
+              "code": "002005",
+              "name": "德豪润达",
+              "boards": 2
+            },
+            {
+              "code": "002104",
+              "name": "恒宝股份",
+              "boards": 2
+            },
+            {
+              "code": "002969",
+              "name": "嘉美包装",
+              "boards": 2
+            },
+            {
+              "code": "603221",
+              "name": "爱丽家居",
+              "boards": 2
+            },
+            {
+              "code": "603122",
+              "name": "合富中国",
+              "boards": 2
+            },
+            {
+              "code": "002017",
+              "name": "东信和平",
+              "boards": 2
+            },
+            {
+              "code": "002086",
+              "name": "东方海洋",
+              "boards": 2
+            }
+          ]
+        }
+      ],
       "rankings": {
         "amount": [
           {
@@ -157,8 +519,50 @@
         ]
       },
       "flows": {
-        "inflow": [],
-        "outflow": []
+        "inflow": [
+          {
+            "name": "机械行业",
+            "amount": 53.71
+          },
+          {
+            "name": "汽车制造",
+            "amount": 46.01
+          },
+          {
+            "name": "电子信息",
+            "amount": 30.33
+          },
+          {
+            "name": "电子器件",
+            "amount": 13.34
+          },
+          {
+            "name": "仪器仪表",
+            "amount": 10.58
+          }
+        ],
+        "outflow": [
+          {
+            "name": "家电行业",
+            "amount": -10.66
+          },
+          {
+            "name": "有色金属",
+            "amount": -9.19
+          },
+          {
+            "name": "酿酒行业",
+            "amount": -7.29
+          },
+          {
+            "name": "纺织行业",
+            "amount": -7.16
+          },
+          {
+            "name": "农药化肥",
+            "amount": -5.42
+          }
+        ]
       },
       "sources": [
         {
@@ -173,9 +577,9 @@
           "id": "limitUp",
           "label": "东方财富涨停股池",
           "url": "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=10000&sort=fbt%3Aasc&date=20261224",
-          "date": null,
-          "status": "unavailable",
-          "note": "The operation was aborted due to timeout"
+          "date": "2026-12-24",
+          "status": "ready",
+          "note": ""
         },
         {
           "id": "brokenUp",
@@ -214,8 +618,8 @@
           "label": "新浪行业资金流",
           "url": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/MoneyFlow.ssl_bkzj_bk?paixu=op%2Fturnover&fenlei=0",
           "date": null,
-          "status": "unavailable",
-          "note": "The operation was aborted due to timeout"
+          "status": "undated",
+          "note": "源未标注交易日期；仅代表本次获取的行业资金流快照，非主力净流入口径"
         },
         {
           "id": "premium",
