@@ -1,7 +1,7 @@
 {
  "provider": "supplemental",
- "retrievedAt": "2026-12-24T12:53:32Z",
- "builtAt": "2026-12-24T12:54:54Z",
+ "retrievedAt": "2026-12-24T19:18:10Z",
+ "builtAt": "2026-12-24T19:19:16Z",
  "asOf": "2026-12-24",
  "series": {
   "000001.SH": {
@@ -10141,7 +10141,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       568.26,
@@ -10201,7 +10202,8 @@
       690.43,
       585.7,
       522.63,
-      649.56
+      649.56,
+      272.86
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -10214,9 +10216,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -10627,7 +10627,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       267.78,
@@ -10687,7 +10688,8 @@
       566.22,
       571.78,
       502.92,
-      578.72
+      578.72,
+      258.66
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -10700,9 +10702,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -11275,7 +11275,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       378.46,
@@ -11335,7 +11336,8 @@
       622.86,
       622.53,
       521.54,
-      675.01
+      675.01,
+      281.02
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -11348,9 +11350,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -11901,7 +11901,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       138.44,
@@ -11941,7 +11942,8 @@
       102.89,
       79.89,
       79.46,
-      102.96
+      102.96,
+      41.36
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -11954,9 +11956,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -12229,7 +12229,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       442.1,
@@ -12269,7 +12270,8 @@
       472.68,
       515.84,
       426.44,
-      520.16
+      520.16,
+      223.84
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12282,9 +12284,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -12557,7 +12557,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       299.81,
@@ -12597,7 +12598,8 @@
       229.21,
       181.18,
       173.39,
-      215.84
+      215.84,
+      92.62
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12610,9 +12612,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -12885,7 +12885,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       251.88,
@@ -12925,7 +12926,8 @@
       228.0,
       163.72,
       151.52,
-      189.89
+      189.89,
+      85.2
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -12938,9 +12940,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -13213,7 +13213,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       113.93,
@@ -13253,7 +13254,8 @@
       119.56,
       117.92,
       101.59,
-      89.39
+      89.39,
+      57.15
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -13266,9 +13268,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -13541,7 +13541,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       54.46,
@@ -13581,7 +13582,8 @@
       65.05,
       47.89,
       44.91,
-      48.28
+      48.28,
+      28.51
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -13594,9 +13596,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -13869,7 +13869,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       88.98,
@@ -13909,7 +13910,8 @@
       102.46,
       104.33,
       88.1,
-      65.9
+      65.9,
+      46.44
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -13922,9 +13924,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -14197,7 +14197,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       158.82,
@@ -14237,7 +14238,8 @@
       136.94,
       102.06,
       98.27,
-      111.56
+      111.56,
+      52.7
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -14250,9 +14252,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -14525,7 +14525,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       271.95,
@@ -14565,7 +14566,8 @@
       193.48,
       170.81,
       181.79,
-      197.06
+      197.06,
+      86.8
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -14578,9 +14580,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -15006,7 +15006,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       54.46,
@@ -15046,7 +15047,8 @@
       65.05,
       47.89,
       44.91,
-      48.28
+      48.28,
+      28.51
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -15059,9 +15061,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -15334,7 +15334,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       71.99,
@@ -15374,7 +15375,8 @@
       82.9,
       67.83,
       57.36,
-      45.94
+      45.94,
+      23.75
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -15387,9 +15389,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -15662,7 +15662,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       321.71,
@@ -15702,7 +15703,8 @@
       348.99,
       413.75,
       313.44,
-      432.76
+      432.76,
+      183.83
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -15715,9 +15717,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -15990,7 +15990,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       413.64,
@@ -16030,7 +16031,8 @@
       436.25,
       483.36,
       409.88,
-      497.57
+      497.57,
+      215.68
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -16043,9 +16045,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -16318,7 +16318,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       410.52,
@@ -16358,7 +16359,8 @@
       433.07,
       493.29,
       416.15,
-      501.16
+      501.16,
+      217.58
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -16371,9 +16373,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -16646,7 +16646,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "v": [
       769.35,
@@ -16686,7 +16687,8 @@
       664.56,
       575.8,
       512.38,
-      635.71
+      635.71,
+      264.95
      ],
      "source": {
       "label": "恒生指数公司官网 × 欧洲央行参考汇率（派生换算）",
@@ -16699,9 +16701,7 @@
        "page": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
        "formula": "CNY_per_HKD = rate(CNY)/rate(HKD), both per 1 EUR",
        "referenceTime": "约 14:10 CET（ECB 每日参考时点）",
-       "unmatchedDates": [
-        "2026-12-24"
-       ]
+       "unmatchedDates": []
       }
      },
      "frequency": "daily",
@@ -28192,7 +28192,7 @@
    },
    "componentNum": {
     "value": 101,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "source": {
      "label": "Nasdaq Global Indexes 官方指数页",
      "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX",
@@ -30936,12 +30936,17 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -30951,7 +30956,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -30961,17 +30966,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -30986,12 +30986,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31006,27 +31011,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31036,12 +31021,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31051,22 +31041,37 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31077,11 +31082,6 @@
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31097,8 +31097,8 @@
  ],
  "mode": "online",
  "lastOnline": {
-  "retrievedAt": "2026-12-24T12:53:32Z",
-  "finishedAt": "2026-12-24T12:54:52Z",
+  "retrievedAt": "2026-12-24T19:18:10Z",
+  "finishedAt": "2026-12-24T19:19:14Z",
   "errorCount": 33
  }
 }

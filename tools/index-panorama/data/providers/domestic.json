@@ -1,6 +1,6 @@
 {
  "provider": "domestic",
- "retrievedAt": "2026-12-24T12:53:32Z",
+ "retrievedAt": "2026-12-24T19:18:10Z",
  "asOf": "2026-12-24",
  "offline": false,
  "series": {
@@ -311542,7 +311542,7 @@
       3.7874,
       3.7754,
       3.9441,
-      3.5869
+      3.5864
      ],
      "source": {
       "label": "蛋卷基金指数估值",
