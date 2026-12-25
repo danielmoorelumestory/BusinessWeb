@@ -1,7 +1,7 @@
 {
  "provider": "supplemental",
- "retrievedAt": "2026-12-25T12:41:21Z",
- "builtAt": "2026-12-25T12:42:12Z",
+ "retrievedAt": "2026-12-25T19:06:17Z",
+ "builtAt": "2026-12-25T19:07:00Z",
  "asOf": "2026-12-25",
  "series": {
   "000001.SH": {
@@ -31112,12 +31112,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31137,17 +31137,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31157,7 +31152,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31167,17 +31162,22 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31197,12 +31197,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31212,7 +31212,17 @@
   },
   {
    "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31227,7 +31237,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31237,17 +31247,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -31273,8 +31273,8 @@
  ],
  "mode": "online",
  "lastOnline": {
-  "retrievedAt": "2026-12-25T12:41:21Z",
-  "finishedAt": "2026-12-25T12:42:09Z",
+  "retrievedAt": "2026-12-25T19:06:17Z",
+  "finishedAt": "2026-12-25T19:06:59Z",
   "errorCount": 33
  }
 }

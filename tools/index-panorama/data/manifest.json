@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:42:51Z",
+ "generatedAt": "2026-12-25T19:07:39Z",
  "mode": "enrich-only",
  "networkAllowed": false,
  "args": {
@@ -11,7 +11,7 @@
   "providers": "domestic,supplemental,original_eps,constituent_fin",
   "no_csi": false,
   "workers": 4,
-  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261225T123404Z/app/reports/round2-coverage.json"
+  "coverage_report": "/home/runner/work/BusinessWeb/BusinessWeb/tools/index-panorama/data/refresh-work/20261225T185831Z/app/reports/round2-coverage.json"
  },
  "indices": {
   "000001.SH": {
@@ -273,14 +273,14 @@
      "last": "2026-12-24"
     },
     "amt": {
-     "count": 5338,
+     "count": 5339,
      "first": "2005-01-04",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "turn": {
-     "count": 2443,
+     "count": 2444,
      "first": "2016-12-05",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "eps": {
      "count": 1067,
@@ -298,9 +298,9 @@
      "last": null
     },
     "volume": {
-     "count": 5338,
+     "count": 5339,
      "first": "2005-01-04",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "np": {
      "count": 0,
@@ -355,9 +355,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 5338,
+     "count": 5339,
      "first": "2005-01-04",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "turn": {
      "status": "ok",
@@ -365,9 +365,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2443,
+     "count": 2444,
      "first": "2016-12-05",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "eps": {
      "status": "ok",
@@ -405,9 +405,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 5338,
+     "count": 5339,
      "first": "2005-01-04",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "np": {
      "status": "unavailable",
@@ -492,14 +492,14 @@
      "last": "2026-12-24"
     },
     "amt": {
-     "count": 4024,
+     "count": 4025,
      "first": "2010-06-01",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "turn": {
-     "count": 2443,
+     "count": 2444,
      "first": "2016-12-05",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "eps": {
      "count": 804,
@@ -517,9 +517,9 @@
      "last": null
     },
     "volume": {
-     "count": 4024,
+     "count": 4025,
      "first": "2010-06-01",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "np": {
      "count": 0,
@@ -574,9 +574,9 @@
      "frequency": "daily",
      "unit": "亿元",
      "reason": "",
-     "count": 4024,
+     "count": 4025,
      "first": "2010-06-01",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "turn": {
      "status": "ok",
@@ -584,9 +584,9 @@
      "frequency": "daily",
      "unit": "%",
      "reason": "",
-     "count": 2443,
+     "count": 2444,
      "first": "2016-12-05",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "eps": {
      "status": "ok",
@@ -624,9 +624,9 @@
      "frequency": "daily",
      "unit": "股",
      "reason": "",
-     "count": 4024,
+     "count": 4025,
      "first": "2010-06-01",
-     "last": "2026-12-24"
+     "last": "2026-12-25"
     },
     "np": {
      "status": "unavailable",
@@ -26969,7 +26969,7 @@
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
-   "retrievedAt": "2026-12-25T12:41:21Z",
+   "retrievedAt": "2026-12-25T19:06:16Z",
    "codes": 110,
    "okFields": 197,
    "errors": [],
@@ -26979,39 +26979,39 @@
   "supplemental": {
    "status": "ok",
    "path": "data/providers/supplemental.json",
-   "retrievedAt": "2026-12-25T12:41:21Z",
+   "retrievedAt": "2026-12-25T19:06:17Z",
    "codes": 125,
    "okFields": 102,
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_pe/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}",
@@ -27033,7 +27033,7 @@
   "constituent_fin": {
    "status": "ok",
    "path": "data/providers/constituent_fin.json",
-   "retrievedAt": "2026-12-25T12:42:51Z",
+   "retrievedAt": "2026-12-25T19:07:39Z",
    "codes": 1,
    "okFields": 2,
    "errors": [],
@@ -27042,7 +27042,7 @@
   }
  },
  "asOf": "2026-12-25",
- "bundleBytes": 43887364,
+ "bundleBytes": 43887390,
  "globalWarnings": [
   "点位最新 2026-12-25（腾讯证券）；估值最新 PE 2026-12-25，PB 2026-12-25，DY 2026-12-25；各字段日期独立，不视为同日",
   "bps 尚无任何指数有可靠数据，为 null，可用 CSV 导入补充",

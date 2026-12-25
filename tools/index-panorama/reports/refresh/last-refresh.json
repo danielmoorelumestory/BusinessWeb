@@ -1,629 +1,64 @@
 {
- "startedAt": "2026-12-25T12:34:04Z",
- "startedAtBeijing": "2026-12-25T20:34:04+08:00",
+ "startedAt": "2026-12-25T18:58:31Z",
+ "startedAtBeijing": "2026-12-26T02:58:31+08:00",
  "mode": "online",
  "steps": [
   {
    "name": "行情/中证 fetch_data",
    "status": "ok",
    "detail": "腾讯和申万行情在线刷新；中证仅刷新生产已有中证 store 的指数；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源）",
-   "seconds": 169.6
+   "seconds": 176.4
   },
   {
    "name": "provider domestic",
    "status": "ok",
-   "detail": "修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw）；蛋卷滚动尾点被更新尾点取代 62 列（已记入报告，非丢数据）",
-   "seconds": 266.6,
-   "headTrim": [
-    "HSI.HK.pb 裁头 2",
-    "HSCEI.HK.pb 裁头 2",
-    "SPX.US.pb 裁头 2",
-    "NDX.US.pb 裁头 2",
-    "NDX.US.roe 裁头 2"
-   ],
-   "tailReplaced": [
-    {
-     "code": "399001.SZ",
-     "field": "pe",
-     "replaced": [
-      "2026-12-24",
-      23.0154
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399001.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      2.1896
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399001.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      9.51
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399006.SZ",
-     "field": "pe",
-     "replaced": [
-      "2026-12-24",
-      25.9658
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399006.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      3.7236
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399006.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      14.34
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000688.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      7.1551
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000688.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      17.37
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000016.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.286
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000016.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      10.83
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000300.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.3601
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000300.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      10.38
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000905.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.88
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000905.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      7.37
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000852.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.9017
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000852.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      5.4
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000903.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.7599
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000903.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      11.81
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000922.CSI",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      0.8882
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000922.CSI",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      9.77
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000932.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      4.0031
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000932.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      13.88
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399967.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      2.8304
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399967.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      5.5
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399975.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.0828
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399975.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      9.29
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399986.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      0.739
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399986.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      9.52
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399971.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      2.0243
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399971.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      6.09
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000827.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.9701
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000827.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      8.07
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000989.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      2.0053
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000989.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      9.01
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000991.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      2.8714
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000991.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      10.09
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000993.SH",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      4.5996
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "000993.SH",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      13.07
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "931079.CSI",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      3.5864
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "931079.CSI",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      16.23
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399989.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      3.4222
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399989.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      12.35
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399997.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      4.7422
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399997.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      19.77
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399998.SZ",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      1.8493
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "399998.SZ",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      10.19
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "H30269.CSI",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      0.8732
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "H30269.CSI",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      9.61
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "HSI.HK",
-     "field": "pb",
-     "replaced": [
-      "2026-12-23",
-      1.0301
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "HSI.HK",
-     "field": "roe",
-     "replaced": [
-      "2026-12-23",
-      10.08
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "HSTECH.HK",
-     "field": "pe",
-     "replaced": [
-      "2026-12-24",
-      17.3274
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "HSTECH.HK",
-     "field": "pb",
-     "replaced": [
-      "2026-12-24",
-      2.0124
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "HSTECH.HK",
-     "field": "roe",
-     "replaced": [
-      "2026-12-24",
-      11.61
-     ],
-     "newLast": "2026-12-25"
-    },
-    {
-     "code": "HSCEI.HK",
-     "field": "pb",
-     "replaced": [
-      "2026-12-23",
-      0.8966
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "HSCEI.HK",
-     "field": "roe",
-     "replaced": [
-      "2026-12-23",
-      9.52
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "HSSCNE.HK",
-     "field": "pe",
-     "replaced": [
-      "2026-12-23",
-      17.6705
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "HSSCNE.HK",
-     "field": "pb",
-     "replaced": [
-      "2026-12-23",
-      2.1133
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "HSSCNE.HK",
-     "field": "roe",
-     "replaced": [
-      "2026-12-23",
-      11.96
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "SPX.US",
-     "field": "pb",
-     "replaced": [
-      "2026-12-23",
-      5.1319
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "SPX.US",
-     "field": "roe",
-     "replaced": [
-      "2026-12-23",
-      22.93
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "NDX.US",
-     "field": "pb",
-     "replaced": [
-      "2026-12-23",
-      8.2987
-     ],
-     "newLast": "2026-12-24"
-    },
-    {
-     "code": "NDX.US",
-     "field": "roe",
-     "replaced": [
-      "2026-12-23",
-      29.17
-     ],
-     "newLast": "2026-12-24"
-    }
-   ],
+   "detail": "修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw）",
+   "seconds": 288.7,
+   "headTrim": [],
+   "tailReplaced": [],
    "errors": []
   },
   {
    "name": "provider supplemental",
    "status": "partial",
    "detail": "修订 0 个旧观测值；新字段 0；20 个请求错误（这些接口沿用上一份有效 raw）",
-   "seconds": 50.5,
+   "seconds": 43.7,
    "headTrim": [],
    "tailReplaced": [],
    "errors": [
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801040\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801050\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801080\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801120\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}"
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}"
    ]
   },
   {
    "name": "原站 EPS",
    "status": "fallback",
-   "detail": "抓取失败，保留旧 raw：Error: Page.evaluate: Error: index panel unavailable\n    at https://lishenqi.vip/:26060:21\n    at async eval (eval at evaluate (:291:30), <anonymous>:9:13)\n    at async <anonymous>:317:30",
-   "seconds": 4.4
+   "detail": "抓取失败，保留旧 raw：Error: Page.evaluate: Error: index panel unavailable\n    at https://lishenqi.vip/:26216:21\n    at async eval (eval at evaluate (:291:30), <anonymous>:9:13)\n    at async <anonymous>:317:30",
+   "seconds": 6.7
   },
   {
    "name": "provider constituent_fin",
    "status": "ok",
    "detail": "修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw）",
-   "seconds": 34.4,
+   "seconds": 32.4,
    "headTrim": [],
    "tailReplaced": [],
    "errors": []
@@ -632,699 +67,81 @@
    "name": "最终数据包 enrich-only",
    "status": "ok",
    "detail": "四个 provider 缓存统一生成",
-   "seconds": 10.0
+   "seconds": 6.5
   },
   {
    "name": "数据包门禁",
    "status": "ok",
-   "detail": "结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 9 个旧值",
-   "seconds": 101.2
+   "detail": "结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 0 个旧值",
+   "seconds": 67.5
   },
   {
    "name": "发布",
    "status": "ok",
-   "detail": "原子替换 513 个文件；备份 data/refresh-backups/20261225T123404Z",
-   "seconds": 0.5,
+   "detail": "原子替换 53 个文件；备份 data/refresh-backups/20261225T185831Z",
+   "seconds": 0.2,
    "files": [
     "data/manifest.json",
     "data/providers/constituent_fin.json",
-    "data/providers/constituent_fin_raw/stocks.json",
     "data/providers/domestic.json",
-    "data/providers/domestic_raw/accum_dy_csi_000001.json",
-    "data/providers/domestic_raw/accum_dy_csi_000009.json",
-    "data/providers/domestic_raw/accum_dy_csi_000010.json",
-    "data/providers/domestic_raw/accum_dy_csi_000016.json",
-    "data/providers/domestic_raw/accum_dy_csi_000300.json",
-    "data/providers/domestic_raw/accum_dy_csi_000510.json",
-    "data/providers/domestic_raw/accum_dy_csi_000680.json",
-    "data/providers/domestic_raw/accum_dy_csi_000688.json",
-    "data/providers/domestic_raw/accum_dy_csi_000698.json",
-    "data/providers/domestic_raw/accum_dy_csi_000819.json",
-    "data/providers/domestic_raw/accum_dy_csi_000827.json",
-    "data/providers/domestic_raw/accum_dy_csi_000852.json",
-    "data/providers/domestic_raw/accum_dy_csi_000903.json",
-    "data/providers/domestic_raw/accum_dy_csi_000904.json",
-    "data/providers/domestic_raw/accum_dy_csi_000905.json",
-    "data/providers/domestic_raw/accum_dy_csi_000906.json",
-    "data/providers/domestic_raw/accum_dy_csi_000922.json",
-    "data/providers/domestic_raw/accum_dy_csi_000932.json",
-    "data/providers/domestic_raw/accum_dy_csi_000949.json",
-    "data/providers/domestic_raw/accum_dy_csi_000985.json",
-    "data/providers/domestic_raw/accum_dy_csi_000986.json",
-    "data/providers/domestic_raw/accum_dy_csi_000987.json",
-    "data/providers/domestic_raw/accum_dy_csi_000988.json",
-    "data/providers/domestic_raw/accum_dy_csi_000989.json",
-    "data/providers/domestic_raw/accum_dy_csi_000990.json",
-    "data/providers/domestic_raw/accum_dy_csi_000991.json",
-    "data/providers/domestic_raw/accum_dy_csi_000992.json",
-    "data/providers/domestic_raw/accum_dy_csi_000993.json",
-    "data/providers/domestic_raw/accum_dy_csi_000994.json",
-    "data/providers/domestic_raw/accum_dy_csi_000995.json",
-    "data/providers/domestic_raw/accum_dy_csi_399809.json",
-    "data/providers/domestic_raw/accum_dy_csi_399967.json",
-    "data/providers/domestic_raw/accum_dy_csi_399971.json",
-    "data/providers/domestic_raw/accum_dy_csi_399973.json",
-    "data/providers/domestic_raw/accum_dy_csi_399975.json",
-    "data/providers/domestic_raw/accum_dy_csi_399976.json",
-    "data/providers/domestic_raw/accum_dy_csi_399986.json",
-    "data/providers/domestic_raw/accum_dy_csi_399989.json",
-    "data/providers/domestic_raw/accum_dy_csi_399997.json",
-    "data/providers/domestic_raw/accum_dy_csi_399998.json",
-    "data/providers/domestic_raw/accum_dy_csi_930050.json",
-    "data/providers/domestic_raw/accum_dy_csi_930606.json",
-    "data/providers/domestic_raw/accum_dy_csi_930651.json",
-    "data/providers/domestic_raw/accum_dy_csi_930653.json",
-    "data/providers/domestic_raw/accum_dy_csi_930697.json",
-    "data/providers/domestic_raw/accum_dy_csi_930713.json",
-    "data/providers/domestic_raw/accum_dy_csi_930743.json",
-    "data/providers/domestic_raw/accum_dy_csi_931066.json",
-    "data/providers/domestic_raw/accum_dy_csi_931079.json",
-    "data/providers/domestic_raw/accum_dy_csi_931151.json",
-    "data/providers/domestic_raw/accum_dy_csi_931152.json",
-    "data/providers/domestic_raw/accum_dy_csi_931160.json",
-    "data/providers/domestic_raw/accum_dy_csi_931643.json",
-    "data/providers/domestic_raw/accum_dy_csi_931719.json",
-    "data/providers/domestic_raw/accum_dy_csi_931775.json",
-    "data/providers/domestic_raw/accum_dy_csi_932000.json",
-    "…"
+    "data/providers/domestic_raw/cnindex_daily_399303.json",
+    "data/providers/domestic_raw/cnindex_daily_399673.json",
+    "data/providers/domestic_raw/cnindex_daily_399850.json",
+    "data/providers/domestic_raw/dj_detail_HKHSSCNE.json",
+    "data/providers/domestic_raw/dj_detail_SZ399001.json",
+    "data/providers/domestic_raw/dj_detail_SZ399006.json",
+    "data/providers/supplemental.json",
+    "data/providers/supplemental_raw/_last_online.json",
+    "data/providers/supplemental_raw/cnindex/399001_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399004_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399005_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399006_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399101_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399106_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399303_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399330_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399673_2026-12-24.json",
+    "data/providers/supplemental_raw/cnindex/399850_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsbio_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hscei_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hscgsi_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hscsoe_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hshci_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hshylv_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsi_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsidi_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsiii_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsisc_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsmchyi_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsschky_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsscid_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hssciti_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsscne_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hsscsoy_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hssct_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/cons/hssshid_2026-12-25.json",
+    "data/providers/supplemental_raw/hsi/cons/hstech_2026-12-24.json",
+    "data/providers/supplemental_raw/hsi/monthly/dy_hscei.xlsx",
+    "data/providers/supplemental_raw/hsi/monthly/dy_hsi.xlsx",
+    "data/providers/supplemental_raw/hsi/monthly/pe_hscei.xlsx",
+    "data/providers/supplemental_raw/hsi/monthly/pe_hsi.xlsx",
+    "data/providers/supplemental_raw/nasdaq/NDX_2026-12-24.json",
+    "data/providers/supplemental_raw/wsj/2026-12-24_DJI_DJT_DJU.json",
+    "data/providers/supplemental_raw/wsj/2026-12-24_INX_RIXF_RUT.json",
+    "data/store/liquidity_399001_SZ.csv",
+    "data/store/liquidity_399006_SZ.csv",
+    "data/store/turn_cni_399001_SZ.csv",
+    "data/store/turn_cni_399006_SZ.csv",
+    "reports/round2-coverage.json",
+    "data-bundle.js"
    ]
   }
  ],
  "published": true,
  "providerAsOf": "2026-12-25",
- "revisions": [
-  {
-   "code": "399001.SZ",
-   "field": "turn",
-   "count": 5,
-   "samples": [
-    [
-     "2026-12-18",
-     1.2624,
-     1.262
-    ],
-    [
-     "2026-12-21",
-     1.4258,
-     1.4255
-    ],
-    [
-     "2026-12-22",
-     1.4447,
-     1.4446
-    ]
-   ]
-  },
-  {
-   "code": "399006.SZ",
-   "field": "turn",
-   "count": 4,
-   "samples": [
-    [
-     "2026-12-21",
-     2.2004,
-     2.2011
-    ],
-    [
-     "2026-12-22",
-     2.2657,
-     2.2658
-    ],
-    [
-     "2026-12-23",
-     2.0764,
-     2.0758
-    ]
-   ]
-  }
- ],
- "headTrim": [
-  "HSI.HK.pb 最早端裁掉 2 个（2016-12-23~2016-12-28）",
-  "HSCEI.HK.pb 最早端裁掉 2 个（2016-12-23~2016-12-28）",
-  "SPX.US.pb 最早端裁掉 2 个（2016-12-23~2016-12-28）",
-  "NDX.US.pb 最早端裁掉 2 个（2016-12-23~2016-12-28）",
-  "NDX.US.roe 最早端裁掉 2 个（2016-12-23~2016-12-28）"
- ],
- "tailReplaced": [
-  {
-   "code": "399001.SZ",
-   "field": "pe",
-   "replaced": [
-    "2026-12-24",
-    23.0154
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399001.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    2.1896
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399001.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    9.51
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399006.SZ",
-   "field": "pe",
-   "replaced": [
-    "2026-12-24",
-    25.9658
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399006.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    3.7236
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399006.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    14.34
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000688.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    7.1551
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000688.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    17.37
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000016.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.286
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000016.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    10.83
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000300.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.3601
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000300.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    10.38
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000905.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.88
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000905.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    7.37
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000852.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.9017
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000852.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    5.4
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000903.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.7599
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000903.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    11.81
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000922.CSI",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    0.8882
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000922.CSI",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    9.77
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000932.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    4.0031
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000932.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    13.88
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399967.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    2.8304
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399967.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    5.5
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399975.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.0828
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399975.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    9.29
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399986.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    0.739
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399986.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    9.52
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399971.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    2.0243
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399971.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    6.09
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000827.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.9701
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000827.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    8.07
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000989.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    2.0053
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000989.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    9.01
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000991.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    2.8714
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000991.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    10.09
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000993.SH",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    4.5996
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "000993.SH",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    13.07
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "931079.CSI",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    3.5864
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "931079.CSI",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    16.23
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399989.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    3.4222
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399989.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    12.35
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399997.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    4.7422
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399997.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    19.77
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399998.SZ",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    1.8493
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "399998.SZ",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    10.19
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "H30269.CSI",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    0.8732
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "H30269.CSI",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    9.61
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "HSI.HK",
-   "field": "pb",
-   "replaced": [
-    "2026-12-23",
-    1.0301
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "HSI.HK",
-   "field": "roe",
-   "replaced": [
-    "2026-12-23",
-    10.08
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "HSTECH.HK",
-   "field": "pe",
-   "replaced": [
-    "2026-12-24",
-    17.3274
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "HSTECH.HK",
-   "field": "pb",
-   "replaced": [
-    "2026-12-24",
-    2.0124
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "HSTECH.HK",
-   "field": "roe",
-   "replaced": [
-    "2026-12-24",
-    11.61
-   ],
-   "newLast": "2026-12-25"
-  },
-  {
-   "code": "HSCEI.HK",
-   "field": "pb",
-   "replaced": [
-    "2026-12-23",
-    0.8966
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "HSCEI.HK",
-   "field": "roe",
-   "replaced": [
-    "2026-12-23",
-    9.52
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "HSSCNE.HK",
-   "field": "pe",
-   "replaced": [
-    "2026-12-23",
-    17.6705
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "HSSCNE.HK",
-   "field": "pb",
-   "replaced": [
-    "2026-12-23",
-    2.1133
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "HSSCNE.HK",
-   "field": "roe",
-   "replaced": [
-    "2026-12-23",
-    11.96
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "SPX.US",
-   "field": "pb",
-   "replaced": [
-    "2026-12-23",
-    5.1319
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "SPX.US",
-   "field": "roe",
-   "replaced": [
-    "2026-12-23",
-    22.93
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "NDX.US",
-   "field": "pb",
-   "replaced": [
-    "2026-12-23",
-    8.2987
-   ],
-   "newLast": "2026-12-24"
-  },
-  {
-   "code": "NDX.US",
-   "field": "roe",
-   "replaced": [
-    "2026-12-23",
-    29.17
-   ],
-   "newLast": "2026-12-24"
-  }
- ],
+ "revisions": [],
+ "headTrim": [],
+ "tailReplaced": [],
  "switched": [],
  "fields": [
   {
@@ -1413,8 +230,8 @@
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-24",
-    "count": 5338,
+    "last": "2026-12-25",
+    "count": 5339,
     "provider": "cnindex",
     "frequency": "daily"
    }
@@ -1459,8 +276,8 @@
     "frequency": "weekly"
    },
    "amt": {
-    "last": "2026-12-24",
-    "count": 4024,
+    "last": "2026-12-25",
+    "count": 4025,
     "provider": "cnindex",
     "frequency": "daily"
    }
@@ -7079,11 +5896,11 @@
   }
  ],
  "dataAsOf": "2026-12-25",
- "previousAsOf": "2026-12-24",
- "backup": "data/refresh-backups/20261225T123404Z",
- "endedAt": "2026-12-25T12:44:42Z",
- "endedAtBeijing": "2026-12-25T20:44:42+08:00",
+ "previousAsOf": "2026-12-25",
+ "backup": "data/refresh-backups/20261225T185831Z",
+ "endedAt": "2026-12-25T19:08:53Z",
+ "endedAtBeijing": "2026-12-26T03:08:53+08:00",
  "status": "partial",
  "exitCode": 10,
- "workDir": "data/refresh-work/20261225T123404Z"
+ "workDir": "data/refresh-work/20261225T185831Z"
 }
