@@ -1,6 +1,6 @@
 {
  "provider": "domestic",
- "retrievedAt": "2026-12-29T12:49:08Z",
+ "retrievedAt": "2026-12-29T20:38:37Z",
  "asOf": "2026-12-29",
  "offline": false,
  "series": {
@@ -423989,9 +423989,5 @@
    }
   }
  },
- "errors": [
-  "cnindex_daily_399303.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399303&startDate=2026-12-09&endDate=2026-12-29&frequency=day -> TimeoutError: The read operation timed out",
-  "cnindex_daily_399673.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399673&startDate=2026-12-09&endDate=2026-12-29&frequency=day -> TimeoutError: The read operation timed out",
-  "cnindex_daily_399850.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399850&startDate=2026-12-09&endDate=2026-12-29&frequency=day -> TimeoutError: The read operation timed out"
- ]
+ "errors": []
 }
