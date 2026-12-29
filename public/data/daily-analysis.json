@@ -4,7 +4,7 @@
     {
       "schemaVersion": 1,
       "dataDate": "2026-12-29",
-      "fetchedAt": "2026-12-29T07:45:59.403Z",
+      "fetchedAt": "2026-12-29T15:55:57.741Z",
       "session": "closed",
       "metrics": {
         "ztCount": 60,
@@ -450,11 +450,104 @@
             "turnover": 0.7
           }
         ],
-        "turnover": []
+        "turnover": [
+          {
+            "symbol": "sz301639",
+            "code": "301639",
+            "name": "C优邦科技",
+            "date": "2026-12-29",
+            "price": 51.48,
+            "change": -7.51,
+            "amount": 5.33,
+            "turnover": 43.89
+          },
+          {
+            "symbol": "sz002086",
+            "code": "002086",
+            "name": "东方海洋",
+            "date": "2026-12-29",
+            "price": 6.79,
+            "change": 6.93,
+            "amount": 42.58,
+            "turnover": 43.59
+          },
+          {
+            "symbol": "sh688651",
+            "code": "688651",
+            "name": "盛邦安全",
+            "date": "2026-12-29",
+            "price": 36.84,
+            "change": 20,
+            "amount": 6.44,
+            "turnover": 40.92
+          },
+          {
+            "symbol": "sz300386",
+            "code": "300386",
+            "name": "飞天诚信",
+            "date": "2026-12-29",
+            "price": 16.08,
+            "change": 14.78,
+            "amount": 14.36,
+            "turnover": 35.43
+          },
+          {
+            "symbol": "sz002045",
+            "code": "002045",
+            "name": "国光电器",
+            "date": "2026-12-29",
+            "price": 12.66,
+            "change": -1.33,
+            "amount": 23.61,
+            "turnover": 34.23
+          }
+        ]
       },
       "flows": {
-        "inflow": [],
-        "outflow": []
+        "inflow": [
+          {
+            "name": "电子信息",
+            "amount": 134.39
+          },
+          {
+            "name": "机械行业",
+            "amount": 40.06
+          },
+          {
+            "name": "汽车制造",
+            "amount": 25.04
+          },
+          {
+            "name": "电子器件",
+            "amount": 17.12
+          },
+          {
+            "name": "金融行业",
+            "amount": 16.86
+          }
+        ],
+        "outflow": [
+          {
+            "name": "交通运输",
+            "amount": -15.28
+          },
+          {
+            "name": "化工行业",
+            "amount": -7.87
+          },
+          {
+            "name": "电器行业",
+            "amount": -5.58
+          },
+          {
+            "name": "建筑建材",
+            "amount": -5.36
+          },
+          {
+            "name": "生物制药",
+            "amount": -5.11
+          }
+        ]
       },
       "sources": [
         {
@@ -501,17 +594,17 @@
           "id": "turnoverRank",
           "label": "新浪换手率排名 / 腾讯报价",
           "url": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=hs_a&sort=turnoverratio&asc=0&num=5&page=1",
-          "date": null,
-          "status": "unavailable",
-          "note": "Unexpected end of JSON input"
+          "date": "2026-12-29",
+          "status": "ready",
+          "note": ""
         },
         {
           "id": "flows",
           "label": "新浪行业资金流",
           "url": "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/MoneyFlow.ssl_bkzj_bk?paixu=op%2Fturnover&fenlei=0",
           "date": null,
-          "status": "unavailable",
-          "note": "The operation was aborted due to timeout"
+          "status": "undated",
+          "note": "源未标注交易日期；仅代表本次获取的行业资金流快照，非主力净流入口径"
         },
         {
           "id": "premium",
