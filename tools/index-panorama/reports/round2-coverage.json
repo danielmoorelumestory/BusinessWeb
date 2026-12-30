@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-30T12:44:24Z",
+ "generatedAt": "2026-12-30T20:02:42Z",
  "asOf": "2026-12-30",
  "mode": "enrich-only",
  "before": {
   "baseline": "reports/round2-baseline.json",
   "baselineAsOf": "2026-11-13",
-  "previousBundleGeneratedAt": "2026-12-30T12:36:10Z"
+  "previousBundleGeneratedAt": "2026-12-30T19:55:54Z"
  },
  "providers": {
   "domestic": {
    "status": "ok",
    "path": "data/providers/domestic.json",
-   "retrievedAt": "2026-12-30T12:42:21Z",
+   "retrievedAt": "2026-12-30T20:01:13Z",
    "codes": 110,
    "okFields": 197,
    "errors": [],
@@ -21,7 +21,7 @@
   "supplemental": {
    "status": "ok",
    "path": "data/providers/supplemental.json",
-   "retrievedAt": "2026-12-30T12:42:21Z",
+   "retrievedAt": "2026-12-30T20:01:13Z",
    "codes": 125,
    "okFields": 102,
    "errors": [
@@ -37,25 +37,25 @@
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801150\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801160\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801230\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801710\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801730\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801750\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
-    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801880\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801950\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801960\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
+    "{\"source\": \"csi_feature\", \"url\": \"https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980\", \"error\": \"响应无有效tradeDate/data（code=200，data.indexCode=None）\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_pe/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}",
     "{\"source\": \"hsi_monthly_xlsx\", \"url\": \"https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_dy/en_hk/hstech/hstech.xlsx\", \"error\": \"FetchError: 重定向到错误页 https://www.hsi.com.hk/errors/404/\"}"
    ],
@@ -75,7 +75,7 @@
   "constituent_fin": {
    "status": "ok",
    "path": "data/providers/constituent_fin.json",
-   "retrievedAt": "2026-12-30T12:44:24Z",
+   "retrievedAt": "2026-12-30T20:02:42Z",
    "codes": 1,
    "okFields": 2,
    "errors": [],
@@ -1043,9 +1043,9 @@
       "last": "2026-11-13"
      },
      "previousBundle": {
-      "count": 5341,
+      "count": 5342,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -1053,13 +1053,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 5341,
+      "count": 5342,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
-     "delta": 32
+     "delta": 33
     },
     "turn": {
      "before": {
@@ -1068,9 +1068,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 2446,
+      "count": 2447,
       "first": "2016-12-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -1078,13 +1078,13 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 2446,
+      "count": 2447,
       "first": "2016-12-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 2446
+     "delta": 2447
     },
     "eps": {
      "before": {
@@ -1168,9 +1168,9 @@
       "last": "2026-11-13"
      },
      "previousBundle": {
-      "count": 5341,
+      "count": 5342,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -1178,13 +1178,13 @@
       "frequency": "daily",
       "unit": "股",
       "reason": "",
-      "count": 5341,
+      "count": 5342,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
-     "delta": 32
+     "delta": 33
     },
     "np": {
      "before": {
@@ -1388,9 +1388,9 @@
       "last": "2026-11-13"
      },
      "previousBundle": {
-      "count": 4027,
+      "count": 4028,
       "first": "2010-06-01",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -1398,13 +1398,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 4027,
+      "count": 4028,
       "first": "2010-06-01",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
-     "delta": 33
+     "delta": 34
     },
     "turn": {
      "before": {
@@ -1413,9 +1413,9 @@
       "last": null
      },
      "previousBundle": {
-      "count": 2446,
+      "count": 2447,
       "first": "2016-12-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -1423,13 +1423,13 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 2446,
+      "count": 2447,
       "first": "2016-12-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 2446
+     "delta": 2447
     },
     "eps": {
      "before": {
@@ -1513,9 +1513,9 @@
       "last": "2026-11-13"
      },
      "previousBundle": {
-      "count": 4027,
+      "count": 4028,
       "first": "2010-06-01",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -1523,13 +1523,13 @@
       "frequency": "daily",
       "unit": "股",
       "reason": "",
-      "count": 4027,
+      "count": 4028,
       "first": "2010-06-01",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
-     "delta": 32
+     "delta": 33
     },
     "np": {
      "before": {
@@ -21247,14 +21247,14 @@
    "fields": {
     "price": {
      "before": {
-      "count": 2915,
+      "count": 2916,
       "first": "2014-12-31",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 2915,
+      "count": 2916,
       "first": "2014-12-31",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -21262,9 +21262,9 @@
       "frequency": "daily",
       "unit": "点",
       "reason": "",
-      "count": 2915,
+      "count": 2916,
       "first": "2014-12-31",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
@@ -21272,14 +21272,14 @@
     },
     "chg": {
      "before": {
-      "count": 2914,
+      "count": 2915,
       "first": "2015-01-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 2914,
+      "count": 2915,
       "first": "2015-01-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -21287,9 +21287,9 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 2914,
+      "count": 2915,
       "first": "2015-01-05",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
@@ -21297,14 +21297,14 @@
     },
     "pe": {
      "before": {
-      "count": 1871,
+      "count": 1872,
       "first": "2019-04-15",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 1871,
+      "count": 1872,
       "first": "2019-04-15",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -21318,7 +21318,7 @@
      },
      "filled": false,
      "lost": false,
-     "delta": 2
+     "delta": 1
     },
     "pb": {
      "before": {
@@ -21397,14 +21397,14 @@
     },
     "amt": {
      "before": {
-      "count": 2915,
+      "count": 2916,
       "first": "2014-12-31",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 2915,
+      "count": 2916,
       "first": "2014-12-31",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -21412,9 +21412,9 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 2915,
+      "count": 2916,
       "first": "2014-12-31",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
@@ -21574,7 +21574,7 @@
      "before": 50,
      "after": {
       "status": "ok",
-      "provider": "supplemental",
+      "provider": "csi",
       "date": "2026-12-30",
       "value": 50,
       "reason": "",
@@ -25552,13 +25552,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 61,
+      "count": 62,
       "first": "2026-10-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 61
+     "delta": 62
     },
     "turn": {
      "before": {
@@ -25897,13 +25897,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 61,
+      "count": 62,
       "first": "2026-10-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 61
+     "delta": 62
     },
     "turn": {
      "before": {
@@ -26242,13 +26242,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 61,
+      "count": 62,
       "first": "2026-10-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 61
+     "delta": 62
     },
     "turn": {
      "before": {
@@ -26587,13 +26587,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -26932,13 +26932,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -27277,13 +27277,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -27622,13 +27622,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -27967,13 +27967,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -28312,13 +28312,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -28657,13 +28657,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -29002,13 +29002,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -29347,13 +29347,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -30037,13 +30037,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -30382,13 +30382,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -30727,13 +30727,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -31072,13 +31072,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -31417,13 +31417,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -31762,13 +31762,13 @@
       "frequency": "daily",
       "unit": "亿元",
       "reason": "",
-      "count": 41,
+      "count": 42,
       "first": "2026-11-02",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": true,
      "lost": false,
-     "delta": 41
+     "delta": 42
     },
     "turn": {
      "before": {
@@ -31947,9 +31947,9 @@
       "last": "2026-11-13"
      },
      "previousBundle": {
-      "count": 5535,
+      "count": 5536,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -31957,24 +31957,24 @@
       "frequency": "daily",
       "unit": "点",
       "reason": "",
-      "count": 5535,
+      "count": 5536,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
-     "delta": 30
+     "delta": 31
     },
     "chg": {
      "before": {
-      "count": 5534,
+      "count": 5535,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 5534,
+      "count": 5535,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -31982,9 +31982,9 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 5534,
+      "count": 5535,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
@@ -32289,14 +32289,14 @@
    "fields": {
     "price": {
      "before": {
-      "count": 5522,
+      "count": 5523,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 5522,
+      "count": 5523,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -32304,9 +32304,9 @@
       "frequency": "daily",
       "unit": "点",
       "reason": "",
-      "count": 5522,
+      "count": 5523,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
@@ -32314,14 +32314,14 @@
     },
     "chg": {
      "before": {
-      "count": 5521,
+      "count": 5522,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 5521,
+      "count": 5522,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -32329,9 +32329,9 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 5521,
+      "count": 5522,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
@@ -32617,7 +32617,7 @@
      "after": {
       "status": "ok",
       "provider": "supplemental",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "value": 101,
       "reason": "",
       "rejected": []
@@ -32639,9 +32639,9 @@
       "last": "2026-11-13"
      },
      "previousBundle": {
-      "count": 5536,
+      "count": 5537,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -32649,24 +32649,24 @@
       "frequency": "daily",
       "unit": "点",
       "reason": "",
-      "count": 5536,
+      "count": 5537,
       "first": "2005-01-03",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
-     "delta": 30
+     "delta": 31
     },
     "chg": {
      "before": {
-      "count": 5535,
+      "count": 5536,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "previousBundle": {
-      "count": 5535,
+      "count": 5536,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "after": {
       "status": "ok",
@@ -32674,9 +32674,9 @@
       "frequency": "daily",
       "unit": "%",
       "reason": "",
-      "count": 5535,
+      "count": 5536,
       "first": "2005-01-04",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
      },
      "filled": false,
      "lost": false,
