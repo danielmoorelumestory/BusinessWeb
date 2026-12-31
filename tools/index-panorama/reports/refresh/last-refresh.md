@@ -1,124 +1,157 @@
 # 指数全景刷新报告
 
 - 结果：**部分成功：验证通过并已发布，但有来源沿用旧缓存或未联网（见下表），不代表全部最新**（退出码 10）
-- 模式：online；开始 2026-12-30T19:53:29Z（北京 2026-12-31T03:53:29+08:00），结束 2026-12-30T20:04:22Z
-- 数据包 asOf：2026-12-30（上一版 2026-12-30）。**生成时间不等于数据时间**，各字段日期见下表
-- 已发布：是；备份：data/refresh-backups/20261230T195329Z；失败现场：data/refresh-work/20261230T195329Z
+- 模式：online；开始 2026-12-31T12:32:42Z（北京 2026-12-31T20:32:42+08:00），结束 2026-12-31T12:52:52Z
+- 数据包 asOf：2026-12-31（上一版 2026-12-30）。**生成时间不等于数据时间**，各字段日期见下表
+- 已发布：是；备份：data/refresh-backups/20261231T123242Z；失败现场：data/refresh-work/20261231T123242Z
 
 ## 各步骤
 
 | 步骤 | 状态 | 说明 | 秒 |
 |---|---|---|---|
-| 行情/中证 fetch_data | 成功 | 腾讯和申万行情在线刷新；中证仅刷新生产已有中证 store 的指数；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源） | 182.1 |
-| provider domestic | 成功 | 修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw） | 282.0 |
-| provider supplemental | 部分成功 | 修订 0 个旧观测值；新字段 0；20 个请求错误（这些接口沿用上一份有效 raw） | 56.6 |
+| 行情/中证 fetch_data | 失败→沿用旧缓存 | 33 处失败已保留旧数据；丢弃生产中不存在的新中证 store ['data/store/indicator_930050_CSI.csv', 'data/store/indicator_930606_CSI.csv', 'data/store/indicator_930651_CSI.csv', 'data/store/indicator_930653_CSI.csv', 'data/store/indicator_930697_CSI.csv', 'data/store/indicator_930713_CSI.csv', 'data/store/indicator_930743_CSI.csv', 'data/store/indicator_931066_CSI.csv', 'data/store/indicator_931079_CSI.csv', 'data/store/indicator_931151_CSI.csv', 'data/store/indicator_931152_CSI.csv', 'data/store/indicator_931160_CSI.csv', 'data/store/indicator_931643_CSI.csv', 'data/store/indicator_931719_CSI.csv', 'data/store/indicator_931775_CSI.csv', 'data/store/indicator_932000_CSI.csv', 'data/store/indicator_990001_CSI.csv', 'data/store/indicator_H30184_CSI.csv', 'data/store/indicator_H30199_CSI.csv', 'data/store/indicator_H30202_CSI.csv', 'data/store/indicator_H30269_CSI.csv', 'data/store/indicator_H30590_CSI.csv']（保持既有选源） | 651.8 |
+| provider domestic | 部分成功 | 修订 0 个旧观测值；新字段 0；3 个请求错误（这些接口沿用上一份有效 raw）；蛋卷滚动尾点被更新尾点取代 62 列（已记入报告，非丢数据） | 345.0 |
+| provider supplemental | 部分成功 | 修订 0 个旧观测值；新字段 0；20 个请求错误（这些接口沿用上一份有效 raw） | 114.1 |
 | 原站 EPS | 失败→沿用旧缓存 | 抓取失败，保留旧 raw：Error: Page.evaluate: Error: index panel unavailable
     at https://lishenqi.vip/:26615:21
     at async eval (eval at evaluate (:291:30), <anonymous>:9:13)
-    at async <anonymous>:317:30 | 4.4 |
-| provider constituent_fin | 成功 | 修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw） | 27.6 |
-| 最终数据包 enrich-only | 成功 | 四个 provider 缓存统一生成 | 9.0 |
-| 数据包门禁 | 成功 | 结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 0 个旧值 | 90.3 |
-| 发布 | 成功 | 原子替换 59 个文件；备份 data/refresh-backups/20261230T195329Z | 0.6 |
+    at async <anonymous>:317:30 | 4.6 |
+| provider constituent_fin | 成功 | 修订 0 个旧观测值；新字段 0；0 个请求错误（这些接口沿用上一份有效 raw） | 27.2 |
+| 最终数据包 enrich-only | 成功 | 四个 provider 缓存统一生成 | 6.4 |
+| 数据包门禁 | 成功 | 结构/观测/末日/选源/EPS 一一对应通过；manager_audit 通过；修订 13 个旧值 | 60.5 |
+| 发布 | 成功 | 原子替换 506 个文件；备份 data/refresh-backups/20261231T123242Z | 0.6 |
+
+## 问题明细（前 40 条）
+
+- 行情/中证 fetch_data: s1_tencent 399001.SZ: 国证量额更新失败，保留已有数据：https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399001&startDate=2026-11-30&endDate=2026-12-31&frequency=day -> URLError: <urlopen error [Errno -5] No address associated with hostname>
+- 行情/中证 fetch_data: s1_tencent 399006.SZ: 国证量额更新失败，保留已有数据：https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399006&startDate=2026-11-30&endDate=2026-12-31&frequency=day -> URLError: <urlopen error [Errno -5] No address associated with hostname>
+- 行情/中证 fetch_data: s1_tencent 801010.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801010&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801030.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801030&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801040.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801040&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801050.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801050&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801080.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801080&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801110.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801110&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801120.SI: 申万更新失败，保留已有数据：https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801120&period=DAY -> TimeoutError: The read operation timed out
+- 行情/中证 fetch_data: s1_tencent 801130.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801140.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801150.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801160.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801170.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801180.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801200.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801210.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801230.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801710.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801720.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801730.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801740.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801750.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801760.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801770.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801780.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801790.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801880.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801890.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
+- 行情/中证 fetch_data: s1_tencent 801950.SI: 申万更新失败，保留已有数据：www.swsresearch.com 连续失败4次，本轮跳过
 
 ## 各指数字段真实最新日期（样本数·来源）
 
 | 代码 | 名称 | 价格 | PE | PB | 股息率 | EPS | ROE |
 |---|---|---|---|---|---|---|---|
-| 000001.SH | 上证指数 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3701·domestic） | 2026-12-30（31·domestic） | 2026-12-30（55·domestic） | 2026-12-15（1067·original_eps） | — |
-| 399001.SZ | 深证成指 | 2026-12-30（5342·tencent） | 2026-12-30（517·domestic） | 2026-12-30（517·domestic） | 2026-12-30（30·domestic） | 2026-12-15（1067·original_eps） | 2026-12-30（371·domestic） |
-| 399006.SZ | 创业板指 | 2026-12-30（4028·cache+tencent） | 2026-12-30（517·domestic） | 2026-12-30（517·domestic） | 2026-12-30（30·domestic） | 2026-12-15（804·original_eps） | 2026-12-30（371·domestic） |
-| 000688.SH | 科创50 | 2026-12-30（1696·cache+tencent） | 2026-12-30（1576·domestic） | 2026-12-30（362·domestic） | 2026-12-30（55·domestic） | 2026-12-15（311·original_eps） | 2026-12-30（362·domestic） |
-| 000016.SH | 上证50 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（1067·original_eps） | 2026-12-30（372·domestic） |
-| 000300.SH | 沪深300 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（1054·original_eps） | 2026-12-30（369·domestic） |
-| 000905.SH | 中证500 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（969·original_eps） | 2026-12-30（371·domestic） |
-| 000852.SH | 中证1000 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3523·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（592·original_eps） | 2026-12-30（371·domestic） |
-| 000903.SH | 中证A100 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（1000·original_eps） | 2026-12-30（372·domestic） |
-| 000906.SH | 中证800 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | 2026-12-15（969·original_eps） | — |
-| 000985.SH | 中证全指 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 399303.SZ | 国证2000 | 2026-12-30（3103·tencent） | 2026-12-29（27·domestic） | 2026-12-29（27·domestic） | — | — | — |
-| 932000.CSI | 中证2000 | 2026-12-30（3161·csi） | 2026-12-30（862·csi） | — | 2026-12-30（55·domestic） | — | — |
-| 000010.SH | 上证180 | 2026-12-30（5342·tencent） | 2026-12-30（3703·csi） | — | 2026-12-30（38·csi_indicator） | — | — |
-| 000009.SH | 上证380 | 2026-12-30（3910·tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（38·csi_indicator） | — | — |
-| 399004.SZ | 深证100R | 2026-12-30（5342·tencent） | — | — | — | — | — |
-| 399005.SZ | 中小100 | 2026-12-30（4966·tencent） | — | — | — | — | — |
-| 399106.SZ | 深证综指 | 2026-12-30（5342·tencent） | — | — | — | — | — |
-| 399330.SZ | 深证100 | 2026-12-30（5086·tencent） | — | — | — | — | — |
-| 399101.SZ | 中小综指 | 2026-12-30（5243·tencent） | — | — | — | — | — |
-| 000510.SH | 中证A500 | 2026-12-30（5342·tencent） | 2026-12-30（563·domestic） | — | 2026-12-30（32·domestic） | — | — |
-| 930050.CSI | 中证A50 | 2026-12-30（2916·csi） | 2026-12-30（728·csi） | — | 2026-12-30（32·domestic） | — | — |
-| 000904.SH | 中证200 | 2026-12-30（5342·tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（32·domestic） | — | — |
-| 000698.SH | 科创100 | 2026-12-30（1697·tencent） | 2026-12-30（846·domestic） | — | 2026-12-30（32·domestic） | — | — |
-| 000680.SH | 科创综指 | 2026-12-30（1697·tencent） | 2026-12-30（512·domestic） | — | 2026-12-30（32·domestic） | — | — |
-| 931643.CSI | 科创创业50 | 2026-12-30（1697·csi） | 2026-12-30（1368·csi） | — | 2026-12-30（32·domestic） | — | — |
-| 399673.SZ | 创业板50 | 2026-12-30（3050·tencent） | 2026-12-29（13·domestic） | 2026-12-29（13·domestic） | — | — | — |
-| 399850.SZ | 深证50 | 2026-12-30（779·tencent） | 2026-12-29（13·domestic） | 2026-12-29（13·domestic） | — | — | — |
-| 000922.CSI | 中证红利 | 2026-12-30（5342·tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（903·original_eps） | 2026-12-30（372·domestic） |
-| 000932.SH | 中证消费 | 2026-12-30（4251·tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | — | 2026-12-30（371·domestic） |
-| 399967.SZ | 中证军工 | 2026-12-30（2767·tencent） | 2026-12-30（3101·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（631·original_eps） | 2026-12-30（371·domestic） |
-| 399975.SZ | 证券公司 | 2026-12-30（2767·tencent） | 2026-12-30（2827·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（653·original_eps） | 2026-12-30（371·domestic） |
-| 399986.SZ | 中证银行 | 2026-12-30（2767·tencent） | 2026-12-30（2827·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（653·original_eps） | 2026-12-30（372·domestic） |
-| 399971.SZ | 中证传媒 | 2026-12-30（2767·tencent） | 2026-12-30（2955·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | — | 2026-12-30（372·domestic） |
-| 000827.SH | 中证环保 | 2026-12-30（3641·tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | 2026-12-15（691·original_eps） | 2026-12-30（371·domestic） |
-| 000986.SH | 全指能源 | 2026-12-30（4127·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 000987.SH | 全指材料 | 2026-12-30（4127·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 000988.SH | 全指工业 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 000989.SH | 全指可选 | 2026-12-30（4127·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | — | 2026-12-30（372·domestic） |
-| 000990.SH | 全指消费 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 000991.SH | 全指医药 | 2026-12-30（4127·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | — | 2026-12-30（371·domestic） |
-| 000992.SH | 全指金融 | 2026-12-30（4127·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 000993.SH | 全指信息 | 2026-12-30（4127·cache+tencent） | 2026-12-30（3703·domestic） | 2026-12-30（517·domestic） | 2026-12-30（55·domestic） | — | 2026-12-30（391·domestic） |
-| 000994.SH | 全指通信 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| 000995.SH | 全指公用 | 2026-12-30（5342·cache+tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（55·domestic） | — | — |
-| H30184.CSI | 全指半导体 | 2026-12-30（5340·csi） | 2026-12-30（3286·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| H30202.CSI | 全指软件 | 2026-12-30（5340·csi） | 2026-12-30（3286·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 931160.CSI | 全指通信设备 | 2026-12-30（1909·csi） | 2026-12-30（1909·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 931775.CSI | 全指房地产 | 2026-12-30（5342·csi） | 2026-12-30（1296·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 930697.CSI | 全指家电 | 2026-12-30（5342·csi） | 2026-12-30（2804·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| H30199.CSI | 全指电力 | 2026-12-30（5340·csi） | 2026-12-30（3286·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 990001.CSI | 半导体芯片 | 2026-12-30（1662·csi） | 2026-12-30（1663·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 930651.CSI | 中证计算机 | 2026-12-30（5342·csi） | 2026-12-30（2825·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 930713.CSI | 人工智能 | 2026-12-30（3524·csi） | 2026-12-30（2785·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| H30590.CSI | 机器人 | 2026-12-30（3885·csi） | 2026-12-30（2903·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 931079.CSI | 5G通信 | 2026-12-30（2672·csi） | 2026-12-30（1870·domestic） | 2026-12-30（397·domestic） | 2026-12-30（53·domestic） | — | 2026-12-30（397·domestic） |
-| 931151.CSI | 光伏产业 | 2026-12-30（3399·csi） | 2026-12-30（1873·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 399976.SZ | 新能源车 | 2026-12-30（2772·tencent） | 2026-12-30（2827·csi） | — | 2026-12-30（53·domestic） | — | — |
-| 931719.CSI | 电池 | 2026-12-30（2916·csi） | 2026-12-30（1382·domestic） | — | 2026-12-30（53·domestic） | — | 2026-09-30（24·constituent_fin） |
-| 399989.SZ | 中证医疗 | 2026-12-30（2772·tencent） | 2026-12-30（2827·csi） | 2026-12-30（517·domestic） | 2026-12-30（53·domestic） | — | 2026-12-30（517·domestic） |
-| 931152.CSI | 创新药 | 2026-12-30（2916·csi） | 2026-12-30（1873·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 930743.CSI | 生物科技 | 2026-12-30（3641·csi） | 2026-12-30（2768·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 399997.SZ | 中证白酒 | 2026-12-30（2806·tencent） | 2026-12-30（2806·csi） | 2026-12-30（517·domestic） | 2026-12-30（53·domestic） | — | 2026-12-30（372·domestic） |
-| 930653.CSI | 中证食品饮料 | 2026-12-30（5342·csi） | 2026-12-30（2825·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 399998.SZ | 中证煤炭 | 2026-12-30（2806·tencent） | 2026-12-30（2806·domestic） | 2026-12-30（517·domestic） | 2026-12-30（53·domestic） | — | 2026-12-30（372·domestic） |
-| 000819.SH | 中证有色金属 | 2026-12-30（5342·tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 930606.CSI | 中证钢铁 | 2026-12-30（4371·csi） | 2026-12-30（2872·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 000949.SH | 中证农业 | 2026-12-30（5342·tencent） | 2026-12-30（3703·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 399973.SZ | 中证国防 | 2026-12-30（2767·tencent） | 2026-12-30（2955·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| 931066.CSI | 军工龙头 | 2026-12-30（3399·csi） | 2026-12-30（2173·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| H30269.CSI | 红利低波 | 2026-12-30（5100·csi） | 2026-12-30（3179·domestic） | 2026-12-30（517·domestic） | 2026-12-30（53·domestic） | — | 2026-12-30（372·domestic） |
-| 399809.SZ | 保险主题 | 2026-12-30（2777·tencent） | 2026-12-30（2790·domestic） | — | 2026-12-30（53·domestic） | — | — |
-| HSI.HK | 恒生指数 | 2026-12-30（5421·cache+tencent） | 2026-12-30（62·supplemental） | 2026-12-29（517·domestic） | 2026-12-30（62·supplemental） | — | 2026-12-29（371·domestic） |
-| HSTECH.HK | 恒生科技 | 2026-12-30（1584·cache+tencent） | 2026-12-30（333·domestic） | 2026-12-30（333·domestic） | 2026-12-30（30·domestic） | — | 2026-12-30（333·domestic） |
-| HSCEI.HK | 恒生国企 | 2026-12-30（5419·cache+tencent） | 2026-12-30（62·supplemental） | 2026-12-29（517·domestic） | 2026-12-30（62·supplemental） | — | 2026-12-29（372·domestic） |
-| HSHYLV.HK | 恒生港股通红利低波 | 2026-12-30（1241·hsi） | 2026-12-30（42·supplemental） | — | 2026-12-30（42·supplemental） | — | — |
-| HSSCNE.HK | 恒生港股通新经济 | 2026-12-30（1241·hsi） | 2026-12-29（419·domestic） | 2026-12-29（419·domestic） | 2026-12-29（12·domestic） | — | 2026-12-29（419·domestic） |
-| HSMCHYI.HK | 恒生港股通内地红利 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSSCHKY.HK | 恒生港股通红利 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSHCI.HK | 恒生医疗保健 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSIDI.HK | 恒生创新药 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSBIO.HK | 恒生生物科技 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSSCSOY.HK | 恒生港股通央企红利 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSCSOE.HK | 恒生中国央企 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSSSHID.HK | 恒生沪深港创新药50 | 2026-12-30（1278·hsi） | — | — | — | — | — |
-| HSSCID.HK | 恒生港股通创新药 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSCGSI.HK | 恒生消费 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSIII.HK | 恒生互联网科技 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSSCITI.HK | 恒生港股通科技 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSSCT.HK | 恒生港股通中国科技 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| HSISC.HK | 恒指港股通 | 2026-12-30（1241·hsi） | — | — | — | — | — |
-| SPX.US | 标普500 | 2026-12-30（5536·cache+tencent） | 2026-12-24（7·supplemental） | 2026-12-29（517·domestic） | 2026-12-24（7·supplemental） | — | 2026-12-29（422·domestic） |
-| NDX.US | 纳斯达克100 | 2026-12-30（5523·tencent） | 2026-12-24（7·supplemental） | 2026-12-29（515·domestic） | 2026-12-24（7·supplemental） | — | 2026-12-29（515·domestic） |
-| DJI.US | 道琼斯工业 | 2026-12-30（5537·cache+tencent） | 2026-12-29（27·supplemental） | — | 2026-12-29（27·supplemental） | — | — |
+| 000001.SH | 上证指数 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3702·domestic） | 2026-12-31（32·domestic） | 2026-12-31（56·domestic） | 2026-12-15（1067·original_eps） | — |
+| 399001.SZ | 深证成指 | 2026-12-31（5343·tencent） | 2026-12-31（516·domestic） | 2026-12-31（516·domestic） | 2026-12-31（31·domestic） | 2026-12-15（1067·original_eps） | 2026-12-31（371·domestic） |
+| 399006.SZ | 创业板指 | 2026-12-31（4029·cache+tencent） | 2026-12-31（516·domestic） | 2026-12-31（516·domestic） | 2026-12-31（31·domestic） | 2026-12-15（804·original_eps） | 2026-12-31（371·domestic） |
+| 000688.SH | 科创50 | 2026-12-31（1697·cache+tencent） | 2026-12-31（1577·domestic） | 2026-12-31（362·domestic） | 2026-12-31（56·domestic） | 2026-12-15（311·original_eps） | 2026-12-31（362·domestic） |
+| 000016.SH | 上证50 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（1067·original_eps） | 2026-12-31（372·domestic） |
+| 000300.SH | 沪深300 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（1054·original_eps） | 2026-12-31（369·domestic） |
+| 000905.SH | 中证500 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（969·original_eps） | 2026-12-31（371·domestic） |
+| 000852.SH | 中证1000 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3524·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（592·original_eps） | 2026-12-31（371·domestic） |
+| 000903.SH | 中证A100 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（1000·original_eps） | 2026-12-31（372·domestic） |
+| 000906.SH | 中证800 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | 2026-12-15（969·original_eps） | — |
+| 000985.SH | 中证全指 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 399303.SZ | 国证2000 | 2026-12-31（3104·tencent） | 2026-12-30（28·domestic） | 2026-12-30（28·domestic） | — | — | — |
+| 932000.CSI | 中证2000 | 2026-12-31（3162·csi） | 2026-12-31（863·csi） | — | 2026-12-31（56·domestic） | — | — |
+| 000010.SH | 上证180 | 2026-12-31（5343·tencent） | 2026-12-31（3704·csi） | — | 2026-12-31（39·csi_indicator） | — | — |
+| 000009.SH | 上证380 | 2026-12-31（3911·tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（39·csi_indicator） | — | — |
+| 399004.SZ | 深证100R | 2026-12-31（5343·tencent） | — | — | — | — | — |
+| 399005.SZ | 中小100 | 2026-12-31（4967·tencent） | — | — | — | — | — |
+| 399106.SZ | 深证综指 | 2026-12-31（5343·tencent） | — | — | — | — | — |
+| 399330.SZ | 深证100 | 2026-12-31（5087·tencent） | — | — | — | — | — |
+| 399101.SZ | 中小综指 | 2026-12-31（5244·tencent） | — | — | — | — | — |
+| 000510.SH | 中证A500 | 2026-12-31（5343·tencent） | 2026-12-31（564·domestic） | — | 2026-12-31（33·domestic） | — | — |
+| 930050.CSI | 中证A50 | 2026-12-31（2917·csi） | 2026-12-31（729·csi） | — | 2026-12-31（33·domestic） | — | — |
+| 000904.SH | 中证200 | 2026-12-31（5343·tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（33·domestic） | — | — |
+| 000698.SH | 科创100 | 2026-12-31（1698·tencent） | 2026-12-31（847·domestic） | — | 2026-12-31（33·domestic） | — | — |
+| 000680.SH | 科创综指 | 2026-12-31（1698·tencent） | 2026-12-31（513·domestic） | — | 2026-12-31（33·domestic） | — | — |
+| 931643.CSI | 科创创业50 | 2026-12-31（1698·csi） | 2026-12-31（1369·csi） | — | 2026-12-31（33·domestic） | — | — |
+| 399673.SZ | 创业板50 | 2026-12-31（3051·tencent） | 2026-12-30（14·domestic） | 2026-12-30（14·domestic） | — | — | — |
+| 399850.SZ | 深证50 | 2026-12-31（780·tencent） | 2026-12-30（14·domestic） | 2026-12-30（14·domestic） | — | — | — |
+| 000922.CSI | 中证红利 | 2026-12-31（5343·tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（903·original_eps） | 2026-12-31（372·domestic） |
+| 000932.SH | 中证消费 | 2026-12-31（4252·tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | — | 2026-12-31（371·domestic） |
+| 399967.SZ | 中证军工 | 2026-12-31（2768·tencent） | 2026-12-31（3102·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（631·original_eps） | 2026-12-31（371·domestic） |
+| 399975.SZ | 证券公司 | 2026-12-31（2768·tencent） | 2026-12-31（2828·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（653·original_eps） | 2026-12-31（371·domestic） |
+| 399986.SZ | 中证银行 | 2026-12-31（2768·tencent） | 2026-12-31（2828·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（653·original_eps） | 2026-12-31（372·domestic） |
+| 399971.SZ | 中证传媒 | 2026-12-31（2768·tencent） | 2026-12-31（2956·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | — | 2026-12-31（372·domestic） |
+| 000827.SH | 中证环保 | 2026-12-31（3642·tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | 2026-12-15（691·original_eps） | 2026-12-31（371·domestic） |
+| 000986.SH | 全指能源 | 2026-12-31（4128·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 000987.SH | 全指材料 | 2026-12-31（4128·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 000988.SH | 全指工业 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 000989.SH | 全指可选 | 2026-12-31（4128·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | — | 2026-12-31（372·domestic） |
+| 000990.SH | 全指消费 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 000991.SH | 全指医药 | 2026-12-31（4128·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | — | 2026-12-31（371·domestic） |
+| 000992.SH | 全指金融 | 2026-12-31（4128·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 000993.SH | 全指信息 | 2026-12-31（4128·cache+tencent） | 2026-12-31（3704·domestic） | 2026-12-31（516·domestic） | 2026-12-31（56·domestic） | — | 2026-12-31（391·domestic） |
+| 000994.SH | 全指通信 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| 000995.SH | 全指公用 | 2026-12-31（5343·cache+tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（56·domestic） | — | — |
+| H30184.CSI | 全指半导体 | 2026-12-31（5341·csi） | 2026-12-31（3287·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| H30202.CSI | 全指软件 | 2026-12-31（5341·csi） | 2026-12-31（3287·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 931160.CSI | 全指通信设备 | 2026-12-31（1910·csi） | 2026-12-31（1910·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 931775.CSI | 全指房地产 | 2026-12-31（5343·csi） | 2026-12-31（1297·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 930697.CSI | 全指家电 | 2026-12-31（5343·csi） | 2026-12-31（2805·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| H30199.CSI | 全指电力 | 2026-12-31（5341·csi） | 2026-12-31（3287·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 990001.CSI | 半导体芯片 | 2026-12-31（1663·csi） | 2026-12-31（1664·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 930651.CSI | 中证计算机 | 2026-12-31（5343·csi） | 2026-12-31（2826·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 930713.CSI | 人工智能 | 2026-12-31（3525·csi） | 2026-12-31（2786·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| H30590.CSI | 机器人 | 2026-12-31（3886·csi） | 2026-12-31（2904·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 931079.CSI | 5G通信 | 2026-12-31（2673·csi） | 2026-12-31（1871·domestic） | 2026-12-31（397·domestic） | 2026-12-31（54·domestic） | — | 2026-12-31（397·domestic） |
+| 931151.CSI | 光伏产业 | 2026-12-31（3400·csi） | 2026-12-31（1874·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 399976.SZ | 新能源车 | 2026-12-31（2773·tencent） | 2026-12-31（2828·csi） | — | 2026-12-31（54·domestic） | — | — |
+| 931719.CSI | 电池 | 2026-12-31（2917·csi） | 2026-12-31（1383·domestic） | — | 2026-12-31（54·domestic） | — | 2026-09-30（24·constituent_fin） |
+| 399989.SZ | 中证医疗 | 2026-12-31（2773·tencent） | 2026-12-31（2828·csi） | 2026-12-31（516·domestic） | 2026-12-31（54·domestic） | — | 2026-12-31（516·domestic） |
+| 931152.CSI | 创新药 | 2026-12-31（2917·csi） | 2026-12-31（1874·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 930743.CSI | 生物科技 | 2026-12-31（3642·csi） | 2026-12-31（2769·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 399997.SZ | 中证白酒 | 2026-12-31（2807·tencent） | 2026-12-31（2807·csi） | 2026-12-31（516·domestic） | 2026-12-31（54·domestic） | — | 2026-12-31（372·domestic） |
+| 930653.CSI | 中证食品饮料 | 2026-12-31（5343·csi） | 2026-12-31（2826·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 399998.SZ | 中证煤炭 | 2026-12-31（2807·tencent） | 2026-12-31（2807·domestic） | 2026-12-31（516·domestic） | 2026-12-31（54·domestic） | — | 2026-12-31（372·domestic） |
+| 000819.SH | 中证有色金属 | 2026-12-31（5343·tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 930606.CSI | 中证钢铁 | 2026-12-31（4372·csi） | 2026-12-31（2873·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 000949.SH | 中证农业 | 2026-12-31（5343·tencent） | 2026-12-31（3704·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 399973.SZ | 中证国防 | 2026-12-31（2768·tencent） | 2026-12-31（2956·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| 931066.CSI | 军工龙头 | 2026-12-31（3400·csi） | 2026-12-31（2174·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| H30269.CSI | 红利低波 | 2026-12-31（5101·csi） | 2026-12-31（3180·domestic） | 2026-12-31（516·domestic） | 2026-12-31（54·domestic） | — | 2026-12-31（372·domestic） |
+| 399809.SZ | 保险主题 | 2026-12-31（2778·tencent） | 2026-12-31（2791·domestic） | — | 2026-12-31（54·domestic） | — | — |
+| HSI.HK | 恒生指数 | 2026-12-31（5422·cache+tencent） | 2026-12-31（63·supplemental） | 2026-12-30（517·domestic） | 2026-12-31（63·supplemental） | — | 2026-12-30（371·domestic） |
+| HSTECH.HK | 恒生科技 | 2026-12-31（1585·cache+tencent） | 2026-12-31（333·domestic） | 2026-12-31（333·domestic） | 2026-12-31（31·domestic） | — | 2026-12-31（333·domestic） |
+| HSCEI.HK | 恒生国企 | 2026-12-31（5420·cache+tencent） | 2026-12-31（63·supplemental） | 2026-12-30（517·domestic） | 2026-12-31（63·supplemental） | — | 2026-12-30（372·domestic） |
+| HSHYLV.HK | 恒生港股通红利低波 | 2026-12-31（1242·hsi） | 2026-12-31（43·supplemental） | — | 2026-12-31（43·supplemental） | — | — |
+| HSSCNE.HK | 恒生港股通新经济 | 2026-12-31（1242·hsi） | 2026-12-30（419·domestic） | 2026-12-30（419·domestic） | 2026-12-30（13·domestic） | — | 2026-12-30（419·domestic） |
+| HSMCHYI.HK | 恒生港股通内地红利 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSSCHKY.HK | 恒生港股通红利 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSHCI.HK | 恒生医疗保健 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSIDI.HK | 恒生创新药 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSBIO.HK | 恒生生物科技 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSSCSOY.HK | 恒生港股通央企红利 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSCSOE.HK | 恒生中国央企 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSSSHID.HK | 恒生沪深港创新药50 | 2026-12-31（1279·hsi） | — | — | — | — | — |
+| HSSCID.HK | 恒生港股通创新药 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSCGSI.HK | 恒生消费 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSIII.HK | 恒生互联网科技 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSSCITI.HK | 恒生港股通科技 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSSCT.HK | 恒生港股通中国科技 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| HSISC.HK | 恒指港股通 | 2026-12-31（1242·hsi） | — | — | — | — | — |
+| SPX.US | 标普500 | 2026-12-30（5536·cache+tencent） | 2026-12-24（7·supplemental） | 2026-12-30（517·domestic） | 2026-12-24（7·supplemental） | — | 2026-12-30（422·domestic） |
+| NDX.US | 纳斯达克100 | 2026-12-30（5523·tencent） | 2026-12-24（7·supplemental） | 2026-12-30（515·domestic） | 2026-12-24（7·supplemental） | — | 2026-12-30（515·domestic） |
+| DJI.US | 道琼斯工业 | 2026-12-30（5537·cache+tencent） | 2026-12-30（28·supplemental） | — | 2026-12-30（28·supplemental） | — | — |
 | 801010.SI | 农林牧渔 | 2026-12-30（5320·swsresearch） | 2026-12-30（5312·swsresearch） | 2026-12-30（5314·swsresearch） | 2026-12-30（5301·swsresearch） | — | — |
 | 801030.SI | 基础化工 | 2026-12-30（5320·swsresearch） | 2026-12-30（5312·swsresearch） | 2026-12-30（5314·swsresearch） | 2026-12-30（5301·swsresearch） | — | — |
 | 801040.SI | 钢铁 | 2026-12-30（5320·swsresearch） | 2026-12-30（5311·swsresearch） | 2026-12-30（5313·swsresearch） | 2026-12-30（5299·swsresearch） | — | — |
@@ -153,6 +186,108 @@
 
 ## 历史修订（上游改了旧日期的值；不拒收，只列出）
 
-- 无
+- 399001.SZ.turn: 4 处，如 [('2026-12-24', 1.2108, 1.2107), ('2026-12-25', 1.2642, 1.2643)]
+- 399006.SZ.turn: 3 处，如 [('2026-12-24', 1.8956, 1.8949), ('2026-12-28', 1.9055, 1.9047)]
+- SPX.US.price: 1 处，如 [('2026-12-30', 7314.76, 7331.44)]
+- SPX.US.chg: 1 处，如 [('2026-12-30', -1.06, -0.84)]
+- NDX.US.price: 1 处，如 [('2026-12-30', 27457.49, 27555.18)]
+- NDX.US.chg: 1 处，如 [('2026-12-30', -1.07, -0.72)]
+- DJI.US.price: 1 处，如 [('2026-12-30', 49916.39, 49962.51)]
+- DJI.US.chg: 1 处，如 [('2026-12-30', -1.07, -0.98)]
+
+## 蛋卷滚动尾点替换（周一网格 + 最新交易日尾点；旧尾点被更新尾点取代，不是丢数据）
+
+- 399001.SZ.pe: 2026-12-30=22.7674 → 新末日 2026-12-31
+- 399001.SZ.pb: 2026-12-30=2.1665 → 新末日 2026-12-31
+- 399001.SZ.roe: 2026-12-30=9.52 → 新末日 2026-12-31
+- 399006.SZ.pe: 2026-12-30=25.5377 → 新末日 2026-12-31
+- 399006.SZ.pb: 2026-12-30=3.6622 → 新末日 2026-12-31
+- 399006.SZ.roe: 2026-12-30=14.34 → 新末日 2026-12-31
+- 000688.SH.pb: 2026-12-30=6.8738 → 新末日 2026-12-31
+- 000688.SH.roe: 2026-12-30=17.37 → 新末日 2026-12-31
+- 000016.SH.pb: 2026-12-30=1.3132 → 新末日 2026-12-31
+- 000016.SH.roe: 2026-12-30=10.83 → 新末日 2026-12-31
+- 000300.SH.pb: 2026-12-30=1.3783 → 新末日 2026-12-31
+- 000300.SH.roe: 2026-12-30=10.38 → 新末日 2026-12-31
+- 000905.SH.pb: 2026-12-30=1.8598 → 新末日 2026-12-31
+- 000905.SH.roe: 2026-12-30=7.37 → 新末日 2026-12-31
+- 000852.SH.pb: 2026-12-30=1.8452 → 新末日 2026-12-31
+- 000852.SH.roe: 2026-12-30=5.4 → 新末日 2026-12-31
+- 000903.SH.pb: 2026-12-30=1.7824 → 新末日 2026-12-31
+- 000903.SH.roe: 2026-12-30=11.81 → 新末日 2026-12-31
+- 000922.CSI.pb: 2026-12-30=0.9159 → 新末日 2026-12-31
+- 000922.CSI.roe: 2026-12-30=9.77 → 新末日 2026-12-31
+- 000932.SH.pb: 2026-12-30=4.0702 → 新末日 2026-12-31
+- 000932.SH.roe: 2026-12-30=13.88 → 新末日 2026-12-31
+- 399967.SZ.pb: 2026-12-30=2.8581 → 新末日 2026-12-31
+- 399967.SZ.roe: 2026-12-30=5.5 → 新末日 2026-12-31
+- 399975.SZ.pb: 2026-12-30=1.0893 → 新末日 2026-12-31
+- 399975.SZ.roe: 2026-12-30=9.3 → 新末日 2026-12-31
+- 399986.SZ.pb: 2026-12-30=0.762 → 新末日 2026-12-31
+- 399986.SZ.roe: 2026-12-30=9.52 → 新末日 2026-12-31
+- 399971.SZ.pb: 2026-12-30=1.9462 → 新末日 2026-12-31
+- 399971.SZ.roe: 2026-12-30=6.08 → 新末日 2026-12-31
+- 000827.SH.pb: 2026-12-30=1.9818 → 新末日 2026-12-31
+- 000827.SH.roe: 2026-12-30=8.07 → 新末日 2026-12-31
+- 000989.SH.pb: 2026-12-30=1.9828 → 新末日 2026-12-31
+- 000989.SH.roe: 2026-12-30=9 → 新末日 2026-12-31
+- 000991.SH.pb: 2026-12-30=2.8435 → 新末日 2026-12-31
+- 000991.SH.roe: 2026-12-30=10.09 → 新末日 2026-12-31
+- 000993.SH.pb: 2026-12-30=4.4303 → 新末日 2026-12-31
+- 000993.SH.roe: 2026-12-30=13.07 → 新末日 2026-12-31
+- 931079.CSI.pb: 2026-12-30=3.4721 → 新末日 2026-12-31
+- 931079.CSI.roe: 2026-12-30=16.23 → 新末日 2026-12-31
+- 399989.SZ.pb: 2026-12-30=3.3694 → 新末日 2026-12-31
+- 399989.SZ.roe: 2026-12-30=12.35 → 新末日 2026-12-31
+- 399997.SZ.pb: 2026-12-30=4.8674 → 新末日 2026-12-31
+- 399997.SZ.roe: 2026-12-30=19.79 → 新末日 2026-12-31
+- 399998.SZ.pb: 2026-12-30=1.8888 → 新末日 2026-12-31
+- 399998.SZ.roe: 2026-12-30=10.2 → 新末日 2026-12-31
+- H30269.CSI.pb: 2026-12-30=0.899 → 新末日 2026-12-31
+- H30269.CSI.roe: 2026-12-30=9.61 → 新末日 2026-12-31
+- HSI.HK.pb: 2026-12-29=1.0296 → 新末日 2026-12-30
+- HSI.HK.roe: 2026-12-29=10.08 → 新末日 2026-12-30
+- HSTECH.HK.pe: 2026-12-30=16.944 → 新末日 2026-12-31
+- HSTECH.HK.pb: 2026-12-30=1.9678 → 新末日 2026-12-31
+- HSTECH.HK.roe: 2026-12-30=11.61 → 新末日 2026-12-31
+- HSCEI.HK.pb: 2026-12-29=0.895 → 新末日 2026-12-30
+- HSCEI.HK.roe: 2026-12-29=9.52 → 新末日 2026-12-30
+- HSSCNE.HK.pe: 2026-12-29=17.2025 → 新末日 2026-12-30
+- HSSCNE.HK.pb: 2026-12-29=2.0574 → 新末日 2026-12-30
+- HSSCNE.HK.roe: 2026-12-29=11.96 → 新末日 2026-12-30
+- SPX.US.pb: 2026-12-29=5.1376 → 新末日 2026-12-30
+- SPX.US.roe: 2026-12-29=22.93 → 新末日 2026-12-30
+
+## 最早端裁剪（上游滚动窗口，新样本≥原 90%）
+
+- 399001.SZ.pe 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399001.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399006.SZ.pe 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399006.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000016.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000300.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000905.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000852.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000903.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000922.CSI.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000932.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399967.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399975.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399986.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399971.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000827.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000989.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000991.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 000993.SH.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399989.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399989.SZ.roe 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399997.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- 399998.SZ.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- H30269.CSI.pb 最早端裁掉 2 个（2016-12-30~2017-01-04）
+- HSI.HK.pb 最早端裁掉 2 个（2016-12-29~2017-01-03）
+- HSCEI.HK.pb 最早端裁掉 2 个（2016-12-29~2017-01-03）
+- SPX.US.pb 最早端裁掉 2 个（2016-12-29~2017-01-03）
+- NDX.US.pb 最早端裁掉 2 个（2016-12-29~2017-01-03）
+- NDX.US.roe 最早端裁掉 2 个（2016-12-29~2017-01-03）
 
 口径：EPS 唯一来源为李神奇数据网（计算口径未核实，元/每股，每 5 个交易日取 1 点）；与 PE 来源不同、不可互相换算。
