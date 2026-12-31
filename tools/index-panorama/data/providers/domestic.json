@@ -1,6 +1,6 @@
 {
  "provider": "domestic",
- "retrievedAt": "2026-12-31T12:49:18Z",
+ "retrievedAt": "2026-12-31T20:35:44Z",
  "asOf": "2026-12-31",
  "offline": false,
  "series": {
@@ -25711,7 +25711,7 @@
      },
      "frequency": "daily",
      "status": "ok",
-     "reason": "剔除非交易日伪行 147 条：2011-09-12, 2011-10-03, 2011-10-04, 2011-10-05, 2011-10-06"
+     "reason": "本次请求失败或响应无效（TimeoutError: The read operation timed out），沿用上一份有效缓存；剔除非交易日伪行 147 条：2011-09-12, 2011-10-03, 2011-10-04, 2011-10-05, 2011-10-06"
     },
     "pb": {
      "d": [
@@ -296157,7 +296157,7 @@
      },
      "frequency": "daily",
      "status": "ok",
-     "reason": "剔除非交易日伪行 141 条：2018-06-18, 2019-04-05, 2019-05-01, 2019-05-02, 2019-05-03"
+     "reason": "本次请求失败或响应无效（TimeoutError: The read operation timed out），沿用上一份有效缓存；剔除非交易日伪行 141 条：2018-06-18, 2019-04-05, 2019-05-01, 2019-05-02, 2019-05-03"
     },
     "pb": {
      "d": [],
@@ -412861,7 +412861,7 @@
       17.3821,
       17.5055,
       16.7821,
-      16.9258
+      16.9256
      ],
      "source": {
       "label": "蛋卷基金指数估值",
@@ -424504,8 +424504,10 @@
   }
  },
  "errors": [
+  "csi_pe_000016.json: https://www.csindex.com.cn/csindex-home/perf/indexCsiDsPe?indexCode=000016 -> TimeoutError: The read operation timed out",
   "cnindex_daily_399303.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399303&startDate=2026-12-11&endDate=2026-12-31&frequency=day -> URLError: <urlopen error [Errno -5] No address associated with hostname>",
   "cnindex_daily_399673.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399673&startDate=2026-12-11&endDate=2026-12-31&frequency=day -> URLError: <urlopen error [Errno -5] No address associated with hostname>",
-  "cnindex_daily_399850.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399850&startDate=2026-12-11&endDate=2026-12-31&frequency=day -> URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  "cnindex_daily_399850.json: https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat?indexCode=399850&startDate=2026-12-11&endDate=2026-12-31&frequency=day -> URLError: <urlopen error [Errno -5] No address associated with hostname>",
+  "csi_pe_930651.json: https://www.csindex.com.cn/csindex-home/perf/indexCsiDsPe?indexCode=930651 -> TimeoutError: The read operation timed out"
  ]
 }
