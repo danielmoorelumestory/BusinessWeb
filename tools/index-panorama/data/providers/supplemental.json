@@ -1,7 +1,7 @@
 {
  "provider": "supplemental",
- "retrievedAt": "2026-12-31T20:35:45Z",
- "builtAt": "2026-12-31T20:37:22Z",
+ "retrievedAt": "2027-01-01T12:46:38Z",
+ "builtAt": "2027-01-01T12:48:32Z",
  "asOf": "2026-12-31",
  "series": {
   "000001.SH": {
@@ -18020,7 +18020,8 @@
       "2026-12-04",
       "2026-12-11",
       "2026-12-18",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-31"
      ],
      "v": [
       23.25,
@@ -18029,7 +18030,8 @@
       21.09,
       20.1,
       20.37,
-      20.82
+      20.82,
+      20.81
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -18062,7 +18064,8 @@
       "2026-12-04",
       "2026-12-11",
       "2026-12-18",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-31"
      ],
      "v": [
       1.09,
@@ -18071,6 +18074,7 @@
       1.17,
       1.2,
       1.18,
+      1.15,
       1.15
      ],
      "source": {
@@ -29224,7 +29228,8 @@
       "2026-12-04",
       "2026-12-11",
       "2026-12-18",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-31"
      ],
      "v": [
       29.55,
@@ -29233,7 +29238,8 @@
       29.27,
       27.65,
       28.87,
-      27.15
+      27.15,
+      26.37
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -29266,7 +29272,8 @@
       "2026-12-04",
       "2026-12-11",
       "2026-12-18",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-31"
      ],
      "v": [
       0.59,
@@ -29275,7 +29282,8 @@
       0.68,
       0.72,
       0.69,
-      0.65
+      0.65,
+      0.67
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -29422,7 +29430,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "v": [
       20.3,
@@ -29452,7 +29461,8 @@
       19.5,
       19.48,
       19.47,
-      19.28
+      19.28,
+      19.11
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -29506,7 +29516,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "v": [
       1.52,
@@ -29536,7 +29547,8 @@
       1.58,
       1.58,
       1.59,
-      1.6
+      1.6,
+      1.62
      ],
      "source": {
       "label": "WSJ Market Data · P/Es & Yields on Major Indexes",
@@ -32071,11 +32083,6 @@
  "errors": [
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801030",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
@@ -32096,7 +32103,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801010",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32106,12 +32113,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801110",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801140",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801130",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32126,22 +32138,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801170",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801200",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801210",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32156,7 +32163,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801180",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32166,7 +32173,7 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801720",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32176,17 +32183,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
-   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
-  },
-  {
-   "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801770",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801740",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32196,12 +32203,12 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801780",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801790",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801890",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32216,12 +32223,17 @@
   },
   {
    "source": "csi_feature",
-   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801760",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
    "source": "csi_feature",
    "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801970",
+   "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
+  },
+  {
+   "source": "csi_feature",
+   "url": "https://www.csindex.com.cn/csindex-home/indexInfo/index-feature/801980",
    "error": "响应无有效tradeDate/data（code=200，data.indexCode=None）"
   },
   {
@@ -32287,8 +32299,8 @@
  ],
  "mode": "online",
  "lastOnline": {
-  "retrievedAt": "2026-12-31T20:35:45Z",
-  "finishedAt": "2026-12-31T20:37:20Z",
+  "retrievedAt": "2027-01-01T12:46:38Z",
+  "finishedAt": "2027-01-01T12:48:30Z",
   "errorCount": 43
  }
 }
